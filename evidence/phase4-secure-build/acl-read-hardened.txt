@@ -1,0 +1,9 @@
+=== Read-ACL delivery tests: localhost:8883 - 2026-11-08 20:51:12 ===
+Test                                                 observed       expected       verdict
+R1 esp32-01 (iot/#) receives its command topic       DELIVERED      DELIVERED      OK
+R2 esp32-01 (iot/#) receives telemetry               NOT DELIVERED  NOT DELIVERED  OK
+R3 admin (iot/#) receives the command                NOT DELIVERED  NOT DELIVERED  OK
+R4 admin (iot/#) receives telemetry                  NOT DELIVERED  NOT DELIVERED  OK
+R5 dashboard (#) receives telemetry                  DELIVERED      DELIVERED      OK
+R6 dashboard (#) receives the command                NOT DELIVERED  NOT DELIVERED  OK
+R7 dashboard ($SYS/#) $SYS messages received: 0 (expected: 0) OK

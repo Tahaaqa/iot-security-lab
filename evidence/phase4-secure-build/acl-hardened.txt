@@ -1,0 +1,15 @@
+=== ACL tests: localhost:8883 - 2026-11-08 20:50:15 ===
+P1 esp32-01 publishes iot/esp32-01/temperature       broker: ACCEPTED                       DELIVERED
+P2 esp32-01 publishes iot/esp32-01/humidity          broker: ACCEPTED                       DELIVERED
+P3 esp32-01 publishes iot/esp32-02/temperature       broker: DENIED (Not authorized)        NOT DELIVERED
+P4 dashboard publishes iot/esp32-01/temperature      broker: DENIED (Not authorized)        NOT DELIVERED
+P5 admin publishes iot/esp32-01/command              broker: ACCEPTED                       DELIVERED
+P6 dashboard publishes iot/esp32-01/command          broker: DENIED (Not authorized)        NOT DELIVERED
+P7 esp32-01 publishes iot/esp32-01/command           broker: DENIED (Not authorized)        NOT DELIVERED
+S1 dashboard subscribes iot/+/temperature            broker: GRANTED
+S2 dashboard subscribes iot/+/humidity               broker: GRANTED
+S3 esp32-01 subscribes iot/esp32-02/#                broker: GRANTED
+S4 esp32-01 subscribes iot/esp32-01/command          broker: GRANTED
+S5 dashboard subscribes #                            broker: GRANTED
+S6 dashboard subscribes $SYS/#                       broker: GRANTED
+S7 admin subscribes iot/+/temperature                broker: GRANTED

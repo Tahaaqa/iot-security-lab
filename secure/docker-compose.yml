@@ -1,19 +1,31 @@
 services:
   mosquitto:
-    image: eclipse-mosquitto:2.0
+    image: eclipse-mosquitto:2.0.22
     container_name: mosquitto-secure
+    user: "1883:1883"
+    command: ["/usr/sbin/mosquitto", "-c", "/mosquitto/files/mosquitto.conf"]
     ports:
       - "127.0.0.1:8883:8883"
       - "192.168.56.1:8883:8883"
     volumes:
-      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
-      - ./mosquitto/config/acl.conf:/mosquitto/config/acl.conf:ro
-      - ./certs/ca.crt:/mosquitto/certs/ca.crt:ro
-      - ./certs/server.crt:/mosquitto/certs/server.crt:ro
-      - ./certs/server.key:/mosquitto/certs/server.key:ro
+      - mosq-secure-files:/mosquitto/files:ro
+    tmpfs:
+      - /mosquitto/data
+      - /mosquitto/log
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 100
+    mem_limit: 128m
     restart: unless-stopped
     networks:
       - lab-net
+
+volumes:
+  mosq-secure-files:
+    external: true
 
 networks:
   lab-net:
