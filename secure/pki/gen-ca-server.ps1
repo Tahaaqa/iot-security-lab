@@ -24,8 +24,7 @@ Run-Openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 -out server.k
 Run-Openssl req -new -key server.key `
     -subj "/C=TN/O=IoT Security Lab/CN=mosquitto-lab" -out server.csr
 Run-Openssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key -CAcreateserial `
-    -out server.crt -days 365 -sha256 -extfile /pki/server-ext.cnf
-
+    -out server.crt -days 365 -sha256 -extfile /pki/server-ext.cnf -extensions v3_server
 # 3) Verification
 Run-Openssl verify -CAfile ca.crt server.crt
 Run-Openssl x509 -in server.crt -noout -subject -issuer -dates -ext "subjectAltName,extendedKeyUsage"
