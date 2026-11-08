@@ -21,6 +21,8 @@ def parse_args():
     p.add_argument("--idle-timeout", type=float, default=0,
                    help="stop after N seconds without messages (0 = never)")
     p.add_argument("--csv", help="write received messages to this CSV file")
+    p.add_argument("--username")
+    p.add_argument("--password")
     return p.parse_args()
 
 
@@ -38,6 +40,8 @@ def main():
                              "metric", "value", "msg_timestamp"])
 
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=args.client_id)
+    if args.username:
+        client.username_pw_set(args.username, args.password)
 
     def on_connect(client, userdata, flags, reason_code, properties):
         if reason_code.is_failure:

@@ -20,6 +20,8 @@ def parse_args():
     p.add_argument("--count", type=int, default=0, help="number of cycles (0 = infinite)")
     p.add_argument("--seed", type=int, default=42, help="seed for reproducible values")
     p.add_argument("--qos", type=int, default=1, choices=[0, 1, 2])
+    p.add_argument("--username")
+    p.add_argument("--password")
     return p.parse_args()
 
 
@@ -36,6 +38,8 @@ def main():
     topic_base = f"iot/{args.device_id.lower()}"
 
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=args.device_id)
+    if args.username:
+        client.username_pw_set(args.username, args.password)
 
     def on_connect(client, userdata, flags, reason_code, properties):
         if reason_code.is_failure:
