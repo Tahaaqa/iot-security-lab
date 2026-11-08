@@ -22,6 +22,9 @@ def parse_args():
     p.add_argument("--qos", type=int, default=1, choices=[0, 1, 2])
     p.add_argument("--username")
     p.add_argument("--password")
+    p.add_argument("--cafile", help="CA certificate used to verify the broker (enables TLS)")
+    p.add_argument("--certfile", help="client certificate (mutual TLS)")
+    p.add_argument("--keyfile", help="client private key (mutual TLS)")
     return p.parse_args()
 
 
@@ -40,7 +43,8 @@ def main():
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=args.device_id)
     if args.username:
         client.username_pw_set(args.username, args.password)
-
+    if args.cafile:
+        client.tls_set(ca_certs=args.cafile, certfile=args.certfile, keyfile=args.keyfile)
     def on_connect(client, userdata, flags, reason_code, properties):
         if reason_code.is_failure:
             print(f"[!] Connection refused: {reason_code}")

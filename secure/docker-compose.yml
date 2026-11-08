@@ -1,0 +1,19 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: mosquitto-secure
+    ports:
+      - "127.0.0.1:8883:8883"
+      - "192.168.56.1:8883:8883"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./certs/ca.crt:/mosquitto/certs/ca.crt:ro
+      - ./certs/server.crt:/mosquitto/certs/server.crt:ro
+      - ./certs/server.key:/mosquitto/certs/server.key:ro
+    restart: unless-stopped
+    networks:
+      - lab-net
+
+networks:
+  lab-net:
+    name: lab-net-secure
