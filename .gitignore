@@ -1,0 +1,18 @@
+﻿.venv/
+__pycache__/
+*.pyc
+
+# Private keys and certificate secrets: never commit
+*.key
+*.pem
+*.srl
+*.p12
+secure/certs/*
+!secure/certs/.gitkeep
+
+# Mosquitto password files
+passwd
+*.passwd
+
+# VS Code
+.vscode/
