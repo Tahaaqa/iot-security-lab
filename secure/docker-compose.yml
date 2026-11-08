@@ -21,12 +21,24 @@ services:
     mem_limit: 128m
     restart: unless-stopped
     networks:
-      - lab-net
+      devices:
+        aliases:
+          - mosquitto-lab
+      apps:
+        aliases:
+          - mosquitto-lab
+      edge: {}
 
 volumes:
   mosq-secure-files:
     external: true
 
 networks:
-  lab-net:
-    name: lab-net-secure
+  devices:
+    name: lab-devices
+    internal: true
+  apps:
+    name: lab-apps
+    internal: true
+  edge:
+    name: lab-edge

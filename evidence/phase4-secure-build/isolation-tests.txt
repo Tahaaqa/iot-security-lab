@@ -1,0 +1,8 @@
+=== Isolation tests - 2026-11-08 20:59:40 ===
+I1 devices -> broker (mosquitto-lab:8883)          CONNECTED mosquitto-lab:8883             expected: REACHABLE  OK
+I2 apps -> broker (mosquitto-lab:8883)             CONNECTED mosquitto-lab:8883             expected: REACHABLE  OK
+I3 devices -> internet (1.1.1.1:443)               FAILED 1.1.1.1: OSError                  expected: BLOCKED    OK
+I4 apps -> internet (1.1.1.1:443)                  FAILED 1.1.1.1: OSError                  expected: BLOCKED    OK
+I5 devices -> host published port (192.168.56.1)   FAILED 192.168.56.1: OSError             expected: BLOCKED    OK
+I6 devices -> apps container (probe-apps)          FAILED probe-apps: gaierror              expected: BLOCKED    OK
+C1 CONTROL default bridge -> internet (1.1.1.1:443) CONNECTED 1.1.1.1:443                    expected: REACHABLE  OK
