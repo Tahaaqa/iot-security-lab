@@ -1,0 +1,843 @@
+1794168300: mosquitto version 2.0.22 starting
+1794168300: Config loaded from /mosquitto/files/mosquitto.conf.
+1794168300: Opening ipv4 listen socket on port 8883.
+1794168300: Opening ipv6 listen socket on port 8883.
+1794168300: mosquitto version 2.0.22 running
+1794168300: Client connection from 172.21.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1794168300: Client connection from 172.21.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1794168333: New connection from 172.21.0.1:47008 on port 8883.
+1794168333: New client connected from 172.21.0.1:47008 as subscriber-01 (p2, c1, k60, u'dashboard').
+1794168333: No will message specified.
+1794168333: Sending CONNACK to subscriber-01 (0, 0)
+1794168333: Received SUBSCRIBE from subscriber-01
+1794168333: 	iot/+/temperature (QoS 1)
+1794168333: subscriber-01 1 iot/+/temperature
+1794168333: 	iot/+/humidity (QoS 1)
+1794168333: subscriber-01 1 iot/+/humidity
+1794168333: Sending SUBACK to subscriber-01
+1794168346: Received DISCONNECT from subscriber-01
+1794168346: Client subscriber-01 disconnected.
+1794168399: New connection from 172.21.0.1:43572 on port 8883.
+1794168399: New client connected from 172.21.0.1:43572 as subscriber-01 (p2, c1, k60, u'dashboard').
+1794168399: No will message specified.
+1794168399: Sending CONNACK to subscriber-01 (0, 0)
+1794168399: Received SUBSCRIBE from subscriber-01
+1794168399: 	iot/+/temperature (QoS 1)
+1794168399: subscriber-01 1 iot/+/temperature
+1794168399: 	iot/+/humidity (QoS 1)
+1794168399: subscriber-01 1 iot/+/humidity
+1794168399: Sending SUBACK to subscriber-01
+1794168400: New connection from 172.21.0.1:43578 on port 8883.
+1794168400: New client connected from 172.21.0.1:43578 as ESP32-01 (p2, c1, k60, u'esp32-01').
+1794168400: No will message specified.
+1794168400: Sending CONNACK to ESP32-01 (0, 0)
+1794168400: Received PUBLISH from ESP32-01 (d0, q1, r0, m1, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168400: Sending PUBLISH to subscriber-01 (d0, q1, r0, m1, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168400: Sending PUBACK to ESP32-01 (m1, rc0)
+1794168400: Received PUBACK from subscriber-01 (Mid: 1, RC:0)
+1794168400: Received PUBLISH from ESP32-01 (d0, q1, r0, m2, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168400: Sending PUBLISH to subscriber-01 (d0, q1, r0, m2, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168400: Sending PUBACK to ESP32-01 (m2, rc0)
+1794168400: Received PUBACK from subscriber-01 (Mid: 2, RC:0)
+1794168401: Received PUBLISH from ESP32-01 (d0, q1, r0, m3, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168401: Sending PUBLISH to subscriber-01 (d0, q1, r0, m3, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168401: Sending PUBACK to ESP32-01 (m3, rc0)
+1794168401: Received PUBLISH from ESP32-01 (d0, q1, r0, m4, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168401: Sending PUBLISH to subscriber-01 (d0, q1, r0, m4, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168401: Sending PUBACK to ESP32-01 (m4, rc0)
+1794168401: Received PUBACK from subscriber-01 (Mid: 3, RC:0)
+1794168401: Received PUBACK from subscriber-01 (Mid: 4, RC:0)
+1794168402: Received PUBLISH from ESP32-01 (d0, q1, r0, m5, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168402: Sending PUBLISH to subscriber-01 (d0, q1, r0, m5, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168402: Sending PUBACK to ESP32-01 (m5, rc0)
+1794168402: Received PUBACK from subscriber-01 (Mid: 5, RC:0)
+1794168402: Received PUBLISH from ESP32-01 (d0, q1, r0, m6, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168402: Sending PUBLISH to subscriber-01 (d0, q1, r0, m6, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168402: Sending PUBACK to ESP32-01 (m6, rc0)
+1794168402: Received PUBACK from subscriber-01 (Mid: 6, RC:0)
+1794168403: Received PUBLISH from ESP32-01 (d0, q1, r0, m7, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168403: Sending PUBLISH to subscriber-01 (d0, q1, r0, m7, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168403: Sending PUBACK to ESP32-01 (m7, rc0)
+1794168403: Received PUBACK from subscriber-01 (Mid: 7, RC:0)
+1794168403: Received PUBLISH from ESP32-01 (d0, q1, r0, m8, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168403: Sending PUBLISH to subscriber-01 (d0, q1, r0, m8, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168403: Sending PUBACK to ESP32-01 (m8, rc0)
+1794168403: Received PUBACK from subscriber-01 (Mid: 8, RC:0)
+1794168404: Received PUBLISH from ESP32-01 (d0, q1, r0, m9, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168404: Sending PUBLISH to subscriber-01 (d0, q1, r0, m9, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168404: Sending PUBACK to ESP32-01 (m9, rc0)
+1794168404: Received PUBLISH from ESP32-01 (d0, q1, r0, m10, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168404: Sending PUBLISH to subscriber-01 (d0, q1, r0, m10, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168404: Sending PUBACK to ESP32-01 (m10, rc0)
+1794168404: Received PUBACK from subscriber-01 (Mid: 9, RC:0)
+1794168404: Received PUBACK from subscriber-01 (Mid: 10, RC:0)
+1794168405: Received PUBLISH from ESP32-01 (d0, q1, r0, m11, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168405: Sending PUBLISH to subscriber-01 (d0, q1, r0, m11, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168405: Sending PUBACK to ESP32-01 (m11, rc0)
+1794168405: Received PUBLISH from ESP32-01 (d0, q1, r0, m12, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168405: Sending PUBLISH to subscriber-01 (d0, q1, r0, m12, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168405: Sending PUBACK to ESP32-01 (m12, rc0)
+1794168405: Received PUBACK from subscriber-01 (Mid: 11, RC:0)
+1794168405: Received PUBACK from subscriber-01 (Mid: 12, RC:0)
+1794168406: Received PUBLISH from ESP32-01 (d0, q1, r0, m13, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168406: Sending PUBLISH to subscriber-01 (d0, q1, r0, m13, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168406: Sending PUBACK to ESP32-01 (m13, rc0)
+1794168406: Received PUBACK from subscriber-01 (Mid: 13, RC:0)
+1794168406: Received PUBLISH from ESP32-01 (d0, q1, r0, m14, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168406: Sending PUBLISH to subscriber-01 (d0, q1, r0, m14, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168406: Sending PUBACK to ESP32-01 (m14, rc0)
+1794168406: Received PUBACK from subscriber-01 (Mid: 14, RC:0)
+1794168407: Received PUBLISH from ESP32-01 (d0, q1, r0, m15, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168407: Sending PUBLISH to subscriber-01 (d0, q1, r0, m15, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168407: Sending PUBACK to ESP32-01 (m15, rc0)
+1794168407: Received PUBLISH from ESP32-01 (d0, q1, r0, m16, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168407: Sending PUBLISH to subscriber-01 (d0, q1, r0, m16, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168407: Sending PUBACK to ESP32-01 (m16, rc0)
+1794168407: Received PUBACK from subscriber-01 (Mid: 15, RC:0)
+1794168407: Received PUBACK from subscriber-01 (Mid: 16, RC:0)
+1794168408: Received PUBLISH from ESP32-01 (d0, q1, r0, m17, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168408: Sending PUBLISH to subscriber-01 (d0, q1, r0, m17, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168408: Sending PUBACK to ESP32-01 (m17, rc0)
+1794168408: Received PUBACK from subscriber-01 (Mid: 17, RC:0)
+1794168408: Received PUBLISH from ESP32-01 (d0, q1, r0, m18, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168408: Sending PUBLISH to subscriber-01 (d0, q1, r0, m18, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168408: Sending PUBACK to ESP32-01 (m18, rc0)
+1794168408: Received PUBACK from subscriber-01 (Mid: 18, RC:0)
+1794168409: Received PUBLISH from ESP32-01 (d0, q1, r0, m19, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168409: Sending PUBLISH to subscriber-01 (d0, q1, r0, m19, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168409: Sending PUBACK to ESP32-01 (m19, rc0)
+1794168409: Received PUBLISH from ESP32-01 (d0, q1, r0, m20, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168409: Sending PUBLISH to subscriber-01 (d0, q1, r0, m20, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168409: Sending PUBACK to ESP32-01 (m20, rc0)
+1794168409: Received PUBACK from subscriber-01 (Mid: 19, RC:0)
+1794168409: Received PUBACK from subscriber-01 (Mid: 20, RC:0)
+1794168410: Received PUBLISH from ESP32-01 (d0, q1, r0, m21, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168410: Sending PUBLISH to subscriber-01 (d0, q1, r0, m21, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168410: Sending PUBACK to ESP32-01 (m21, rc0)
+1794168410: Received PUBACK from subscriber-01 (Mid: 21, RC:0)
+1794168410: Received PUBLISH from ESP32-01 (d0, q1, r0, m22, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168410: Sending PUBLISH to subscriber-01 (d0, q1, r0, m22, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168410: Sending PUBACK to ESP32-01 (m22, rc0)
+1794168410: Received PUBACK from subscriber-01 (Mid: 22, RC:0)
+1794168411: Received PUBLISH from ESP32-01 (d0, q1, r0, m23, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168411: Sending PUBLISH to subscriber-01 (d0, q1, r0, m23, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168411: Sending PUBACK to ESP32-01 (m23, rc0)
+1794168411: Received PUBACK from subscriber-01 (Mid: 23, RC:0)
+1794168411: Received PUBLISH from ESP32-01 (d0, q1, r0, m24, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168411: Sending PUBLISH to subscriber-01 (d0, q1, r0, m24, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168411: Sending PUBACK to ESP32-01 (m24, rc0)
+1794168411: Received PUBACK from subscriber-01 (Mid: 24, RC:0)
+1794168412: Received PUBLISH from ESP32-01 (d0, q1, r0, m25, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168412: Sending PUBLISH to subscriber-01 (d0, q1, r0, m25, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168412: Sending PUBACK to ESP32-01 (m25, rc0)
+1794168412: Received PUBACK from subscriber-01 (Mid: 25, RC:0)
+1794168412: Received PUBLISH from ESP32-01 (d0, q1, r0, m26, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168412: Sending PUBLISH to subscriber-01 (d0, q1, r0, m26, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168412: Sending PUBACK to ESP32-01 (m26, rc0)
+1794168412: Received PUBACK from subscriber-01 (Mid: 26, RC:0)
+1794168413: Received PUBLISH from ESP32-01 (d0, q1, r0, m27, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168413: Sending PUBLISH to subscriber-01 (d0, q1, r0, m27, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168413: Sending PUBACK to ESP32-01 (m27, rc0)
+1794168413: Received PUBACK from subscriber-01 (Mid: 27, RC:0)
+1794168413: Received PUBLISH from ESP32-01 (d0, q1, r0, m28, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168413: Sending PUBLISH to subscriber-01 (d0, q1, r0, m28, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168413: Sending PUBACK to ESP32-01 (m28, rc0)
+1794168413: Received PUBACK from subscriber-01 (Mid: 28, RC:0)
+1794168414: Received PUBLISH from ESP32-01 (d0, q1, r0, m29, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168414: Sending PUBLISH to subscriber-01 (d0, q1, r0, m29, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168414: Sending PUBACK to ESP32-01 (m29, rc0)
+1794168414: Received PUBLISH from ESP32-01 (d0, q1, r0, m30, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168414: Sending PUBLISH to subscriber-01 (d0, q1, r0, m30, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168414: Sending PUBACK to ESP32-01 (m30, rc0)
+1794168414: Received PUBACK from subscriber-01 (Mid: 29, RC:0)
+1794168414: Received PUBACK from subscriber-01 (Mid: 30, RC:0)
+1794168415: Received PUBLISH from ESP32-01 (d0, q1, r0, m31, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168415: Sending PUBLISH to subscriber-01 (d0, q1, r0, m31, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168415: Sending PUBACK to ESP32-01 (m31, rc0)
+1794168415: Received PUBACK from subscriber-01 (Mid: 31, RC:0)
+1794168415: Received PUBLISH from ESP32-01 (d0, q1, r0, m32, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168415: Sending PUBLISH to subscriber-01 (d0, q1, r0, m32, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168415: Sending PUBACK to ESP32-01 (m32, rc0)
+1794168415: Received PUBACK from subscriber-01 (Mid: 32, RC:0)
+1794168416: Received PUBLISH from ESP32-01 (d0, q1, r0, m33, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168416: Sending PUBLISH to subscriber-01 (d0, q1, r0, m33, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168416: Sending PUBACK to ESP32-01 (m33, rc0)
+1794168416: Received PUBLISH from ESP32-01 (d0, q1, r0, m34, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168416: Sending PUBLISH to subscriber-01 (d0, q1, r0, m34, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168416: Sending PUBACK to ESP32-01 (m34, rc0)
+1794168416: Received PUBACK from subscriber-01 (Mid: 33, RC:0)
+1794168416: Received PUBACK from subscriber-01 (Mid: 34, RC:0)
+1794168417: Received PUBLISH from ESP32-01 (d0, q1, r0, m35, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168417: Sending PUBLISH to subscriber-01 (d0, q1, r0, m35, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168417: Sending PUBACK to ESP32-01 (m35, rc0)
+1794168417: Received PUBLISH from ESP32-01 (d0, q1, r0, m36, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168417: Sending PUBLISH to subscriber-01 (d0, q1, r0, m36, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168417: Sending PUBACK to ESP32-01 (m36, rc0)
+1794168417: Received PUBACK from subscriber-01 (Mid: 35, RC:0)
+1794168417: Received PUBACK from subscriber-01 (Mid: 36, RC:0)
+1794168418: Received PUBLISH from ESP32-01 (d0, q1, r0, m37, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168418: Sending PUBLISH to subscriber-01 (d0, q1, r0, m37, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168418: Sending PUBACK to ESP32-01 (m37, rc0)
+1794168418: Received PUBACK from subscriber-01 (Mid: 37, RC:0)
+1794168418: Received PUBLISH from ESP32-01 (d0, q1, r0, m38, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168418: Sending PUBLISH to subscriber-01 (d0, q1, r0, m38, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168418: Sending PUBACK to ESP32-01 (m38, rc0)
+1794168418: Received PUBACK from subscriber-01 (Mid: 38, RC:0)
+1794168419: Received PUBLISH from ESP32-01 (d0, q1, r0, m39, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168419: Sending PUBLISH to subscriber-01 (d0, q1, r0, m39, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168419: Sending PUBACK to ESP32-01 (m39, rc0)
+1794168419: Received PUBACK from subscriber-01 (Mid: 39, RC:0)
+1794168419: Received PUBLISH from ESP32-01 (d0, q1, r0, m40, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168419: Sending PUBLISH to subscriber-01 (d0, q1, r0, m40, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168419: Sending PUBACK to ESP32-01 (m40, rc0)
+1794168419: Received PUBACK from subscriber-01 (Mid: 40, RC:0)
+1794168420: Received PUBLISH from ESP32-01 (d0, q1, r0, m41, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168420: Sending PUBLISH to subscriber-01 (d0, q1, r0, m41, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168420: Sending PUBACK to ESP32-01 (m41, rc0)
+1794168420: Received PUBLISH from ESP32-01 (d0, q1, r0, m42, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168420: Sending PUBLISH to subscriber-01 (d0, q1, r0, m42, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168420: Sending PUBACK to ESP32-01 (m42, rc0)
+1794168420: Received PUBACK from subscriber-01 (Mid: 41, RC:0)
+1794168420: Received PUBACK from subscriber-01 (Mid: 42, RC:0)
+1794168421: Received PUBLISH from ESP32-01 (d0, q1, r0, m43, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168421: Sending PUBLISH to subscriber-01 (d0, q1, r0, m43, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168421: Sending PUBACK to ESP32-01 (m43, rc0)
+1794168421: Received PUBLISH from ESP32-01 (d0, q1, r0, m44, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168421: Sending PUBLISH to subscriber-01 (d0, q1, r0, m44, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168421: Sending PUBACK to ESP32-01 (m44, rc0)
+1794168421: Received PUBACK from subscriber-01 (Mid: 43, RC:0)
+1794168421: Received PUBACK from subscriber-01 (Mid: 44, RC:0)
+1794168422: Received PUBLISH from ESP32-01 (d0, q1, r0, m45, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168422: Sending PUBLISH to subscriber-01 (d0, q1, r0, m45, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168422: Sending PUBACK to ESP32-01 (m45, rc0)
+1794168422: Received PUBACK from subscriber-01 (Mid: 45, RC:0)
+1794168422: Received PUBLISH from ESP32-01 (d0, q1, r0, m46, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168422: Sending PUBLISH to subscriber-01 (d0, q1, r0, m46, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168422: Sending PUBACK to ESP32-01 (m46, rc0)
+1794168422: Received PUBACK from subscriber-01 (Mid: 46, RC:0)
+1794168423: Received PUBLISH from ESP32-01 (d0, q1, r0, m47, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168423: Sending PUBLISH to subscriber-01 (d0, q1, r0, m47, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168423: Sending PUBACK to ESP32-01 (m47, rc0)
+1794168423: Received PUBLISH from ESP32-01 (d0, q1, r0, m48, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168423: Sending PUBLISH to subscriber-01 (d0, q1, r0, m48, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168423: Sending PUBACK to ESP32-01 (m48, rc0)
+1794168423: Received PUBACK from subscriber-01 (Mid: 47, RC:0)
+1794168423: Received PUBACK from subscriber-01 (Mid: 48, RC:0)
+1794168424: Received PUBLISH from ESP32-01 (d0, q1, r0, m49, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168424: Sending PUBLISH to subscriber-01 (d0, q1, r0, m49, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168424: Sending PUBACK to ESP32-01 (m49, rc0)
+1794168424: Received PUBLISH from ESP32-01 (d0, q1, r0, m50, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168424: Sending PUBLISH to subscriber-01 (d0, q1, r0, m50, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168424: Sending PUBACK to ESP32-01 (m50, rc0)
+1794168424: Received PUBACK from subscriber-01 (Mid: 49, RC:0)
+1794168424: Received PUBACK from subscriber-01 (Mid: 50, RC:0)
+1794168425: Received PUBLISH from ESP32-01 (d0, q1, r0, m51, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168425: Sending PUBLISH to subscriber-01 (d0, q1, r0, m51, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168425: Sending PUBACK to ESP32-01 (m51, rc0)
+1794168425: Received PUBLISH from ESP32-01 (d0, q1, r0, m52, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168425: Sending PUBLISH to subscriber-01 (d0, q1, r0, m52, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168425: Sending PUBACK to ESP32-01 (m52, rc0)
+1794168425: Received PUBACK from subscriber-01 (Mid: 51, RC:0)
+1794168425: Received PUBACK from subscriber-01 (Mid: 52, RC:0)
+1794168426: Received PUBLISH from ESP32-01 (d0, q1, r0, m53, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168426: Sending PUBLISH to subscriber-01 (d0, q1, r0, m53, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168426: Sending PUBACK to ESP32-01 (m53, rc0)
+1794168426: Received PUBACK from subscriber-01 (Mid: 53, RC:0)
+1794168426: Received PUBLISH from ESP32-01 (d0, q1, r0, m54, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168426: Sending PUBLISH to subscriber-01 (d0, q1, r0, m54, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168426: Sending PUBACK to ESP32-01 (m54, rc0)
+1794168426: Received PUBACK from subscriber-01 (Mid: 54, RC:0)
+1794168427: Received PUBLISH from ESP32-01 (d0, q1, r0, m55, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168427: Sending PUBLISH to subscriber-01 (d0, q1, r0, m55, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168427: Sending PUBACK to ESP32-01 (m55, rc0)
+1794168427: Received PUBACK from subscriber-01 (Mid: 55, RC:0)
+1794168427: Received PUBLISH from ESP32-01 (d0, q1, r0, m56, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168427: Sending PUBLISH to subscriber-01 (d0, q1, r0, m56, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168427: Sending PUBACK to ESP32-01 (m56, rc0)
+1794168427: Received PUBACK from subscriber-01 (Mid: 56, RC:0)
+1794168428: Received PUBLISH from ESP32-01 (d0, q1, r0, m57, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168428: Sending PUBLISH to subscriber-01 (d0, q1, r0, m57, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168428: Sending PUBACK to ESP32-01 (m57, rc0)
+1794168428: Received PUBLISH from ESP32-01 (d0, q1, r0, m58, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168428: Sending PUBLISH to subscriber-01 (d0, q1, r0, m58, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168428: Sending PUBACK to ESP32-01 (m58, rc0)
+1794168428: Received PUBACK from subscriber-01 (Mid: 57, RC:0)
+1794168428: Received PUBACK from subscriber-01 (Mid: 58, RC:0)
+1794168429: Received PUBLISH from ESP32-01 (d0, q1, r0, m59, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168429: Sending PUBLISH to subscriber-01 (d0, q1, r0, m59, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168429: Sending PUBACK to ESP32-01 (m59, rc0)
+1794168429: Received PUBACK from subscriber-01 (Mid: 59, RC:0)
+1794168429: Received PUBLISH from ESP32-01 (d0, q1, r0, m60, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168429: Sending PUBLISH to subscriber-01 (d0, q1, r0, m60, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168429: Sending PUBACK to ESP32-01 (m60, rc0)
+1794168429: Received PUBACK from subscriber-01 (Mid: 60, RC:0)
+1794168431: Received DISCONNECT from ESP32-01
+1794168431: Client ESP32-01 disconnected.
+1794168445: Received DISCONNECT from subscriber-01
+1794168445: Client subscriber-01 disconnected.
+1794168477: New connection from 172.21.0.1:36338 on port 8883.
+1794168477: New client connected from 172.21.0.1:36338 as subscriber-01 (p2, c1, k60, u'dashboard').
+1794168477: No will message specified.
+1794168477: Sending CONNACK to subscriber-01 (0, 0)
+1794168477: Received SUBSCRIBE from subscriber-01
+1794168477: 	iot/+/temperature (QoS 1)
+1794168477: subscriber-01 1 iot/+/temperature
+1794168477: 	iot/+/humidity (QoS 1)
+1794168477: subscriber-01 1 iot/+/humidity
+1794168477: Sending SUBACK to subscriber-01
+1794168478: New connection from 172.21.0.1:36344 on port 8883.
+1794168478: New client connected from 172.21.0.1:36344 as ESP32-01 (p2, c1, k60, u'esp32-01').
+1794168478: No will message specified.
+1794168478: Sending CONNACK to ESP32-01 (0, 0)
+1794168478: Received PUBLISH from ESP32-01 (d0, q1, r0, m1, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168478: Sending PUBLISH to subscriber-01 (d0, q1, r0, m1, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168478: Sending PUBACK to ESP32-01 (m1, rc0)
+1794168478: Received PUBACK from subscriber-01 (Mid: 1, RC:0)
+1794168478: Received PUBLISH from ESP32-01 (d0, q1, r0, m2, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168478: Sending PUBLISH to subscriber-01 (d0, q1, r0, m2, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168478: Sending PUBACK to ESP32-01 (m2, rc0)
+1794168478: Received PUBACK from subscriber-01 (Mid: 2, RC:0)
+1794168479: Received PUBLISH from ESP32-01 (d0, q1, r0, m3, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168479: Sending PUBLISH to subscriber-01 (d0, q1, r0, m3, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168479: Sending PUBACK to ESP32-01 (m3, rc0)
+1794168479: Received PUBLISH from ESP32-01 (d0, q1, r0, m4, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168479: Sending PUBLISH to subscriber-01 (d0, q1, r0, m4, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168479: Sending PUBACK to ESP32-01 (m4, rc0)
+1794168479: Received PUBACK from subscriber-01 (Mid: 3, RC:0)
+1794168479: Received PUBACK from subscriber-01 (Mid: 4, RC:0)
+1794168480: Received PUBLISH from ESP32-01 (d0, q1, r0, m5, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168480: Sending PUBLISH to subscriber-01 (d0, q1, r0, m5, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168480: Sending PUBACK to ESP32-01 (m5, rc0)
+1794168480: Received PUBACK from subscriber-01 (Mid: 5, RC:0)
+1794168480: Received PUBLISH from ESP32-01 (d0, q1, r0, m6, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168480: Sending PUBLISH to subscriber-01 (d0, q1, r0, m6, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168480: Sending PUBACK to ESP32-01 (m6, rc0)
+1794168480: Received PUBACK from subscriber-01 (Mid: 6, RC:0)
+1794168481: Received PUBLISH from ESP32-01 (d0, q1, r0, m7, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168481: Sending PUBLISH to subscriber-01 (d0, q1, r0, m7, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168481: Sending PUBACK to ESP32-01 (m7, rc0)
+1794168481: Received PUBACK from subscriber-01 (Mid: 7, RC:0)
+1794168481: Received PUBLISH from ESP32-01 (d0, q1, r0, m8, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168481: Sending PUBLISH to subscriber-01 (d0, q1, r0, m8, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168481: Sending PUBACK to ESP32-01 (m8, rc0)
+1794168481: Received PUBACK from subscriber-01 (Mid: 8, RC:0)
+1794168482: Received PUBLISH from ESP32-01 (d0, q1, r0, m9, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168482: Sending PUBLISH to subscriber-01 (d0, q1, r0, m9, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168482: Sending PUBACK to ESP32-01 (m9, rc0)
+1794168482: Received PUBLISH from ESP32-01 (d0, q1, r0, m10, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168482: Sending PUBLISH to subscriber-01 (d0, q1, r0, m10, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168482: Sending PUBACK to ESP32-01 (m10, rc0)
+1794168482: Received PUBACK from subscriber-01 (Mid: 9, RC:0)
+1794168482: Received PUBACK from subscriber-01 (Mid: 10, RC:0)
+1794168483: Received PUBLISH from ESP32-01 (d0, q1, r0, m11, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168483: Sending PUBLISH to subscriber-01 (d0, q1, r0, m11, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168483: Sending PUBACK to ESP32-01 (m11, rc0)
+1794168483: Received PUBLISH from ESP32-01 (d0, q1, r0, m12, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168483: Sending PUBLISH to subscriber-01 (d0, q1, r0, m12, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168483: Sending PUBACK to ESP32-01 (m12, rc0)
+1794168483: Received PUBACK from subscriber-01 (Mid: 11, RC:0)
+1794168483: Received PUBACK from subscriber-01 (Mid: 12, RC:0)
+1794168484: Received PUBLISH from ESP32-01 (d0, q1, r0, m13, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168484: Sending PUBLISH to subscriber-01 (d0, q1, r0, m13, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168484: Sending PUBACK to ESP32-01 (m13, rc0)
+1794168484: Received PUBLISH from ESP32-01 (d0, q1, r0, m14, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168484: Sending PUBLISH to subscriber-01 (d0, q1, r0, m14, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168484: Sending PUBACK to ESP32-01 (m14, rc0)
+1794168484: Received PUBACK from subscriber-01 (Mid: 13, RC:0)
+1794168484: Received PUBACK from subscriber-01 (Mid: 14, RC:0)
+1794168485: Received PUBLISH from ESP32-01 (d0, q1, r0, m15, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168485: Sending PUBLISH to subscriber-01 (d0, q1, r0, m15, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168485: Sending PUBACK to ESP32-01 (m15, rc0)
+1794168485: Received PUBACK from subscriber-01 (Mid: 15, RC:0)
+1794168485: Received PUBLISH from ESP32-01 (d0, q1, r0, m16, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168485: Sending PUBLISH to subscriber-01 (d0, q1, r0, m16, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168485: Sending PUBACK to ESP32-01 (m16, rc0)
+1794168485: Received PUBACK from subscriber-01 (Mid: 16, RC:0)
+1794168486: Received PUBLISH from ESP32-01 (d0, q1, r0, m17, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168486: Sending PUBLISH to subscriber-01 (d0, q1, r0, m17, 'iot/esp32-01/temperature', ... (92 bytes))
+1794168486: Sending PUBACK to ESP32-01 (m17, rc0)
+1794168486: Received PUBLISH from ESP32-01 (d0, q1, r0, m18, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168486: Sending PUBLISH to subscriber-01 (d0, q1, r0, m18, 'iot/esp32-01/humidity', ... (89 bytes))
+1794168486: Sending PUBACK to ESP32-01 (m18, rc0)
+1794168486: Received PUBACK from subscriber-01 (Mid: 17, RC:0)
+1794168486: Received PUBACK from subscriber-01 (Mid: 18, RC:0)
+1794168487: Received PUBLISH from ESP32-01 (d0, q1, r0, m19, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168487: Sending PUBLISH to subscriber-01 (d0, q1, r0, m19, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168487: Sending PUBACK to ESP32-01 (m19, rc0)
+1794168487: Received PUBLISH from ESP32-01 (d0, q1, r0, m20, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168487: Sending PUBLISH to subscriber-01 (d0, q1, r0, m20, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168487: Sending PUBACK to ESP32-01 (m20, rc0)
+1794168487: Received PUBACK from subscriber-01 (Mid: 19, RC:0)
+1794168487: Received PUBACK from subscriber-01 (Mid: 20, RC:0)
+1794168488: Received PUBLISH from ESP32-01 (d0, q1, r0, m21, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168488: Sending PUBLISH to subscriber-01 (d0, q1, r0, m21, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168488: Sending PUBACK to ESP32-01 (m21, rc0)
+1794168488: Received PUBLISH from ESP32-01 (d0, q1, r0, m22, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168488: Sending PUBLISH to subscriber-01 (d0, q1, r0, m22, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168488: Sending PUBACK to ESP32-01 (m22, rc0)
+1794168488: Received PUBACK from subscriber-01 (Mid: 21, RC:0)
+1794168488: Received PUBACK from subscriber-01 (Mid: 22, RC:0)
+1794168489: Received PUBLISH from ESP32-01 (d0, q1, r0, m23, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168489: Sending PUBLISH to subscriber-01 (d0, q1, r0, m23, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168489: Sending PUBACK to ESP32-01 (m23, rc0)
+1794168489: Received PUBLISH from ESP32-01 (d0, q1, r0, m24, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168489: Sending PUBLISH to subscriber-01 (d0, q1, r0, m24, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168489: Sending PUBACK to ESP32-01 (m24, rc0)
+1794168489: Received PUBACK from subscriber-01 (Mid: 23, RC:0)
+1794168489: Received PUBACK from subscriber-01 (Mid: 24, RC:0)
+1794168490: Received PUBLISH from ESP32-01 (d0, q1, r0, m25, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168490: Sending PUBLISH to subscriber-01 (d0, q1, r0, m25, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168490: Sending PUBACK to ESP32-01 (m25, rc0)
+1794168490: Received PUBACK from subscriber-01 (Mid: 25, RC:0)
+1794168490: Received PUBLISH from ESP32-01 (d0, q1, r0, m26, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168490: Sending PUBLISH to subscriber-01 (d0, q1, r0, m26, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168490: Sending PUBACK to ESP32-01 (m26, rc0)
+1794168490: Received PUBACK from subscriber-01 (Mid: 26, RC:0)
+1794168491: Received PUBLISH from ESP32-01 (d0, q1, r0, m27, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168491: Sending PUBLISH to subscriber-01 (d0, q1, r0, m27, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168491: Sending PUBACK to ESP32-01 (m27, rc0)
+1794168491: Received PUBLISH from ESP32-01 (d0, q1, r0, m28, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168491: Sending PUBLISH to subscriber-01 (d0, q1, r0, m28, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168491: Sending PUBACK to ESP32-01 (m28, rc0)
+1794168491: Received PUBACK from subscriber-01 (Mid: 27, RC:0)
+1794168491: Received PUBACK from subscriber-01 (Mid: 28, RC:0)
+1794168492: Received PUBLISH from ESP32-01 (d0, q1, r0, m29, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168492: Sending PUBLISH to subscriber-01 (d0, q1, r0, m29, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168492: Sending PUBACK to ESP32-01 (m29, rc0)
+1794168492: Received PUBLISH from ESP32-01 (d0, q1, r0, m30, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168492: Sending PUBLISH to subscriber-01 (d0, q1, r0, m30, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168492: Sending PUBACK to ESP32-01 (m30, rc0)
+1794168492: Received PUBACK from subscriber-01 (Mid: 29, RC:0)
+1794168492: Received PUBACK from subscriber-01 (Mid: 30, RC:0)
+1794168493: Received PUBLISH from ESP32-01 (d0, q1, r0, m31, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168493: Sending PUBLISH to subscriber-01 (d0, q1, r0, m31, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168493: Sending PUBACK to ESP32-01 (m31, rc0)
+1794168493: Received PUBLISH from ESP32-01 (d0, q1, r0, m32, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168493: Sending PUBLISH to subscriber-01 (d0, q1, r0, m32, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168493: Sending PUBACK to ESP32-01 (m32, rc0)
+1794168493: Received PUBACK from subscriber-01 (Mid: 31, RC:0)
+1794168493: Received PUBACK from subscriber-01 (Mid: 32, RC:0)
+1794168494: Received PUBLISH from ESP32-01 (d0, q1, r0, m33, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168494: Sending PUBLISH to subscriber-01 (d0, q1, r0, m33, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168494: Sending PUBACK to ESP32-01 (m33, rc0)
+1794168494: Received PUBLISH from ESP32-01 (d0, q1, r0, m34, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168494: Sending PUBLISH to subscriber-01 (d0, q1, r0, m34, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168494: Sending PUBACK to ESP32-01 (m34, rc0)
+1794168494: Received PUBACK from subscriber-01 (Mid: 33, RC:0)
+1794168494: Received PUBACK from subscriber-01 (Mid: 34, RC:0)
+1794168495: Received PUBLISH from ESP32-01 (d0, q1, r0, m35, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168495: Sending PUBLISH to subscriber-01 (d0, q1, r0, m35, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168495: Sending PUBACK to ESP32-01 (m35, rc0)
+1794168495: Received PUBLISH from ESP32-01 (d0, q1, r0, m36, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168495: Sending PUBLISH to subscriber-01 (d0, q1, r0, m36, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168495: Sending PUBACK to ESP32-01 (m36, rc0)
+1794168495: Received PUBACK from subscriber-01 (Mid: 35, RC:0)
+1794168495: Received PUBACK from subscriber-01 (Mid: 36, RC:0)
+1794168496: Received PUBLISH from ESP32-01 (d0, q1, r0, m37, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168496: Sending PUBLISH to subscriber-01 (d0, q1, r0, m37, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168496: Sending PUBACK to ESP32-01 (m37, rc0)
+1794168496: Received PUBACK from subscriber-01 (Mid: 37, RC:0)
+1794168496: Received PUBLISH from ESP32-01 (d0, q1, r0, m38, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168496: Sending PUBLISH to subscriber-01 (d0, q1, r0, m38, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168496: Sending PUBACK to ESP32-01 (m38, rc0)
+1794168496: Received PUBACK from subscriber-01 (Mid: 38, RC:0)
+1794168497: Received PUBLISH from ESP32-01 (d0, q1, r0, m39, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168497: Sending PUBLISH to subscriber-01 (d0, q1, r0, m39, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168497: Sending PUBACK to ESP32-01 (m39, rc0)
+1794168497: Received PUBACK from subscriber-01 (Mid: 39, RC:0)
+1794168497: Received PUBLISH from ESP32-01 (d0, q1, r0, m40, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168497: Sending PUBLISH to subscriber-01 (d0, q1, r0, m40, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168497: Sending PUBACK to ESP32-01 (m40, rc0)
+1794168497: Received PUBACK from subscriber-01 (Mid: 40, RC:0)
+1794168498: Received PUBLISH from ESP32-01 (d0, q1, r0, m41, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168498: Sending PUBLISH to subscriber-01 (d0, q1, r0, m41, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168498: Sending PUBACK to ESP32-01 (m41, rc0)
+1794168498: Received PUBLISH from ESP32-01 (d0, q1, r0, m42, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168498: Sending PUBLISH to subscriber-01 (d0, q1, r0, m42, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168498: Sending PUBACK to ESP32-01 (m42, rc0)
+1794168498: Received PUBACK from subscriber-01 (Mid: 41, RC:0)
+1794168498: Received PUBACK from subscriber-01 (Mid: 42, RC:0)
+1794168499: Received PUBLISH from ESP32-01 (d0, q1, r0, m43, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168499: Sending PUBLISH to subscriber-01 (d0, q1, r0, m43, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168499: Sending PUBACK to ESP32-01 (m43, rc0)
+1794168499: Received PUBACK from subscriber-01 (Mid: 43, RC:0)
+1794168499: Received PUBLISH from ESP32-01 (d0, q1, r0, m44, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168499: Sending PUBLISH to subscriber-01 (d0, q1, r0, m44, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168499: Sending PUBACK to ESP32-01 (m44, rc0)
+1794168499: Received PUBACK from subscriber-01 (Mid: 44, RC:0)
+1794168500: Received PUBLISH from ESP32-01 (d0, q1, r0, m45, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168500: Sending PUBLISH to subscriber-01 (d0, q1, r0, m45, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168500: Sending PUBACK to ESP32-01 (m45, rc0)
+1794168500: Received PUBACK from subscriber-01 (Mid: 45, RC:0)
+1794168500: Received PUBLISH from ESP32-01 (d0, q1, r0, m46, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168500: Sending PUBLISH to subscriber-01 (d0, q1, r0, m46, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168500: Sending PUBACK to ESP32-01 (m46, rc0)
+1794168500: Received PUBACK from subscriber-01 (Mid: 46, RC:0)
+1794168501: Received PUBLISH from ESP32-01 (d0, q1, r0, m47, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168501: Sending PUBLISH to subscriber-01 (d0, q1, r0, m47, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168501: Sending PUBACK to ESP32-01 (m47, rc0)
+1794168501: Received PUBACK from subscriber-01 (Mid: 47, RC:0)
+1794168501: Received PUBLISH from ESP32-01 (d0, q1, r0, m48, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168501: Sending PUBLISH to subscriber-01 (d0, q1, r0, m48, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168501: Sending PUBACK to ESP32-01 (m48, rc0)
+1794168501: Received PUBACK from subscriber-01 (Mid: 48, RC:0)
+1794168502: Received PUBLISH from ESP32-01 (d0, q1, r0, m49, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168502: Sending PUBLISH to subscriber-01 (d0, q1, r0, m49, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168502: Sending PUBACK to ESP32-01 (m49, rc0)
+1794168502: Received PUBLISH from ESP32-01 (d0, q1, r0, m50, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168502: Sending PUBLISH to subscriber-01 (d0, q1, r0, m50, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168502: Sending PUBACK to ESP32-01 (m50, rc0)
+1794168502: Received PUBACK from subscriber-01 (Mid: 49, RC:0)
+1794168502: Received PUBACK from subscriber-01 (Mid: 50, RC:0)
+1794168503: Received PUBLISH from ESP32-01 (d0, q1, r0, m51, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168503: Sending PUBLISH to subscriber-01 (d0, q1, r0, m51, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168503: Sending PUBACK to ESP32-01 (m51, rc0)
+1794168503: Received PUBACK from subscriber-01 (Mid: 51, RC:0)
+1794168503: Received PUBLISH from ESP32-01 (d0, q1, r0, m52, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168503: Sending PUBLISH to subscriber-01 (d0, q1, r0, m52, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168503: Sending PUBACK to ESP32-01 (m52, rc0)
+1794168503: Received PUBACK from subscriber-01 (Mid: 52, RC:0)
+1794168504: Received PUBLISH from ESP32-01 (d0, q1, r0, m53, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168504: Sending PUBLISH to subscriber-01 (d0, q1, r0, m53, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168504: Sending PUBACK to ESP32-01 (m53, rc0)
+1794168504: Received PUBLISH from ESP32-01 (d0, q1, r0, m54, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168504: Sending PUBLISH to subscriber-01 (d0, q1, r0, m54, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168504: Sending PUBACK to ESP32-01 (m54, rc0)
+1794168504: Received PUBACK from subscriber-01 (Mid: 53, RC:0)
+1794168504: Received PUBACK from subscriber-01 (Mid: 54, RC:0)
+1794168505: Received PUBLISH from ESP32-01 (d0, q1, r0, m55, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168505: Sending PUBLISH to subscriber-01 (d0, q1, r0, m55, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168505: Sending PUBACK to ESP32-01 (m55, rc0)
+1794168505: Received PUBACK from subscriber-01 (Mid: 55, RC:0)
+1794168505: Received PUBLISH from ESP32-01 (d0, q1, r0, m56, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168505: Sending PUBLISH to subscriber-01 (d0, q1, r0, m56, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168505: Sending PUBACK to ESP32-01 (m56, rc0)
+1794168505: Received PUBACK from subscriber-01 (Mid: 56, RC:0)
+1794168506: Received PUBLISH from ESP32-01 (d0, q1, r0, m57, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168506: Sending PUBLISH to subscriber-01 (d0, q1, r0, m57, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168506: Sending PUBACK to ESP32-01 (m57, rc0)
+1794168506: Received PUBACK from subscriber-01 (Mid: 57, RC:0)
+1794168506: Received PUBLISH from ESP32-01 (d0, q1, r0, m58, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168506: Sending PUBLISH to subscriber-01 (d0, q1, r0, m58, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168506: Sending PUBACK to ESP32-01 (m58, rc0)
+1794168506: Received PUBACK from subscriber-01 (Mid: 58, RC:0)
+1794168507: Received PUBLISH from ESP32-01 (d0, q1, r0, m59, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168507: Sending PUBLISH to subscriber-01 (d0, q1, r0, m59, 'iot/esp32-01/temperature', ... (93 bytes))
+1794168507: Sending PUBACK to ESP32-01 (m59, rc0)
+1794168507: Received PUBACK from subscriber-01 (Mid: 59, RC:0)
+1794168507: Received PUBLISH from ESP32-01 (d0, q1, r0, m60, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168507: Sending PUBLISH to subscriber-01 (d0, q1, r0, m60, 'iot/esp32-01/humidity', ... (90 bytes))
+1794168507: Sending PUBACK to ESP32-01 (m60, rc0)
+1794168507: Received PUBACK from subscriber-01 (Mid: 60, RC:0)
+1794168508: Received DISCONNECT from ESP32-01
+1794168508: Client ESP32-01 disconnected.
+1794168523: Received DISCONNECT from subscriber-01
+1794168523: Client subscriber-01 disconnected.
+1794168650: New connection from 172.21.0.1:56004 on port 8883.
+1794168650: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168650: Client <unknown> disconnected: Protocol error.
+1794168663: New connection from 172.21.0.1:52826 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00009C:SSL routines::http request
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40184 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40196 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40198 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40208 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40216 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40228 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40234 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40244 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40258 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40260 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40272 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40284 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40300 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40304 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40310 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40312 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40314 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40328 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40344 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40354 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40370 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40376 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40380 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40392 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40398 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40408 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40422 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40428 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40436 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40452 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40456 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40460 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40462 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40464 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00010B:SSL routines::wrong version number
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40478 on port 8883.
+1794168669: New connection from 172.21.0.1:40494 on port 8883.
+1794168669: New connection from 172.21.0.1:40506 on port 8883.
+1794168669: New connection from 172.21.0.1:40516 on port 8883.
+1794168669: New connection from 172.21.0.1:40532 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00010B:SSL routines::wrong version number
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40542 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40558 on port 8883.
+1794168669: New connection from 172.21.0.1:40574 on port 8883.
+1794168669: New connection from 172.21.0.1:40580 on port 8883.
+1794168669: New connection from 172.21.0.1:40588 on port 8883.
+1794168669: New connection from 172.21.0.1:40594 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40606 on port 8883.
+1794168669: New connection from 172.21.0.1:40628 on port 8883.
+1794168669: New connection from 172.21.0.1:40618 on port 8883.
+1794168669: New connection from 172.21.0.1:40640 on port 8883.
+1794168669: New connection from 172.21.0.1:40646 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40650 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40662 on port 8883.
+1794168669: New connection from 172.21.0.1:40666 on port 8883.
+1794168669: New connection from 172.21.0.1:40668 on port 8883.
+1794168669: New connection from 172.21.0.1:40678 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40692 on port 8883.
+1794168669: New connection from 172.21.0.1:40702 on port 8883.
+1794168669: New connection from 172.21.0.1:40716 on port 8883.
+1794168669: New connection from 172.21.0.1:40720 on port 8883.
+1794168669: New connection from 172.21.0.1:40736 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40750 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40758 on port 8883.
+1794168669: New connection from 172.21.0.1:40762 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40774 on port 8883.
+1794168669: New connection from 172.21.0.1:40780 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A00018C:SSL routines::version too low
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40788 on port 8883.
+1794168669: New connection from 172.21.0.1:40790 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40802 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40814 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40830 on port 8883.
+1794168669: New connection from 172.21.0.1:40838 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40840 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40848 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40856 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40866 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40868 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40872 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40888 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40896 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40910 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40920 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40934 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40938 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40942 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168669: New connection from 172.21.0.1:40946 on port 8883.
+1794168669: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1794168669: Client <unknown> disconnected: Protocol error.
+1794168945: New connection from 172.21.0.1:47820 on port 8883.
+1794168946: New client connected from 172.21.0.1:47820 as neg-52462200 (p5, c1, k10, u'esp32-01').
+1794168946: No will message specified.
+1794168946: Sending CONNACK to neg-52462200 (0, 0)
+1794168947: Received DISCONNECT from neg-52462200
+1794168947: Client neg-52462200 disconnected.
+1794168949: New connection from 172.21.0.1:36204 on port 8883.
+1794168949: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168949: Client <unknown> disconnected: Protocol error.
+1794168952: New connection from 172.21.0.1:36210 on port 8883.
+1794168952: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168952: Client <unknown> disconnected: Protocol error.
+1794168956: New connection from 172.21.0.1:36220 on port 8883.
+1794168956: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168956: Client <unknown> disconnected: Protocol error.
+1794168958: New connection from 172.21.0.1:58844 on port 8883.
+1794168958: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168958: Client <unknown> disconnected: Protocol error.
+1794168961: New connection from 172.21.0.1:58856 on port 8883.
+1794168961: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168961: Client <unknown> disconnected: Protocol error.
+1794168965: New connection from 172.21.0.1:58860 on port 8883.
+1794168965: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794168965: Client <unknown> disconnected: Protocol error.
+1794168967: New connection from 172.21.0.1:43588 on port 8883.
+1794168967: New client connected from 172.21.0.1:43588 as neg-12804100 (p5, c1, k10, u'dashboard').
+1794168967: No will message specified.
+1794168967: Sending CONNACK to neg-12804100 (0, 0)
+1794168967: Denied PUBLISH from neg-12804100 (d0, q1, r0, m1, 'iot/esp32-01/command', ... (8 bytes))
+1794168967: Sending PUBACK to neg-12804100 (m1, rc135)
+1794168968: Received DISCONNECT from neg-12804100
+1794168968: Client neg-12804100 disconnected.
+1794169087: New connection from 172.21.0.1:57250 on port 8883.
+1794169087: OpenSSL Error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1794169087: Client <unknown> disconnected: Protocol error.
+1794169087: New connection from 172.21.0.1:57264 on port 8883.
+1794169087: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1794169087: Client <unknown> disconnected: Protocol error.
+1794169087: New connection from 172.21.0.1:57272 on port 8883.
+1794169087: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794169087: Client <unknown> disconnected: Protocol error.
+1794169087: New connection from 172.21.0.1:57276 on port 8883.
+1794169087: OpenSSL Error[0]: error:0A000086:SSL routines::certificate verify failed
+1794169087: Client <unknown> disconnected: Protocol error.
+1794169087: New connection from 172.21.0.1:57284 on port 8883.
+1794169087: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1794169087: Client <unknown> disconnected: Protocol error.

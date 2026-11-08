@@ -1,0 +1,6 @@
+=== Negative tests from Kali: 192.168.56.1:8883 - Sun Nov  8 03:18:03 PM EST 2026 ===
+N1 no client certificate                                 exit=7   REFUSED
+N2 system trust store only (lab CA unknown)              exit=14  REFUSED
+N3 self-signed certificate claiming CN esp32-01          exit=7   REFUSED
+N4 certificate from a rogue CA claiming esp32-01         exit=7   REFUSED
+N5 plain MQTT (no TLS) on the TLS port                   exit=14  REFUSED

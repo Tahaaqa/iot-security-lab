@@ -1,0 +1,31 @@
+# Nmap 7.991 scan initiated Sun Nov  8 15:10:56 2026 as: /usr/lib/nmap/nmap -sV --script ssl-enum-ciphers -p 8883 --script-timeout 60s --host-timeout 3m -oA 02-tls-params 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00028s latency).
+
+Bug in mqtt-subscribe: no string output.
+PORT     STATE SERVICE          VERSION
+8883/tcp open  ssl/secure-mqtt?
+| ssl-enum-ciphers: 
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A
+|     compressors: 
+|       NULL
+|     cipher preference: server
+|   TLSv1.3: 
+|     ciphers: 
+|       TLS_AKE_WITH_AES_256_GCM_SHA384 (X25519MLKEM768) - A
+|       TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (X25519MLKEM768) - A
+|       TLS_AKE_WITH_AES_128_GCM_SHA256 (X25519MLKEM768) - A
+|     cipher preference: server
+|_  least strength: A
+MAC Address: 0A:00:27:00:00:10 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov  8 15:11:05 2026 -- 1 IP address (1 host up) scanned in 9.32 seconds
