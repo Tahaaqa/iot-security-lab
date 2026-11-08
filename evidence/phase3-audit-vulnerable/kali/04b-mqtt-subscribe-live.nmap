@@ -1,0 +1,64 @@
+# Nmap 7.991 scan initiated Sun Nov  8 11:07:31 2026 as: /usr/lib/nmap/nmap -n -p 1883 --script mqtt-subscribe --script-timeout 40s -oA 04b-mqtt-subscribe-live 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00024s latency).
+
+PORT     STATE SERVICE
+1883/tcp open  mosquitto version 2.0.22
+| mqtt-subscribe: 
+|   Topics and their most recent payloads: 
+|     $SYS/broker/load/sockets/15min: 0.39
+|     $SYS/broker/clients/maximum: 3
+|     $SYS/broker/clients/expired: 0
+|     $SYS/broker/publish/messages/sent: 156
+|     $SYS/broker/load/sockets/5min: 0.61
+|     $SYS/broker/bytes/received: 5646
+|     $SYS/broker/load/publish/dropped/15min: 0.00
+|     $SYS/broker/load/bytes/received/5min: 769.17
+|     $SYS/broker/load/publish/received/5min: 6.33
+|     $SYS/broker/load/publish/received/15min: 2.31
+|     $SYS/broker/shared_subscriptions/count: 0
+|     $SYS/broker/load/connections/15min: 0.36
+|     $SYS/broker/load/messages/sent/1min: 28.59
+|     $SYS/broker/messages/sent: 220
+|     $SYS/broker/messages/stored: 51
+|     $SYS/broker/load/connections/5min: 0.61
+|     iot/esp32-01/temperature: {"device_id": "ESP32-01", "seq": 16, "temperature": 28.2, "timestamp": "2026-11-08T16:07:37"}
+|     $SYS/broker/load/bytes/sent/15min: 223.67
+|     $SYS/broker/load/messages/received/1min: 25.22
+|     iot/esp32-01/humidity: {"device_id": "ESP32-01", "seq": 15, "humidity": 62.8, "timestamp": "2026-11-08T16:07:36"}
+|     $SYS/broker/version: mosquitto version 2.0.22
+|     $SYS/broker/load/messages/received/5min: 7.53
+|     $SYS/broker/load/bytes/sent/5min: 308.95
+|     $SYS/broker/uptime: 2332 seconds
+|     $SYS/broker/subscriptions/count: 2
+|     $SYS/broker/load/sockets/1min: 1.64
+|     $SYS/broker/load/bytes/received/1min: 2700.91
+|     $SYS/broker/publish/bytes/sent: 2362
+|     $SYS/broker/store/messages/count: 51
+|     $SYS/broker/clients/connected: 1
+|     $SYS/broker/load/publish/sent/5min: 3.81
+|     $SYS/broker/store/messages/bytes: 206
+|     $SYS/broker/retained messages/count: 51
+|     $SYS/broker/publish/messages/received: 45
+|     $SYS/broker/publish/messages/dropped: 0
+|     $SYS/broker/load/messages/sent/5min: 10.97
+|     $SYS/broker/load/publish/dropped/5min: 0.00
+|     $SYS/broker/load/publish/sent/1min: 4.24
+|     $SYS/broker/messages/received: 72
+|     $SYS/broker/load/publish/received/1min: 22.34
+|     $SYS/broker/load/bytes/sent/1min: 594.03
+|     $SYS/broker/load/messages/received/15min: 3.07
+|     $SYS/broker/load/messages/sent/15min: 6.92
+|     $SYS/broker/publish/bytes/received: 4076
+|     $SYS/broker/clients/total: 2
+|     $SYS/broker/clients/disconnected: 1
+|     $SYS/broker/load/bytes/received/15min: 284.53
+|     $SYS/broker/bytes/sent: 8046
+|     $SYS/broker/clients/active: 1
+|     $SYS/broker/load/connections/1min: 1.64
+|     $SYS/broker/load/publish/dropped/1min: 0.00
+|     $SYS/broker/clients/inactive: 1
+|_    $SYS/broker/load/publish/sent/15min: 4.07
+MAC Address: 0A:00:27:00:00:0F (Unknown)
+
+# Nmap done at Sun Nov  8 11:07:36 2026 -- 1 IP address (1 host up) scanned in 5.66 seconds

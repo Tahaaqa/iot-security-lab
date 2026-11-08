@@ -1,0 +1,46 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:51:45 2026 as: /usr/lib/nmap/nmap -sV -n -p 1883,9001 --version-intensity 2 --host-timeout 3m -v --stats-every 10s -oA 02b-lab-services 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00035s latency).
+
+PORT     STATE SERVICE     VERSION
+1883/tcp open  mqtt
+9001/tcp open  tor-orport?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port9001-TCP:V=7.991%I=2%D=11/8%Time=6AF09A98%P=x86_64-pc-linux-gnu%r(S
+SF:SLSessionReq,F5,"HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text
+SF:/html\r\ncontent-length:\x20173\r\n\r\n<html><head><meta\x20charset=utf
+SF:-8\x20http-equiv=\"Content-Language\"\x20content=\"en\"/><link\x20rel=\
+SF:"stylesheet\"\x20type=\"text/css\"\x20href=\"/error\.css\"/></head><bod
+SF:y><h1>403</h1></body></html>")%r(TLSSessionReq,F5,"HTTP/1\.0\x20403\x20
+SF:Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r
+SF:\n<html><head><meta\x20charset=utf-8\x20http-equiv=\"Content-Language\"
+SF:\x20content=\"en\"/><link\x20rel=\"stylesheet\"\x20type=\"text/css\"\x2
+SF:0href=\"/error\.css\"/></head><body><h1>403</h1></body></html>")%r(SSLv
+SF:23SessionReq,F5,"HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text
+SF:/html\r\ncontent-length:\x20173\r\n\r\n<html><head><meta\x20charset=utf
+SF:-8\x20http-equiv=\"Content-Language\"\x20content=\"en\"/><link\x20rel=\
+SF:"stylesheet\"\x20type=\"text/css\"\x20href=\"/error\.css\"/></head><bod
+SF:y><h1>403</h1></body></html>")%r(JavaRMI,F5,"HTTP/1\.0\x20403\x20Forbid
+SF:den\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n<htm
+SF:l><head><meta\x20charset=utf-8\x20http-equiv=\"Content-Language\"\x20co
+SF:ntent=\"en\"/><link\x20rel=\"stylesheet\"\x20type=\"text/css\"\x20href=
+SF:\"/error\.css\"/></head><body><h1>403</h1></body></html>")%r(Radmin,F5,
+SF:"HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent
+SF:-length:\x20173\r\n\r\n<html><head><meta\x20charset=utf-8\x20http-equiv
+SF:=\"Content-Language\"\x20content=\"en\"/><link\x20rel=\"stylesheet\"\x2
+SF:0type=\"text/css\"\x20href=\"/error\.css\"/></head><body><h1>403</h1></
+SF:body></html>")%r(mongodb,F5,"HTTP/1\.0\x20403\x20Forbidden\r\ncontent-t
+SF:ype:\x20text/html\r\ncontent-length:\x20173\r\n\r\n<html><head><meta\x2
+SF:0charset=utf-8\x20http-equiv=\"Content-Language\"\x20content=\"en\"/><l
+SF:ink\x20rel=\"stylesheet\"\x20type=\"text/css\"\x20href=\"/error\.css\"/
+SF:></head><body><h1>403</h1></body></html>")%r(tarantool,F5,"HTTP/1\.0\x2
+SF:0403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x201
+SF:73\r\n\r\n<html><head><meta\x20charset=utf-8\x20http-equiv=\"Content-La
+SF:nguage\"\x20content=\"en\"/><link\x20rel=\"stylesheet\"\x20type=\"text/
+SF:css\"\x20href=\"/error\.css\"/></head><body><h1>403</h1></body></html>"
+SF:);
+MAC Address: 0A:00:27:00:00:0F (Unknown)
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov  8 10:51:52 2026 -- 1 IP address (1 host up) scanned in 7.10 seconds

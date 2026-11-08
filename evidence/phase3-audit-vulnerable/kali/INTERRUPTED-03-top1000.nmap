@@ -1,0 +1,1 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:52:38 2026 as: /usr/lib/nmap/nmap -sS -n --top-ports 1000 --max-retries 1 --host-timeout 5m -oA 03-top1000 192.168.56.1

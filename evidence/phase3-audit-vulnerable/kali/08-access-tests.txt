@@ -1,0 +1,7 @@
+=== MQTT access tests: 192.168.56.1:1883 - Sun Nov  8 01:25:04 PM EST 2026 ===
+T1-anonymous-own-topic                           pub_exit=0   RECEIVED
+T2-anonymous-other-device                        pub_exit=0   RECEIVED
+T3-wrong-password                                pub_exit=5   NOT RECEIVED
+T4-weak-account-admin-admin                      pub_exit=0   RECEIVED
+T5-unrelated-namespace                           pub_exit=0   RECEIVED
+T6-anonymous-read-SYS                            READABLE (mosquitto version 2.0.22)

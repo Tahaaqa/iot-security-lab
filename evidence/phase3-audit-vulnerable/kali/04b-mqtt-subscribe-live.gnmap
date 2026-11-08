@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Sun Nov  8 11:07:31 2026 as: /usr/lib/nmap/nmap -n -p 1883 --script mqtt-subscribe --script-timeout 40s -oA 04b-mqtt-subscribe-live 192.168.56.1
+Host: 192.168.56.1 ()	Status: Up
+Host: 192.168.56.1 ()	Ports: 1883/open/tcp//mosquitto version 2.0.22///
+# Nmap done at Sun Nov  8 11:07:36 2026 -- 1 IP address (1 host up) scanned in 5.66 seconds

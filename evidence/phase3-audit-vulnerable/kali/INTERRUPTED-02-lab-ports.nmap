@@ -1,0 +1,1 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:36:29 2026 as: /usr/lib/nmap/nmap -sV -sC -p 1883,8883,9001 -oA 02-lab-ports 192.168.56.1

@@ -1,0 +1,10 @@
+iot/esp32-01/temperature {"device_id": "ESP32-01", "seq": 1, "temperature": 26.3, "timestamp": "2026-11-08T16:06:33"}
+iot/esp32-01/humidity {"device_id": "ESP32-01", "seq": 1, "humidity": 64.5, "timestamp": "2026-11-08T16:06:33"}
+iot/esp32-01/temperature {"device_id": "ESP32-01", "seq": 2, "temperature": 26.3, "timestamp": "2026-11-08T16:06:34"}
+iot/esp32-01/humidity {"device_id": "ESP32-01", "seq": 2, "humidity": 64.7, "timestamp": "2026-11-08T16:06:34"}
+iot/esp32-01/temperature {"device_id": "ESP32-01", "seq": 3, "temperature": 26.7, "timestamp": "2026-11-08T16:06:35"}
+iot/esp32-01/humidity {"device_id": "ESP32-01", "seq": 3, "humidity": 65.1, "timestamp": "2026-11-08T16:06:35"}
+iot/esp32-01/temperature {"device_id": "ESP32-01", "seq": 4, "temperature": 27.0, "timestamp": "2026-11-08T16:06:36"}
+iot/esp32-01/humidity {"device_id": "ESP32-01", "seq": 4, "humidity": 64.4, "timestamp": "2026-11-08T16:06:36"}
+iot/esp32-01/temperature {"device_id": "ESP32-01", "seq": 5, "temperature": 26.9, "timestamp": "2026-11-08T16:06:37"}
+iot/esp32-01/humidity {"device_id": "ESP32-01", "seq": 5, "humidity": 64.3, "timestamp": "2026-11-08T16:06:37"}

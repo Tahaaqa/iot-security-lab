@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sun Nov  8 10:36:29 2026 as: /usr/lib/nmap/nmap -sV -sC -p 1883,8883,9001 -oA 02-lab-ports 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -sC -p 1883,8883,9001 -oA 02-lab-ports 192.168.56.1" start="1794152189" startstr="Sun Nov  8 10:36:29 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="3" services="1883,8883,9001"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>

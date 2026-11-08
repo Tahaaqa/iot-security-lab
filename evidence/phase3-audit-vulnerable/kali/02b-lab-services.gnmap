@@ -1,0 +1,5 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:51:45 2026 as: /usr/lib/nmap/nmap -sV -n -p 1883,9001 --version-intensity 2 --host-timeout 3m -v --stats-every 10s -oA 02b-lab-services 192.168.56.1
+# Ports scanned: TCP(2;1883,9001) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 192.168.56.1 ()	Status: Up
+Host: 192.168.56.1 ()	Ports: 1883/open/tcp//mqtt///, 9001/open/tcp//tor-orport?///
+# Nmap done at Sun Nov  8 10:51:52 2026 -- 1 IP address (1 host up) scanned in 7.10 seconds

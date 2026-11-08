@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sun Nov  8 11:07:31 2026 as: /usr/lib/nmap/nmap -n -p 1883 -&#45;script mqtt-subscribe -&#45;script-timeout 40s -oA 04b-mqtt-subscribe-live 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -n -p 1883 -&#45;script mqtt-subscribe -&#45;script-timeout 40s -oA 04b-mqtt-subscribe-live 192.168.56.1" start="1794154051" startstr="Sun Nov  8 11:07:31 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="1883"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1794154051" endtime="1794154056"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="1883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="mosquitto version 2.0.22" method="probed" conf="10"/><script id="mqtt-subscribe" output="&#xa;  Topics and their most recent payloads: &#xa;    $SYS/broker/load/sockets/15min: 0.39&#xa;    $SYS/broker/clients/maximum: 3&#xa;    $SYS/broker/clients/expired: 0&#xa;    $SYS/broker/publish/messages/sent: 156&#xa;    $SYS/broker/load/sockets/5min: 0.61&#xa;    $SYS/broker/bytes/received: 5646&#xa;    $SYS/broker/load/publish/dropped/15min: 0.00&#xa;    $SYS/broker/load/bytes/received/5min: 769.17&#xa;    $SYS/broker/load/publish/received/5min: 6.33&#xa;    $SYS/broker/load/publish/received/15min: 2.31&#xa;    $SYS/broker/shared_subscriptions/count: 0&#xa;    $SYS/broker/load/connections/15min: 0.36&#xa;    $SYS/broker/load/messages/sent/1min: 28.59&#xa;    $SYS/broker/messages/sent: 220&#xa;    $SYS/broker/messages/stored: 51&#xa;    $SYS/broker/load/connections/5min: 0.61&#xa;    iot/esp32-01/temperature: {&quot;device_id&quot;: &quot;ESP32-01&quot;, &quot;seq&quot;: 16, &quot;temperature&quot;: 28.2, &quot;timestamp&quot;: &quot;2026-11-08T16:07:37&quot;}&#xa;    $SYS/broker/load/bytes/sent/15min: 223.67&#xa;    $SYS/broker/load/messages/received/1min: 25.22&#xa;    iot/esp32-01/humidity: {&quot;device_id&quot;: &quot;ESP32-01&quot;, &quot;seq&quot;: 15, &quot;humidity&quot;: 62.8, &quot;timestamp&quot;: &quot;2026-11-08T16:07:36&quot;}&#xa;    $SYS/broker/version: mosquitto version 2.0.22&#xa;    $SYS/broker/load/messages/received/5min: 7.53&#xa;    $SYS/broker/load/bytes/sent/5min: 308.95&#xa;    $SYS/broker/uptime: 2332 seconds&#xa;    $SYS/broker/subscriptions/count: 2&#xa;    $SYS/broker/load/sockets/1min: 1.64&#xa;    $SYS/broker/load/bytes/received/1min: 2700.91&#xa;    $SYS/broker/publish/bytes/sent: 2362&#xa;    $SYS/broker/store/messages/count: 51&#xa;    $SYS/broker/clients/connected: 1&#xa;    $SYS/broker/load/publish/sent/5min: 3.81&#xa;    $SYS/broker/store/messages/bytes: 206&#xa;    $SYS/broker/retained messages/count: 51&#xa;    $SYS/broker/publish/messages/received: 45&#xa;    $SYS/broker/publish/messages/dropped: 0&#xa;    $SYS/broker/load/messages/sent/5min: 10.97&#xa;    $SYS/broker/load/publish/dropped/5min: 0.00&#xa;    $SYS/broker/load/publish/sent/1min: 4.24&#xa;    $SYS/broker/messages/received: 72&#xa;    $SYS/broker/load/publish/received/1min: 22.34&#xa;    $SYS/broker/load/bytes/sent/1min: 594.03&#xa;    $SYS/broker/load/messages/received/15min: 3.07&#xa;    $SYS/broker/load/messages/sent/15min: 6.92&#xa;    $SYS/broker/publish/bytes/received: 4076&#xa;    $SYS/broker/clients/total: 2&#xa;    $SYS/broker/clients/disconnected: 1&#xa;    $SYS/broker/load/bytes/received/15min: 284.53&#xa;    $SYS/broker/bytes/sent: 8046&#xa;    $SYS/broker/clients/active: 1&#xa;    $SYS/broker/load/connections/1min: 1.64&#xa;    $SYS/broker/load/publish/dropped/1min: 0.00&#xa;    $SYS/broker/clients/inactive: 1&#xa;    $SYS/broker/load/publish/sent/15min: 4.07"><table key="Topics and their most recent payloads">
+<elem key="$SYS/broker/load/sockets/15min">0.39</elem>
+<elem key="$SYS/broker/clients/maximum">3</elem>
+<elem key="$SYS/broker/clients/expired">0</elem>
+<elem key="$SYS/broker/publish/messages/sent">156</elem>
+<elem key="$SYS/broker/load/sockets/5min">0.61</elem>
+<elem key="$SYS/broker/bytes/received">5646</elem>
+<elem key="$SYS/broker/load/publish/dropped/15min">0.00</elem>
+<elem key="$SYS/broker/load/bytes/received/5min">769.17</elem>
+<elem key="$SYS/broker/load/publish/received/5min">6.33</elem>
+<elem key="$SYS/broker/load/publish/received/15min">2.31</elem>
+<elem key="$SYS/broker/shared_subscriptions/count">0</elem>
+<elem key="$SYS/broker/load/connections/15min">0.36</elem>
+<elem key="$SYS/broker/load/messages/sent/1min">28.59</elem>
+<elem key="$SYS/broker/messages/sent">220</elem>
+<elem key="$SYS/broker/messages/stored">51</elem>
+<elem key="$SYS/broker/load/connections/5min">0.61</elem>
+<elem key="iot/esp32-01/temperature">{&quot;device_id&quot;: &quot;ESP32-01&quot;, &quot;seq&quot;: 16, &quot;temperature&quot;: 28.2, &quot;timestamp&quot;: &quot;2026-11-08T16:07:37&quot;}</elem>
+<elem key="$SYS/broker/load/bytes/sent/15min">223.67</elem>
+<elem key="$SYS/broker/load/messages/received/1min">25.22</elem>
+<elem key="iot/esp32-01/humidity">{&quot;device_id&quot;: &quot;ESP32-01&quot;, &quot;seq&quot;: 15, &quot;humidity&quot;: 62.8, &quot;timestamp&quot;: &quot;2026-11-08T16:07:36&quot;}</elem>
+<elem key="$SYS/broker/version">mosquitto version 2.0.22</elem>
+<elem key="$SYS/broker/load/messages/received/5min">7.53</elem>
+<elem key="$SYS/broker/load/bytes/sent/5min">308.95</elem>
+<elem key="$SYS/broker/uptime">2332 seconds</elem>
+<elem key="$SYS/broker/subscriptions/count">2</elem>
+<elem key="$SYS/broker/load/sockets/1min">1.64</elem>
+<elem key="$SYS/broker/load/bytes/received/1min">2700.91</elem>
+<elem key="$SYS/broker/publish/bytes/sent">2362</elem>
+<elem key="$SYS/broker/store/messages/count">51</elem>
+<elem key="$SYS/broker/clients/connected">1</elem>
+<elem key="$SYS/broker/load/publish/sent/5min">3.81</elem>
+<elem key="$SYS/broker/store/messages/bytes">206</elem>
+<elem key="$SYS/broker/retained messages/count">51</elem>
+<elem key="$SYS/broker/publish/messages/received">45</elem>
+<elem key="$SYS/broker/publish/messages/dropped">0</elem>
+<elem key="$SYS/broker/load/messages/sent/5min">10.97</elem>
+<elem key="$SYS/broker/load/publish/dropped/5min">0.00</elem>
+<elem key="$SYS/broker/load/publish/sent/1min">4.24</elem>
+<elem key="$SYS/broker/messages/received">72</elem>
+<elem key="$SYS/broker/load/publish/received/1min">22.34</elem>
+<elem key="$SYS/broker/load/bytes/sent/1min">594.03</elem>
+<elem key="$SYS/broker/load/messages/received/15min">3.07</elem>
+<elem key="$SYS/broker/load/messages/sent/15min">6.92</elem>
+<elem key="$SYS/broker/publish/bytes/received">4076</elem>
+<elem key="$SYS/broker/clients/total">2</elem>
+<elem key="$SYS/broker/clients/disconnected">1</elem>
+<elem key="$SYS/broker/load/bytes/received/15min">284.53</elem>
+<elem key="$SYS/broker/bytes/sent">8046</elem>
+<elem key="$SYS/broker/clients/active">1</elem>
+<elem key="$SYS/broker/load/connections/1min">1.64</elem>
+<elem key="$SYS/broker/load/publish/dropped/1min">0.00</elem>
+<elem key="$SYS/broker/clients/inactive">1</elem>
+<elem key="$SYS/broker/load/publish/sent/15min">4.07</elem>
+</table>
+</script></port>
+</ports>
+<times srtt="242" rttvar="3828" to="100000"/>
+</host>
+<runstats><finished time="1794154056" timestr="Sun Nov  8 11:07:36 2026" summary="Nmap done at Sun Nov  8 11:07:36 2026; 1 IP address (1 host up) scanned in 5.66 seconds" elapsed="5.66" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

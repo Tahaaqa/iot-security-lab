@@ -1,0 +1,5 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:04:04 2026 as: /usr/lib/nmap/nmap -sS -n -p- --min-rate 2000 --max-retries 1 --host-timeout 5m -v --stats-every 10s -oA 06-all-ports 192.168.56.1
+# Ports scanned: TCP(65535;1-65535) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 192.168.56.1 ()	Status: Up
+Host: 192.168.56.1 ()	Ports: 1883/open/tcp//mqtt///, 9001/open/tcp//tor-orport///	Ignored State: filtered (65533)
+# Nmap done at Sun Nov  8 10:05:10 2026 -- 1 IP address (1 host up) scanned in 65.77 seconds

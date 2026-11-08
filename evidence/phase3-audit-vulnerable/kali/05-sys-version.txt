@@ -1,0 +1,1 @@
+$SYS/broker/version mosquitto version 2.0.22

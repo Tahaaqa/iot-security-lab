@@ -1,0 +1,25 @@
+$SYS/broker/version mosquitto version 2.0.22
+$SYS/broker/uptime 1617 seconds
+$SYS/broker/clients/total 0
+$SYS/broker/clients/inactive 0
+$SYS/broker/clients/disconnected 0
+$SYS/broker/clients/active 0
+$SYS/broker/clients/connected 0
+$SYS/broker/clients/expired 0
+$SYS/broker/clients/maximum 1
+$SYS/broker/load/messages/received/1min 2.85
+$SYS/broker/load/messages/received/5min 0.93
+$SYS/broker/load/messages/received/15min 0.62
+$SYS/broker/load/messages/sent/1min 2.76
+$SYS/broker/load/messages/sent/5min 0.72
+$SYS/broker/load/messages/sent/15min 0.60
+$SYS/broker/load/publish/dropped/1min 0.00
+$SYS/broker/load/publish/dropped/5min 0.00
+$SYS/broker/load/publish/dropped/15min 0.00
+$SYS/broker/load/publish/received/1min 0.05
+$SYS/broker/load/publish/received/5min 0.27
+$SYS/broker/load/publish/received/15min 0.66
+$SYS/broker/load/publish/sent/1min 0.91
+$SYS/broker/load/publish/sent/5min 0.21
+$SYS/broker/load/publish/sent/15min 0.19
+$SYS/broker/load/bytes/received/1min 39.20

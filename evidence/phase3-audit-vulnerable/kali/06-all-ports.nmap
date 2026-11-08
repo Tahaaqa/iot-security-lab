@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:04:04 2026 as: /usr/lib/nmap/nmap -sS -n -p- --min-rate 2000 --max-retries 1 --host-timeout 5m -v --stats-every 10s -oA 06-all-ports 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00031s latency).
+Not shown: 65533 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+1883/tcp open  mqtt
+9001/tcp open  tor-orport
+MAC Address: 0A:00:27:00:00:0F (Unknown)
+
+Read data files from: /usr/share/nmap
+# Nmap done at Sun Nov  8 10:05:10 2026 -- 1 IP address (1 host up) scanned in 65.77 seconds

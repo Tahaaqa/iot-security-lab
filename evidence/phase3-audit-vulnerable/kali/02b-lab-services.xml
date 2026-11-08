@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sun Nov  8 10:51:45 2026 as: /usr/lib/nmap/nmap -sV -n -p 1883,9001 -&#45;version-intensity 2 -&#45;host-timeout 3m -v -&#45;stats-every 10s -oA 02b-lab-services 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -n -p 1883,9001 -&#45;version-intensity 2 -&#45;host-timeout 3m -v -&#45;stats-every 10s -oA 02b-lab-services 192.168.56.1" start="1794153105" startstr="Sun Nov  8 10:51:45 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="1883,9001"/>
+<verbose level="1"/>
+<debugging level="0"/>
+<taskbegin task="ARP Ping Scan" time="1794153105"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="ARP Ping Scan" time="1794153105" extrainfo="1 total hosts"/>
+<taskbegin task="SYN Stealth Scan" time="1794153105"/>
+<taskend task="SYN Stealth Scan" time="1794153106" extrainfo="2 total ports"/>
+<taskbegin task="Service scan" time="1794153106"/>
+<taskend task="Service scan" time="1794153112" extrainfo="2 services on 1 host"/>
+<taskbegin task="NSE" time="1794153112"/>
+<taskend task="NSE" time="1794153112"/>
+<taskbegin task="NSE" time="1794153112"/>
+<taskend task="NSE" time="1794153112"/>
+<host starttime="1794153106" endtime="1794153112"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="1883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="mqtt" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="9001"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="tor-orport" servicefp="SF-Port9001-TCP:V=7.991%I=2%D=11/8%Time=6AF09A98%P=x86_64-pc-linux-gnu%r(SSLSessionReq,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(TLSSessionReq,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(SSLv23SessionReq,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(JavaRMI,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(Radmin,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(mongodb,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;)%r(tarantool,F5,&quot;HTTP/1\.0\x20403\x20Forbidden\r\ncontent-type:\x20text/html\r\ncontent-length:\x20173\r\n\r\n&lt;html&gt;&lt;head&gt;&lt;meta\x20charset=utf-8\x20http-equiv=\&quot;Content-Language\&quot;\x20content=\&quot;en\&quot;/&gt;&lt;link\x20rel=\&quot;stylesheet\&quot;\x20type=\&quot;text/css\&quot;\x20href=\&quot;/error\.css\&quot;/&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;403&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;&quot;);" method="table" conf="3"/></port>
+</ports>
+<times srtt="347" rttvar="2870" to="100000"/>
+</host>
+<runstats><finished time="1794153112" timestr="Sun Nov  8 10:51:52 2026" summary="Nmap done at Sun Nov  8 10:51:52 2026; 1 IP address (1 host up) scanned in 7.10 seconds" elapsed="7.10" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

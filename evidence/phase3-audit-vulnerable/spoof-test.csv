@@ -1,0 +1,2 @@
+rx_time,topic,device_id,seq,metric,value,msg_timestamp
+2026-11-08T19:26:10,iot/esp32-01/temperature,ESP32-01,999,temperature,99.9,2026-11-08T12:00:00

@@ -1,0 +1,5 @@
+Sun Nov  8 10:35:34 AM EST 2026
+Target: 192.168.56.1 (lab host, Docker broker)
+Source: kali 192.168.56.101
+Nmap version 7.991 ( https://nmap.org )
+Sun Nov  8 11:06:05 AM EST 2026

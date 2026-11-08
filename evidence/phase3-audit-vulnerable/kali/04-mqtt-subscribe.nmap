@@ -1,0 +1,62 @@
+# Nmap 7.991 scan initiated Sun Nov  8 10:55:49 2026 as: /usr/lib/nmap/nmap -n -p 1883 --script mqtt-subscribe --script-timeout 40s -oA 04-mqtt-subscribe 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00033s latency).
+
+PORT     STATE SERVICE
+1883/tcp open  mosquitto version 2.0.22
+| mqtt-subscribe: 
+|   Topics and their most recent payloads: 
+|     $SYS/broker/bytes/received: 1349
+|     $SYS/broker/clients/inactive: 0
+|     $SYS/broker/load/messages/received/15min: 0.74
+|     $SYS/broker/clients/expired: 0
+|     $SYS/broker/load/bytes/received/5min: 17.37
+|     $SYS/broker/load/publish/sent/5min: 10.22
+|     $SYS/broker/load/bytes/sent/15min: 154.49
+|     $SYS/broker/publish/messages/received: 10
+|     $SYS/broker/load/bytes/received/1min: 57.30
+|     $SYS/broker/load/publish/sent/1min: 47.36
+|     $SYS/broker/clients/connected: 0
+|     $SYS/broker/load/messages/received/1min: 4.20
+|     $SYS/broker/shared_subscriptions/count: 0
+|     $SYS/broker/bytes/sent: 3343
+|     $SYS/broker/version: mosquitto version 2.0.22
+|     $SYS/broker/load/publish/sent/15min: 3.56
+|     $SYS/broker/publish/bytes/received: 905
+|     $SYS/broker/load/sockets/1min: 1.76
+|     $SYS/broker/load/publish/received/5min: 0.27
+|     $SYS/broker/uptime: 1639 seconds
+|     $SYS/broker/load/publish/dropped/15min: 0.00
+|     $SYS/broker/messages/sent: 85
+|     $SYS/broker/load/sockets/5min: 0.69
+|     $SYS/broker/messages/stored: 51
+|     $SYS/broker/load/messages/sent/1min: 50.73
+|     $SYS/broker/load/publish/received/1min: 0.05
+|     $SYS/broker/publish/messages/dropped: 0
+|     $SYS/broker/store/messages/bytes: 199
+|     $SYS/broker/retained messages/count: 51
+|     $SYS/broker/clients/disconnected: 0
+|     $SYS/broker/load/publish/dropped/1min: 0.00
+|     $SYS/broker/messages/received: 28
+|     $SYS/broker/load/bytes/sent/1min: 1915.73
+|     $SYS/broker/store/messages/count: 51
+|     $SYS/broker/load/messages/received/5min: 1.28
+|     $SYS/broker/load/connections/5min: 0.68
+|     $SYS/broker/publish/bytes/sent: 1120
+|     $SYS/broker/publish/messages/sent: 62
+|     $SYS/broker/subscriptions/count: 0
+|     $SYS/broker/clients/active: 0
+|     $SYS/broker/load/bytes/received/15min: 21.01
+|     $SYS/broker/load/publish/dropped/5min: 0.00
+|     $SYS/broker/clients/total: 0
+|     $SYS/broker/load/messages/sent/5min: 11.10
+|     $SYS/broker/load/messages/sent/15min: 4.11
+|     $SYS/broker/load/publish/received/15min: 0.66
+|     $SYS/broker/load/connections/1min: 1.76
+|     $SYS/broker/load/bytes/sent/5min: 414.98
+|     $SYS/broker/load/sockets/15min: 0.36
+|     $SYS/broker/load/connections/15min: 0.31
+|_    $SYS/broker/clients/maximum: 1
+MAC Address: 0A:00:27:00:00:0F (Unknown)
+
+# Nmap done at Sun Nov  8 10:55:55 2026 -- 1 IP address (1 host up) scanned in 6.16 seconds
