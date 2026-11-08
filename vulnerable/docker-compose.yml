@@ -3,8 +3,10 @@ services:
     image: eclipse-mosquitto:2.0
     container_name: mosquitto-vuln
     ports:
-      - "1883:1883"
-      - "9001:9001"
+      - "127.0.0.1:1883:1883"
+      - "192.168.56.1:1883:1883"
+      - "127.0.0.1:9001:9001"
+      - "192.168.56.1:9001:9001"
     volumes:
       - ./mosquitto/config:/mosquitto/config:ro
     restart: unless-stopped
