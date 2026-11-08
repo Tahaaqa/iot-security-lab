@@ -1,0 +1,13 @@
+=== Negative tests (Windows): localhost:8883 - 2026-11-08 21:15:43 ===
+C1 CONTROL legitimate esp32-01 certificate
+    observed: CONNECTED
+    expected: CONNECTED  -> OK
+N6 expired certificate issued by the lab CA
+    observed: REFUSED (no CONNACK: connection closed)
+    expected: REFUSED  -> OK
+N7 server certificate reused as client certificate
+    observed: REFUSED (no CONNACK: connection closed)
+    expected: REFUSED  -> OK
+N8 valid dashboard cert + spoofed username admin/admin
+    observed: CONNECTED, publish iot/esp32-01/command: DENIED (Not authorized)
+    expected: DENIED  -> OK

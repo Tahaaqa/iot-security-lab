@@ -1,0 +1,6 @@
+C=TN, O=IoT Security Lab, CN=esp32-01
+error 10 at 0 depth lookup: certificate has expired
+error negative/expired.crt: verification failed
+C=TN, O=IoT Security Lab, CN=mosquitto-lab
+error 26 at 0 depth lookup: unsuitable certificate purpose
+error server.crt: verification failed
