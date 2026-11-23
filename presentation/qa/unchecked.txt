@@ -1,0 +1,52 @@
+T2 R1 C5: ☒ OK ☐ À corriger
+T2 R2 C5: ☒ OK ☐ À corriger
+T2 R3 C5: ☒ OK ☐ À corriger
+T2 R4 C5: ☒ OK ☐ À corriger
+T2 R5 C5: ☒ OK ☐ À corriger
+T5 R1 C4: ☒ Corrigée ☐ Ouverte
+T5 R2 C4: ☒ Corrigée ☐ Ouverte
+T5 R3 C4: ☒ Corrigée ☐ Ouverte
+T5 R4 C4: ☒ Corrigée ☐ Ouverte
+T7 R1 C1: ☐ Snapshot VM  ☐ Sauvegarde complète  ☒ Export de configuration  ☐ Autre : sans objet
+T7 R10 C1: ☐ Réussi  ☐ Échoué  ☒ Non réalisé — justification : reconstruction par docker compose non rejouée après l’export ; procédure documentée.
+T12 R1 C1: ☒ Oui ☐ Non
+T12 R1 C4: ☒ Haute ☐ Moyenne ☐ Faible
+T12 R2 C1: ☒ Oui ☐ Non
+T12 R2 C4: ☒ Haute ☐ Moyenne ☐ Faible
+T12 R3 C1: ☒ Oui ☐ Non
+T12 R3 C4: ☒ Haute ☐ Moyenne ☐ Faible
+T12 R4 C1: ☒ Oui ☐ Non
+T12 R4 C4: ☒ Haute ☐ Moyenne ☐ Faible
+T12 R5 C1: ☒ Oui ☐ Non
+T12 R5 C4: ☐ Haute ☒ Moyenne ☐ Faible
+T16 R1 C2: ☒ Capture ☒ Log ☐ Rapport
+T16 R2 C2: ☒ Capture ☒ Log ☐ Rapport
+T16 R3 C2: ☒ Capture ☒ Log ☐ Rapport
+T16 R4 C2: ☒ Capture ☒ Log ☐ Rapport
+T16 R5 C2: ☒ Capture ☒ Log ☐ Rapport
+T17 R1 C1: ☒ Oui ☐ Non — référence : commit 26ebdcf + empreintes SHA-256 (tableau 7)
+T17 R2 C1: ☒ Oui ☐ Non — réseau host-only 192.168.56.0/24, autorisation encadrant
+T17 R3 C1: ☒ Oui ☐ Non — Kali 192.168.56.101, comptes de test
+T17 R4 C1: ☒ Oui ☐ Non — Nmap, Wireshark/tshark, OpenSSL, mosquitto clients
+T17 R5 C1: ☒ Oui ☐ Non — docker logs, broker-secure.log, evidence/
+T17 R6 C1: ☒ Oui ☐ Non — AT-01 à AT-05
+T17 R7 C1: ☒ Oui ☐ Non — docker compose down/up, export de configuration
+T18 R1 C1: ☐
+T18 R1 C2: ☐
+T18 R2 C1: ☐
+T18 R2 C2: ☐
+T18 R3 C1: ☐
+T18 R3 C3: ☐
+T18 R4 C1: ☐
+T18 R4 C3: ☐
+T18 R5 C1: ☐
+T18 R5 C2: ☐
+T18 R6 C1: ☐
+T18 R6 C2: ☐
+T18 R7 C1: ☐
+T18 R7 C2: ☐
+T18 R8 C1: ☐
+T18 R8 C2: ☐
+T18 R9 C1: ☐
+T18 R9 C2: ☐
+--- body unchecked ---

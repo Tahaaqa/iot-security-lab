@@ -1,0 +1,160 @@
+P0: PROJET D’INTÉGRATION
+P1: ÉTAPE 3 — DOCUMENTATION TECHNIQUE ET CONFIGURATIONS
+P2: Finalisation du déploiement • Sauvegarde / Snapshot • Préparation des tests de sécurité
+TABLE 0: rows=4
+P3: Consignes générales
+P4: Ce document constitue le livrable de l’étape 3. Il doit être complété à partir de la solution réelle
+P5: Ne pas se limiter à une description théorique : indiquer les opérations réellement effectuées et leu
+P6: Ajouter les captures d’écran, schémas, extraits de journaux et fichiers nécessaires en annexes.
+P7: Numéroter les figures et tableaux et les commenter dans le texte.
+P8: Ne jamais joindre de mot de passe, clé privée, jeton, secret API ou donnée personnelle. Masquer ces 
+P9: Les tests de sécurité de l’étape 4 doivent être réalisés uniquement sur l’environnement du projet, a
+P10: 1. Présentation de la solution déployée
+P11: 1.1. Rappel du besoin et des objectifs
+P12: Présenter brièvement le problème traité par le projet, les objectifs fonctionnels et les objectifs d
+TABLE 1: rows=6
+P13: 
+P14: 1.2. Architecture finale
+P15: Insérer un schéma lisible de l’architecture finale. Le schéma doit représenter les composants, leurs
+P16: ☐  Les machines physiques et/ou virtuelles sont représentées.
+P17: ☐  Les rôles des serveurs, clients, équipements réseau et outils de sécurité sont indiqués.
+P18: ☐  Les adresses IP, sous-réseaux et VLAN utiles sont indiqués.
+P19: ☐  Les flux entre composants sont matérialisés par des flèches et annotés (protocole/port si pertine
+P20: ☐  Les zones de confiance ou de sécurité sont clairement distinguées.
+P21: ☐  Une légende explique les symboles et abréviations.
+P22: Figure 1 — Architecture finale de la solution :
+P23: [Insérer ici le schéma d’architecture — format conseillé : image nette, avec légende.]
+P24: 1.3. Inventaire détaillé des composants
+TABLE 2: rows=6
+P25: 
+P26: 2. Finalisation et validation du déploiement
+P27: 2.1. État final et opérations réalisées
+P28: Décrire les dernières opérations réalisées pour obtenir une solution stable : installation des compo
+TABLE 3: rows=6
+P29: 
+P30: 2.2. Vérifications techniques
+P31: Exécuter les contrôles adaptés à votre architecture. Pour chaque contrôle, indiquer la commande ou l
+TABLE 4: rows=9
+P32: 
+P33: 2.3. Tableau de suivi des anomalies
+TABLE 5: rows=4
+P34: 
+P35: 2.4. Critères de validation du déploiement
+P36: ☐  Tous les composants prévus sont présents et opérationnels.
+P37: ☐  Les versions des systèmes et logiciels sont relevées.
+P38: ☐  Les communications nécessaires sont fonctionnelles.
+P39: ☐  Les accès sont limités aux utilisateurs et services autorisés.
+P40: ☐  Les règles de filtrage sont actives et vérifiées.
+P41: ☐  Les journaux utiles sont activés et consultables.
+P42: ☐  Les tests fonctionnels essentiels sont réussis.
+P43: ☐  Les anomalies bloquantes sont corrigées ou explicitement signalées.
+P44: 3. Réalisation et vérification de la sauvegarde / du snapshot
+P45: 3.1. Objectif et choix de la méthode
+P46: La sauvegarde ou le snapshot permet de conserver un état stable de la solution avant les expérimenta
+TABLE 6: rows=5
+P47: 
+P48: 3.2. Procédure effectuée
+P49: Décrire les étapes suivies, dans l’ordre, afin qu’un autre membre de l’équipe puisse reproduire l’op
+P50: 1. Identifier les machines, services, fichiers et données à sauvegarder.
+P51: 2. Vérifier que le système est dans un état stable et que les opérations d’écriture sont maîtrisées.
+P52: 3. Choisir le type de sauvegarde ou de snapshot et l’emplacement de stockage.
+P53: 4. Effectuer la sauvegarde / créer le snapshot et lui attribuer un nom explicite.
+P54: 5. Vérifier la présence du fichier ou du point de restauration et relever sa taille.
+P55: 6. Vérifier l’intégrité de la sauvegarde et, si possible, effectuer un test de restauration.
+P56: 7. Protéger l’accès à la sauvegarde et conserver les informations nécessaires à sa récupération.
+TABLE 7: rows=11
+P57: 
+P58: 3.3. Preuves à fournir
+P59: ☐  Capture d’écran montrant le snapshot ou la sauvegarde créée.
+P60: ☐  Nom exact, date, heure et taille de la sauvegarde.
+P61: ☐  Emplacement de stockage, sans exposer d’identifiants sensibles.
+P62: ☐  Résultat du contrôle d’intégrité.
+P63: ☐  Résultat du test de restauration ou justification de son absence.
+P64: Insérer les captures et les commenter :
+P65: Figure 2 — Création du snapshot / de la sauvegarde : [Insérer la capture]
+P66: Figure 3 — Vérification ou restauration : [Insérer la capture ou le résultat]
+P67: 4. Documentation technique et remise des configurations
+P68: 4.1. Organisation du dossier technique
+P69: La documentation remise doit permettre de comprendre, exploiter et reproduire le déploiement. Il est
+P70: Projet_Integration/
+├── 01_Architecture/
+├── 02_Inventaire_et_Adressage/
+├── 03_Configurations/
+├── 
+P71: 4.2. Documents techniques obligatoires
+TABLE 8: rows=10
+P72: 
+P73: 4.3. Fiche détaillée de configuration — à reproduire pour chaque composant
+TABLE 9: rows=14
+P74: 
+P75: 4.4. Exemple de présentation d’une configuration
+P76: Pour chaque fichier de configuration, indiquer son nom, son emplacement, sa fonction, les paramètres
+TABLE 10: rows=6
+P77: 
+P78: 4.5. Qualité et sécurité des fichiers remis
+P79: ☐  Les fichiers remis correspondent à la configuration active au moment de la validation.
+P80: ☐  Chaque fichier possède un nom explicite et, si nécessaire, un numéro de version.
+P81: ☐  Les paramètres spécifiques au projet sont commentés.
+P82: ☐  Les commandes sont présentées avec leur contexte d’exécution (machine, compte ou terminal).
+P83: ☐  Les chemins, adresses et noms d’hôtes sont cohérents avec le schéma d’architecture.
+P84: ☐  Les mots de passe, clés privées, tokens et secrets sont supprimés ou remplacés par des valeurs fi
+P85: ☐  Les fichiers sont lisibles et ne sont pas uniquement fournis sous forme de captures d’écran.
+P86: ☐  Les éventuelles limites ou configurations temporaires sont signalées.
+P87: 5. Préparation de l’étape 4 — Plan de tests de sécurité
+P88: 5.1. Objectif
+P89: À partir de la solution déployée, l’équipe doit sélectionner de 3 à 5 attaques réalistes et pertinen
+P90: Pour chaque attaque, les étudiants doivent répondre à quatre questions :
+P91: Quel actif ou service est visé ?
+P92: Quel comportement malveillant sera simulé et dans quelles conditions ?
+P93: Quel mécanisme de protection est censé bloquer ou limiter l’attaque ?
+P94: Quelle preuve permettra de confirmer le blocage et/ou la détection ?
+P95: 5.2. Catalogue de scénarios possibles
+P96: Les scénarios ci-dessous sont des exemples à sélectionner selon le projet. Il n’est pas obligatoire 
+TABLE 11: rows=6
+P97: 
+P98: 5.3. Matrice de sélection des attaques
+TABLE 12: rows=6
+P99: 
+P100: 5.4. Fiche de préparation détaillée — à remplir pour chaque attaque
+TABLE 13: rows=14
+P101: 
+P102: 5.5. Distinguer blocage et détection
+TABLE 14: rows=6
+P103: 
+P104: 5.6. Préparation de la collecte des preuves
+P105: ☐  Synchroniser l’heure des machines afin de corréler les événements.
+P106: ☐  Identifier à l’avance les journaux à consulter et leur emplacement.
+P107: ☐  Noter l’heure de début et de fin de chaque test.
+P108: ☐  Conserver les paramètres du test et l’adresse de la machine de test.
+P109: ☐  Capturer le résultat côté attaquant et côté système cible lorsque c’est pertinent.
+P110: ☐  Masquer les données sensibles avant d’insérer les preuves dans le rapport.
+P111: ☐  Associer chaque preuve à un identifiant de scénario (AT-01, AT-02, etc.).
+TABLE 15: rows=6
+P112: 
+P113: 6. Organisation de l’étape 4
+P114: Avant de commencer les tests d’attaque, l’équipe doit disposer d’un environnement restaurable et d’u
+TABLE 16: rows=8
+P115: 
+P116: 7. Livrables attendus à la fin de l’étape 3
+P117: ☐  Solution intégrée, déployée et fonctionnelle.
+P118: ☐  Schéma de l’architecture finale, lisible et à jour.
+P119: ☐  Inventaire des composants et plan d’adressage.
+P120: ☐  Compte rendu des vérifications et des tests fonctionnels.
+P121: ☐  Tableau des anomalies et corrections.
+P122: ☐  Snapshot ou sauvegarde réalisé(e), identifié(e) et accompagné(e) de preuves.
+P123: ☐  Documentation technique structurée et suffisamment détaillée.
+P124: ☐  Fichiers de configuration réellement utilisés, expurgés des secrets.
+P125: ☐  Procédures d’installation, d’exploitation et de vérification.
+P126: ☐  Liste de 3 à 5 attaques pertinentes pour l’étape 4.
+P127: ☐  Pour chaque attaque : actif ciblé, protection attendue, méthode de vérification et preuves à coll
+P128: 8. Grille d’auto-évaluation avant remise
+TABLE 17: rows=10
+P129: 
+P130: Annexe — Conseils de présentation
+P131: Utiliser des captures lisibles, recadrées et accompagnées d’une légende.
+P132: Privilégier les tableaux pour les inventaires, adresses, ports et résultats de tests.
+P133: Présenter les commandes dans un bloc monospace et expliquer leur objectif.
+P134: Indiquer la date et la version de la configuration documentée.
+P135: Ne pas confondre preuve de blocage et preuve de détection : ce sont deux résultats distincts.
+P136: En cas de résultat négatif, le signaler honnêtement et proposer une amélioration.
+P137: FIN DU DOCUMENT — ÉTAPE 3

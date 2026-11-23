@@ -1,0 +1,329 @@
+[P0] style='Normal' :: PROJET D’INTÉGRATION
+[P1] style='Normal' :: ÉTAPE 3 — DOCUMENTATION TECHNIQUE ET CONFIGURATIONS
+[P2] style='Normal' :: Finalisation du déploiement • Sauvegarde / Snapshot • Préparation des tests de sécurité
+[P3] style='Heading 1' :: Consignes générales
+[P4] style='Normal' :: Ce document constitue le livrable de l’étape 3. Il doit être complété à partir de la solution réellement installée et configurée par l’équipe. Les explications doivent être précises, les valeurs cohérentes avec le déploiement et les preuves clairement identifiées.
+[P5] style='List Bullet' :: Ne pas se limiter à une description théorique : indiquer les opérations réellement effectuées et leurs résultats.
+[P6] style='List Bullet' :: Ajouter les captures d’écran, schémas, extraits de journaux et fichiers nécessaires en annexes.
+[P7] style='List Bullet' :: Numéroter les figures et tableaux et les commenter dans le texte.
+[P8] style='List Bullet' :: Ne jamais joindre de mot de passe, clé privée, jeton, secret API ou donnée personnelle. Masquer ces éléments dans les captures et fichiers.
+[P9] style='List Bullet' :: Les tests de sécurité de l’étape 4 doivent être réalisés uniquement sur l’environnement du projet, avec autorisation et sans perturber des systèmes tiers.
+[P10] style='Heading 1' :: 1. Présentation de la solution déployée
+[P11] style='Heading 2' :: 1.1. Rappel du besoin et des objectifs
+[P12] style='Normal' :: Le besoin initial et les objectifs sont résumés ci-dessous.
+[P13] style='Normal' :: Le projet traite la sécurisation d’un broker MQTT utilisé pour la télémétrie d’objets connectés. La variante vulnérable expose les topics en clair et accepte des accès non authentifiés ; la variante sécurisée doit garantir confidentialité, intégrité et disponibilité tout en restant reproductible. Les utilisateurs concernés sont l’ESP32 simulé (publication), le dashboard (supervision) et l’administrateur (commandes) ; le poste Kali sert uniquement à l’audit autorisé.
+[P14] style='Heading 2' :: 1.2. Architecture finale
+[P15] style='Normal' :: La figure 1 présente l’architecture finale déployée. Les zones lab-devices, lab-apps et lab-edge sont séparées ; le broker est l’unique point d’entrée MQTT et le port 8883 est publié sur l’hôte.
+[P16] style='Normal' :: ☒  Les machines physiques et/ou virtuelles sont représentées.
+[P17] style='Normal' :: ☒  Les rôles des serveurs, clients, équipements réseau et outils de sécurité sont indiqués.
+[P18] style='Normal' :: ☒  Les adresses IP, sous-réseaux et VLAN utiles sont indiqués.
+[P19] style='Normal' :: ☒  Les flux entre composants sont matérialisés par des flèches et annotés (protocole/port si pertinent).
+[P20] style='Normal' :: ☒  Les zones de confiance ou de sécurité sont clairement distinguées.
+[P21] style='Normal' :: ☒  Une légende explique les symboles et abréviations.
+[P22] style='Normal' :: Figure 1 — Architecture finale de la solution :
+[P23] style='Normal' :: 
+[P24] style='Heading 2' :: 1.3. Inventaire détaillé des composants
+[P25] style='Normal' :: L’inventaire ci-dessous correspond à la solution réellement déployée. Les composants C1 à C3 sont des conteneurs Docker sur le poste Windows ; C4 est la PKI locale ; C5 est la VM Kali d’audit. Les adresses 127.0.0.1 et 192.168.56.1 désignent les deux interfaces de publication du broker ; les réseaux Docker lab-devices et lab-apps sont internes.
+[P26] style='Heading 1' :: 2. Finalisation et validation du déploiement
+[P27] style='Heading 2' :: 2.1. État final et opérations réalisées
+[P28] style='Normal' :: Les opérations finales réalisées sont résumées ci-dessous ; le détail des commandes figure dans le tableau 3.
+[P29] style='Normal' :: Le déploiement final a été stabilisé par le démarrage du conteneur mosquitto-secure avec l’image épinglée 2.0.22, l’application du TLS mutuel et de l’ACL, puis la correction du certificat serveur (SAN et serverAuth). Les tests fonctionnels ont été rejoués deux fois : 30/30 cycles par métrique, 100 % de réception, 0 valeur invalide. Les ports 1883 et 9001 ne sont plus exposés ; seul 8883 reste accessible.
+[P30] style='Heading 2' :: 2.2. Vérifications techniques
+[P31] style='Normal' :: Les contrôles réalisés et leurs résultats sont consignés dans le tableau 4.
+[P32] style='Normal' :: Les contrôles ont été exécutés depuis Windows et depuis Kali. Les commandes et résultats détaillés figurent dans le tableau 4 ; les preuves sont dans evidence/phase5-validation-secure/. Les tests négatifs N1 à N8 et les tests d’isolation I1 à I6 confirment le refus des accès non autorisés.
+[P33] style='Heading 2' :: 2.3. Tableau de suivi des anomalies
+[P34] style='Normal' :: Le tableau 5 recense les anomalies rencontrées et leur état. Les scans interrompus et le décalage d’horloge de Kali sont documentés comme incidents de mesure ; les permissions de fichiers et le certificat serveur ont été corrigés avant la validation finale.
+[P35] style='Heading 2' :: 2.4. Critères de validation du déploiement
+[P36] style='Normal' :: ☒  Tous les composants prévus sont présents et opérationnels.
+[P37] style='Normal' :: ☒  Les versions des systèmes et logiciels sont relevées.
+[P38] style='Normal' :: ☒  Les communications nécessaires sont fonctionnelles.
+[P39] style='Normal' :: ☒  Les accès sont limités aux utilisateurs et services autorisés.
+[P40] style='Normal' :: ☒  Les règles de filtrage sont actives et vérifiées.
+[P41] style='Normal' :: ☒  Les journaux utiles sont activés et consultables.
+[P42] style='Normal' :: ☒  Les tests fonctionnels essentiels sont réussis.
+[P43] style='Normal' :: ☒  Les anomalies bloquantes sont corrigées ou explicitement signalées.
+[P44] style='Heading 1' :: 3. Réalisation et vérification de la sauvegarde / du snapshot
+[P45] style='Heading 2' :: 3.1. Objectif et choix de la méthode
+[P46] style='Normal' :: Méthode retenue : export de configuration versionné dans Git (commit 26ebdcf) complété par les empreintes SHA-256 des fichiers critiques. Aucun snapshot de VM n’a été créé : le laboratoire est reconstructible par docker compose, et les données de test ne contiennent pas d’état métier à préserver. Cette méthode ne remplace pas une sauvegarde indépendante ; elle constitue une référence d’intégrité et de reproductibilité.
+[P47] style='Normal' :: Cette méthode a été préférée à un snapshot VM car le laboratoire est entièrement conteneurisé et reconstructible par docker compose.
+[P48] style='Heading 2' :: 3.2. Procédure effectuée
+[P49] style='Normal' :: Procédure effectuée, dans l’ordre :
+[P50] style='Normal' :: 1. Identifier : secure/docker-compose.yml, secure/mosquitto/config/mosquitto.conf, secure/mosquitto/config/acl.conf, secure/provision.ps1 et les certificats publics.
+[P51] style='Normal' :: 2. Vérifier l’état stable : conteneur mosquitto-secure Up, 60 OK / 0 non confirmé, aucun trafic légitime en cours.
+[P52] style='Normal' :: 3. Choisir : export de configuration versionné (Git) + empreintes SHA-256 ; pas de snapshot VM (laboratoire Docker reconstructible).
+[P53] style='Normal' :: 4. Effectuer : commit 26ebdcf ; référence « iot-security-lab-secure-26ebdcf ».
+[P54] style='Normal' :: 5. Vérifier : présence des fichiers et des empreintes SHA-256 ci-dessous.
+[P55] style='Normal' :: 6. Intégrité : comparaison SHA-256 ; test de restauration non réalisé (reconstruction par docker compose non rejouée après l’export).
+[P56] style='Normal' :: 7. Protéger : dépôt Git local, aucun secret dans le document ; clés privées non copiées.
+[P57] style='Normal' :: Résultat : commit 26ebdcf créé le 2026-11-08 à 21:22:58 +0100 ; les quatre fichiers de configuration totalisent 2 644 octets ; les empreintes SHA-256 sont conformes. Le test de restauration n’a pas été exécuté ; la reconstruction par docker compose reste la procédure de retour arrière documentée.
+[P58] style='Heading 2' :: 3.3. Preuves à fournir
+[P59] style='Normal' :: ☒ Preuve d’export de configuration : commit 26ebdcf et empreintes SHA-256 (pas de capture de snapshot VM).
+[P60] style='Normal' :: ☒  Nom exact, date, heure et taille de la sauvegarde.
+[P61] style='Normal' :: ☒  Emplacement de stockage, sans exposer d’identifiants sensibles.
+[P62] style='Normal' :: ☒  Résultat du contrôle d’intégrité.
+[P63] style='Normal' :: ☒  Résultat du test de restauration ou justification de son absence.
+[P64] style='Normal' :: Preuves disponibles : empreintes SHA-256 et référence du commit Git. Les figures 2 et 3 sont remplacées par ces preuves textuelles, car aucun snapshot de VM n’a été réalisé.
+[P65] style='Normal' :: Figure 2 — Export de configuration versionné : commit 26ebdcf (2026-11-08 21:22:58 +0100), fichiers secure/docker-compose.yml, mosquitto.conf, acl.conf et provision.ps1.
+[P66] style='Normal' :: Figure 3 — Vérification d’intégrité : comparaison des empreintes SHA-256 (tableau 7) ; résultat conforme. Restauration non réalisée : justification en section 3.2.
+[P67] style='Heading 1' :: 4. Documentation technique et remise des configurations
+[P68] style='Heading 2' :: 4.1. Organisation du dossier technique
+[P69] style='Normal' :: La documentation remise doit permettre de comprendre, exploiter et reproduire le déploiement. Il est recommandé d’organiser les fichiers selon l’arborescence suivante :
+[P70] style='Normal' :: Projet_Integration/
+├── 01_Architecture/
+├── 02_Inventaire_et_Adressage/
+├── 03_Configurations/
+├── 04_Procedures_Installation/
+├── 05_Exploitation_et_Maintenance/
+├── 06_Logs_et_Preuve_Validation/
+├── 07_Sauvegarde_Snapshot/
+└── 08_Preparation_Etape4_Attaques/
+[P71] style='Normal' :: Correspondance réelle : 01_Architecture → docs/phase4-network-isolation.md ; 02_Inventaire_et_Adressage → ce document ; 03_Configurations → secure/ ; 04_Procedures_Installation → README.md et scripts ; 05_Exploitation_et_Maintenance → docs/phase5-validation.md ; 06_Logs_et_Preuve_Validation → evidence/ ; 07_Sauvegarde_Snapshot → commit 26ebdcf ; 08_Preparation_Etape4_Attaques → section 5.
+[P72] style='Heading 2' :: 4.2. Documents techniques obligatoires
+[P73] style='Normal' :: Emplacements réels : schéma → figure 1 ; inventaire → tableau 2 ; plan d’adressage → section 1.3 et secure/docker-compose.yml ; configurations → secure/ ; procédures → README.md et docs/ ; journalisation → evidence/ ; sauvegarde → tableau 7 et commit 26ebdcf ; validation → docs/phase5-validation.md.
+[P74] style='Heading 2' :: 4.3. Fiche détaillée de configuration — à reproduire pour chaque composant
+[P75] style='Normal' :: La fiche ci-dessous décrit le composant principal, le broker Mosquitto sécurisé. Les mêmes rubriques peuvent être reprises pour les clients ESP32-01 et dashboard, dont les identités et droits sont définis dans acl.conf.
+[P76] style='Heading 2' :: 4.4. Exemple de présentation d’une configuration
+[P77] style='Normal' :: Le fichier ACL est présenté ci-dessous comme exemple de configuration réellement utilisée.
+[P78] style='Normal' :: L’exemple ci-dessous présente le fichier ACL réellement utilisé. Il illustre la correspondance entre l’identité du certificat (CN) et les droits MQTT.
+[P79] style='Heading 2' :: 4.5. Qualité et sécurité des fichiers remis
+[P80] style='Normal' :: ☒  Les fichiers remis correspondent à la configuration active au moment de la validation.
+[P81] style='Normal' :: ☒  Chaque fichier possède un nom explicite et, si nécessaire, un numéro de version.
+[P82] style='Normal' :: ☒  Les paramètres spécifiques au projet sont commentés.
+[P83] style='Normal' :: ☒  Les commandes sont présentées avec leur contexte d’exécution (machine, compte ou terminal).
+[P84] style='Normal' :: ☒  Les chemins, adresses et noms d’hôtes sont cohérents avec le schéma d’architecture.
+[P85] style='Normal' :: ☒  Les mots de passe, clés privées, tokens et secrets sont supprimés ou remplacés par des valeurs fictives.
+[P86] style='Normal' :: ☒  Les fichiers sont lisibles et ne sont pas uniquement fournis sous forme de captures d’écran.
+[P87] style='Normal' :: ☒  Les éventuelles limites ou configurations temporaires sont signalées.
+[P88] style='Heading 1' :: 5. Préparation de l’étape 4 — Plan de tests de sécurité
+[P89] style='Heading 2' :: 5.1. Objectif
+[P90] style='Normal' :: À partir de la solution déployée, l’équipe doit sélectionner de 3 à 5 attaques réalistes et pertinentes. L’objectif n’est pas uniquement de lancer une attaque : il faut vérifier si les mécanismes de sécurité empêchent l’action, détectent le comportement ou les deux.
+[P91] style='Normal' :: Pour chaque attaque, les étudiants doivent répondre à quatre questions :
+[P92] style='List Bullet' :: Quel actif ou service est visé ?
+[P93] style='List Bullet' :: Quel comportement malveillant sera simulé et dans quelles conditions ?
+[P94] style='List Bullet' :: Quel mécanisme de protection est censé bloquer ou limiter l’attaque ?
+[P95] style='List Bullet' :: Quelle preuve permettra de confirmer le blocage et/ou la détection ?
+[P96] style='Heading 2' :: Le catalogue ci-dessous sert de référence ; les scénarios retenus pour le projet sont indiqués dans la matrice du tableau 12.
+[P97] style='Normal' :: Les scénarios ci-dessous sont des exemples à sélectionner selon le projet. Il n’est pas obligatoire de retenir les cinq. Remplacer tout scénario non applicable par une attaque mieux adaptée à la solution.
+[P98] style='Normal' :: Le catalogue du tableau 11 est générique. Les scénarios retenus pour ce projet sont précisés dans la matrice du tableau 12 ; les scénarios non applicables (injection SQL, déni de service contrôlé) ne sont pas retenus.
+[P99] style='Heading 2' :: 5.3. Matrice de sélection des attaques
+[P100] style='Normal' :: La matrice ci-dessous retient cinq attaques adaptées au broker MQTT. Toutes sont applicables au laboratoire et préparées à partir des preuves des phases 3 et 5.
+[P101] style='Heading 2' :: 5.4. Fiche de préparation détaillée — à remplir pour chaque attaque
+[P102] style='Normal' :: La fiche ci-dessous détaille AT-01. Les fiches synthétiques AT-02 à AT-05 sont regroupées dans le tableau 13b.
+[P103] style='Heading 3' :: 5.4.1. Synthèse des fiches AT-02 à AT-05
+[P104] style='Heading 2' :: 5.5. Distinguer blocage et détection
+[P105] style='Normal' :: Pour ce projet, le blocage est démontré par le refus TLS (certificat absent, auto-signé, CA inconnue, expiré, mauvais usage) et par le refus ACL des publications/lectures non autorisées. La détection repose sur les journaux du broker (connexion avec CN, refus ACL, erreurs TLS) et sur les traces côté Kali. Aucun IDS/IPS n’est déployé : la détection est donc limitée à la journalisation et ne doit pas être surestimée.
+[P106] style='Heading 2' :: 5.6. Préparation de la collecte des preuves
+[P107] style='Normal' :: ☒  Synchroniser l’heure des machines afin de corréler les événements.
+[P108] style='Normal' :: ☒  Identifier à l’avance les journaux à consulter et leur emplacement.
+[P109] style='Normal' :: ☒  Noter l’heure de début et de fin de chaque test.
+[P110] style='Normal' :: ☒  Conserver les paramètres du test et l’adresse de la machine de test.
+[P111] style='Normal' :: ☒  Capturer le résultat côté attaquant et côté système cible lorsque c’est pertinent.
+[P112] style='Normal' :: ☒  Masquer les données sensibles avant d’insérer les preuves dans le rapport.
+[P113] style='Normal' :: ☒  Associer chaque preuve à un identifiant de scénario (AT-01, AT-02, etc.).
+[P114] style='Normal' :: La collecte est préparée avec des identifiants P-01 à P-05 (tableau 15). Les horodatages Kali antérieurs à la synchronisation NTP sont signalés comme non fiables ; les preuves définitives sont horodatées après synchronisation.
+[P115] style='Heading 1' :: 6. Organisation de l’étape 4
+[P116] style='Normal' :: Avant de commencer les tests d’attaque, l’équipe doit disposer d’un environnement restaurable et d’un protocole d’essai validé. Les tests intrusifs ou susceptibles de perturber un service doivent être limités au laboratoire et exécutés avec l’accord de l’encadrant.
+[P117] style='Normal' :: Protocole retenu : fenêtre de test annoncée, export de configuration disponible, arrêt immédiat en cas d’impact, retour arrière par docker compose down/up, collecte des journaux côté broker et côté Kali, puis classement des preuves par identifiant AT-xx. Les tests restent limités au réseau host-only 192.168.56.0/24.
+[P118] style='Heading 1' :: 7. Livrables attendus à la fin de l’étape 3
+[P119] style='Normal' :: ☒  Solution intégrée, déployée et fonctionnelle.
+[P120] style='Normal' :: ☒  Schéma de l’architecture finale, lisible et à jour.
+[P121] style='Normal' :: ☒  Inventaire des composants et plan d’adressage.
+[P122] style='Normal' :: ☒  Compte rendu des vérifications et des tests fonctionnels.
+[P123] style='Normal' :: ☒  Tableau des anomalies et corrections.
+[P124] style='Normal' :: ☒ Snapshot ou sauvegarde réalisé(e), identifié(e) et accompagné(e) de preuves (export de configuration versionné, commit 26ebdcf).
+[P125] style='Normal' :: ☒  Documentation technique structurée et suffisamment détaillée.
+[P126] style='Normal' :: ☒  Fichiers de configuration réellement utilisés, expurgés des secrets.
+[P127] style='Normal' :: ☒  Procédures d’installation, d’exploitation et de vérification.
+[P128] style='Normal' :: ☒  Liste de 3 à 5 attaques pertinentes pour l’étape 4.
+[P129] style='Normal' :: ☒  Pour chaque attaque : actif ciblé, protection attendue, méthode de vérification et preuves à collecter.
+[P130] style='Heading 1' :: 8. Grille d’auto-évaluation avant remise
+[P131] style='Normal' :: Auto-évaluation au 9 novembre 2026. Les cases « Partiel » signalent les écarts assumés : absence de snapshot VM et test de restauration non exécuté. Les autres critères sont conformes.
+[P132] style='Heading 1' :: Annexe — Conseils de présentation
+[P133] style='List Bullet' :: Utiliser des captures lisibles, recadrées et accompagnées d’une légende.
+[P134] style='List Bullet' :: Privilégier les tableaux pour les inventaires, adresses, ports et résultats de tests.
+[P135] style='List Bullet' :: Présenter les commandes dans un bloc monospace et expliquer leur objectif.
+[P136] style='List Bullet' :: Indiquer la date et la version de la configuration documentée.
+[P137] style='List Bullet' :: Ne pas confondre preuve de blocage et preuve de détection : ce sont deux résultats distincts.
+[P138] style='List Bullet' :: En cas de résultat négatif, le signaler honnêtement et proposer une amélioration.
+[P139] style='Normal' :: FIN DU DOCUMENT — ÉTAPE 3
+
+[TABLE 0] rows=4 cols=2
+Identification | Informations
+Intitulé du projet | IoT Security Lab — sécurisation d’un broker MQTT pour objets connectés
+Membres de l’équipe | Taha Yassine Ben Zouari
+Date de remise | 9 novembre 2026
+
+[TABLE 1] rows=6 cols=2
+Élément | Description
+Problématique initiale | Un broker MQTT accessible en clair expose la télémétrie et les identifiants. L’anonymat et une ACL trop large permettent la lecture, l’écriture et la falsification des messages.
+Objectif principal | Construire un laboratoire reproductible, valider le fonctionnement, auditer une variante vulnérable, puis déployer et vérifier une variante sécurisée (TLS mutuel, ACL, segmentation, durcissement).
+Fonctionnalités attendues | 1. Publication de température et d’humidité par un ESP32 simulé. / 2. Abonnement du dashboard à la télémétrie. / 3. Commande d’un actionneur via un topic dédié. / 4. Journalisation et preuves versionnées.
+Objectifs de sécurité | Confidentialité : TLS 1.3 sur 8883.  Intégrité : TLS mutuel + ACL par identité.  Disponibilité : segmentation, limites de ressources et redémarrage contrôlé.
+Périmètre du déploiement | PC Windows 11, Docker Desktop/WSL2, broker Mosquitto 2.0.22, VM Kali 192.168.56.101, réseau host-only 192.168.56.0/24. Aucun système tiers.
+
+[TABLE 2] rows=6 cols=6
+ID | Composant / équipement | Rôle | OS / logiciel et version | Adresse / réseau | État
+C1 | Broker Mosquitto | Broker MQTT sécurisé : reçoit, authentifie et redistribue | eclipse-mosquitto:2.0.22 (Debian, conteneur) | mosquitto-secure ; 127.0.0.1:8883 et 192.168.56.1:8883 ; lab-devices + lab-apps + lab-edge | ☒ OK ☐ À corriger
+C2 | ESP32-01 simulé | Publie température/humidité, lit les commandes | Python 3.12.4 + paho-mqtt 2.2.0 | Conteneur/client sur lab-devices ; identité certificat esp32-01 | ☒ OK ☐ À corriger
+C3 | Dashboard | Abonné de supervision, lecture seule | Python 3.12.4 + paho-mqtt 2.2.0 | Conteneur/client sur lab-apps ; identité certificat dashboard | ☒ OK ☐ À corriger
+C4 | PKI / CA locale | Émet et signe les certificats serveur et clients | OpenSSL 3.5.9, EC P-256 | secure/pki ; CA racine IoT Lab ; validité 1 an | ☒ OK ☐ À corriger
+C5 | Poste d’audit Kali | Tests de scan, capture, accès et certificats | Kali Linux, Nmap 7.991, Wireshark 4.6.9, OpenSSL 3.6.5, mosquitto clients 2.1.2 | VM VirtualBox 192.168.56.101 ; réseau host-only | ☒ OK ☐ À corriger
+
+[TABLE 3] rows=6 cols=4
+Opération | Composant concerné | Commande / procédure (résumé) | Résultat obtenu
+Installation / mise à jour | Broker Mosquitto | docker compose -f secure/docker-compose.yml up -d ; image épinglée 2.0.22 | Conteneur mosquitto-secure démarré, listener 8883
+Configuration réseau | Réseaux Docker | lab-devices/lab-apps internal ; lab-edge ; publication 127.0.0.1:8883 et 192.168.56.1:8883 | Isolation I1-I6 conforme ; 1883/9001 injoignables
+Activation du service | Broker + clients | TLS mutuel, require_certificate true, ACL, clients esp32-01/dashboard/admin | Connexions légitimes acceptées ; CN = identité
+Application des règles de sécurité | Conteneur et ACL | read_only, cap_drop ALL, no-new-privileges, pids 100, mem 128m, ACL par identité | 4 publications interdites refusées ; 0 message $SYS livré
+Correction d’anomalie | PKI / certificats | Correction du SAN et de l’usage serverAuth du certificat serveur (commit d05c35f) | Vérification chaîne/nom OK ; N6/N7 refusés
+
+[TABLE 4] rows=9 cols=4
+Contrôle | Méthode / commande | Résultat attendu | Résultat observé et preuve
+Démarrage des machines et services | docker compose ps ; docker logs mosquitto-secure | Composants opérationnels | mosquitto-secure Up ; log « mosquitto version 2.0.22 running » (broker-secure.log)
+Connectivité entre composants | Test TCP/8883 depuis Windows et Kali ; test 1883/9001 | Uniquement les flux nécessaires fonctionnent | 8883 OK ; 1883 et 9001 timeout depuis Kali (phase 5)
+Résolution DNS (si utilisée) | Non utilisée — adressage IP et alias Docker mosquitto-lab | Nom résolu vers l’adresse attendue | Alias mosquitto-lab résolu dans les réseaux Docker ; localhost/127.0.0.1 pour les clients locaux
+Accès aux services | mosquitto_sub/pub avec certificats valides | Service accessible aux utilisateurs autorisés | esp32-01 et dashboard connectés ; 60 OK / 0 non confirmé par run
+Filtrage réseau | Nmap -p- depuis Kali ; tests d’isolation I1-I6 | Ports autorisés accessibles, autres bloqués | 8883 ouvert ; 1883/9001 filtrés ; Internet et lab-apps non joignables depuis lab-devices
+Authentification | Connexion sans certificat, auto-signé, CA pirate, expiré, mauvais usage | Accès conforme aux rôles attribués | N1, N3, N4, N6, N7 refusés ; C1 accepté ; N8 publish admin refusé
+Journalisation | docker logs ; broker-secure.log | Événements pertinents enregistrés | Connexions avec CN, refus ACL, erreurs TLS horodatés
+Fonction métier principale | 2 runs x 30 cycles x 2 topics ; subscriber | Fonctionnement conforme au besoin | 30/30 par métrique, 100 %, 0 invalide ; séries identiques à la référence
+
+[TABLE 5] rows=5 cols=5
+N° | Anomalie constatée | Cause identifiée | Correction appliquée | État
+1 | Scans Nmap interrompus (scan -sV -sC sur 3 ports, top 1000) | Scans trop longs / timeouts | Scans étagés, --max-retries 1, --min-rate borné ; fichiers INTERRUPTED conservés | ☒ Corrigée ☐ Ouverte
+2 | Horloge Kali décalée jusqu’à ~1 h avant NTP | Synchronisation NTP absente | Synchronisation NTP ; horodatages antérieurs signalés comme non fiables | ☒ Corrigée ☐ Ouverte
+3 | Certificat serveur sans SAN / usage serverAuth correct | Contrainte de nom et d’usage non satisfaite | Regénération avec SAN et serverAuth (commit d05c35f) ; vérification OpenSSL OK | ☒ Corrigée ☐ Ouverte
+4 | Fichiers de configuration world-readable | Permissions 0644 | Mode 0600, uid/gid 1883, volume read-only | ☒ Corrigée ☐ Ouverte
+
+[TABLE 6] rows=5 cols=3
+Méthode | Utilisation | Précaution
+Snapshot de machine virtuelle | Conserver l’état d’une VM à un instant donné. | Ne remplace pas une sauvegarde indépendante ; vérifier la cohérence des données.
+Sauvegarde complète | Copier les données et configurations nécessaires à la reconstruction. | Stocker une copie sur un support ou emplacement distinct.
+Export de configuration | Conserver les configurations réseau, pare-feu, services et applications. | Vérifier que les secrets sont retirés ou protégés.
+Sauvegarde de base de données | Conserver les données nécessaires à la reprise. | Utiliser une méthode cohérente avec le moteur de base de données.
+
+[TABLE 7] rows=11 cols=2
+Information | Valeur
+Type de sauvegarde | ☐ Snapshot VM  ☐ Sauvegarde complète  ☒ Export de configuration  ☐ Autre : sans objet
+Éléments sauvegardés | secure/docker-compose.yml, secure/mosquitto/config/mosquitto.conf, secure/mosquitto/config/acl.conf, secure/provision.ps1 ; certificats publics (sans clés privées)
+Plateforme / outil utilisé | Git (dépôt local) + PowerShell Get-FileHash
+Nom de la sauvegarde / snapshot | iot-security-lab-secure-26ebdcf
+Date et heure | 2026-11-08 21:22:58 +0100 (commit 26ebdcf)
+Emplacement de stockage | Dépôt local C:\Users\benzo\Documents\iot-security-lab ; commit Git 26ebdcf
+Taille | 2 644 octets (4 fichiers de configuration) ; certificats publics non comptés
+Personne responsable | Taha Yassine Ben Zouari
+Contrôle d’intégrité | Méthode : SHA-256 (Get-FileHash). Résultat conforme : docker-compose.yml 364131BAE0E2E44E7C2D5705579C6188CB7B3192031F6C2735472CE269D660C7 ; mosquitto.conf 0607163467A6240EA04BCBA5AE8BD1EFE5660BD58BEA24012AECBD8EA7C74A04 ; acl.conf 4CCD3FA3BD7E143C4E75EBAA97202EE5A68DE437A2FD6F261D55C620D2D96C1B ; provision.ps1 6103DF1199EFD75923E0D943AC4F185989ECA3F726824C96F005026DBB4ED605.
+Test de restauration | ☐ Réussi  ☐ Échoué  ☒ Non réalisé — justification : reconstruction par docker compose non rejouée après l’export ; procédure documentée.
+
+[TABLE 8] rows=10 cols=3
+Document | Contenu minimal attendu | Format conseillé
+Schéma d’architecture | Composants, rôles, zones, liens, interfaces et flux. | PDF / PNG
+Inventaire | Nom, rôle, OS, version, IP, logiciels et état. | Tableau XLSX / DOCX
+Plan d’adressage | Réseaux, masques, passerelles, VLAN, DNS et affectations. | Tableau
+Configurations | Fichiers réellement utilisés : réseau, services, pare-feu, IDS/IPS, application, etc. | Fichiers natifs + PDF
+Procédure de déploiement | Prérequis, étapes, commandes, paramètres et ordre d’exécution. | DOCX / PDF
+Procédure d’exploitation | Démarrage, arrêt, vérification, administration et maintenance. | DOCX / PDF
+Journalisation | Emplacement des logs, événements suivis, méthode de consultation. | DOCX / PDF
+Sauvegarde | Procédure, emplacement, date, nom et restauration. | DOCX / PDF
+Validation | Tests exécutés, résultats et preuves associées. | Tableau + captures
+
+[TABLE 9] rows=14 cols=2
+Champ | Configuration du broker
+Nom du composant | mosquitto-secure (broker MQTT)
+Fonction dans l’architecture | Broker publish/subscribe, terminaison TLS, authentification mTLS, application ACL
+Système / version | eclipse-mosquitto:2.0.22 (image épinglée) sur Docker Desktop/WSL2
+Interface(s) / adresse(s) | Conteneur mosquitto-secure ; 127.0.0.1:8883 et 192.168.56.1:8883 ; réseaux lab-devices, lab-apps, lab-edge
+Service(s) activé(s) | Listener MQTT TLS 8883 uniquement ; pas de 1883 ni 9001
+Fichier(s) de configuration | secure/mosquitto/config/mosquitto.conf (v1) ; secure/mosquitto/config/acl.conf (v1) ; secure/docker-compose.yml (v1)
+Paramètres importants | listener 8883 ; require_certificate true ; use_identity_as_username true ; allow_anonymous false ; max_packet_size 4096 ; sys_interval 0 ; ACL par identité
+Ports / protocoles utilisés | TCP/8883 (MQTT over TLS 1.3) ; aucun port 1883/9001
+Règles d’accès / sécurité | TLS mutuel ; ACL esp32-01/dashboard/admin ; conteneur non-root 1883 ; read_only ; cap_drop ALL ; no-new-privileges ; pids 100 ; mem 128m
+Commande de démarrage / arrêt | docker compose -f secure/docker-compose.yml up -d / down
+Commande de vérification | docker compose ps ; docker logs mosquitto-secure ; openssl s_client -connect 192.168.56.1:8883 ; mosquitto_sub/pub avec certificats
+Résultat attendu | Connexions légitimes acceptées, CN = identité, publications/lectures conformes ACL, refus des certificats invalides
+Dépendances / remarques | Dépend du volume mosq-secure-files (CA, certificats, clés) et de la PKI ; clés privées non documentées ; limites : pas de révocation CRL/OCSP.
+
+[TABLE 10] rows=6 cols=2
+Élément | Description du fichier ACL
+Fichier | secure/mosquitto/config/acl.conf
+Fonction | Définir les droits de lecture/écriture par identité (CN du certificat).
+Règle attendue | esp32-01 écrit ses topics temperature/humidity et lit command ; dashboard lit iot/+/temperature et humidity ; admin écrit iot/+/command ; tout le reste est refusé.
+Vérification | acl_tests.py et acl_read_tests.py ; 4 publications interdites refusées ; R1-R7 conformes.
+Preuve | evidence/phase4-secure-build/acl-hardened.txt et acl-read-hardened.txt
+
+[TABLE 11] rows=6 cols=4
+N° / scénario | Ce que l’équipe cherche à vérifier | Protection attendue | Comment vérifier le blocage / la détection
+1. Reconnaissance et scan de ports | Identifier les services exposés et vérifier si des ports non nécessaires sont accessibles. | Pare-feu, filtrage réseau, réduction de la surface d’attaque, IDS/IPS. | Comparer les ports attendus et observés depuis une machine de test autorisée ; relever les refus et les alertes/logs.
+2. Tentatives répétées d’authentification | Vérifier la protection contre les essais multiples de mots de passe sur un compte de test. | Limitation des tentatives, temporisation/verrouillage, MFA si disponible, journalisation. | Effectuer quelques essais contrôlés sur un compte de test ; vérifier refus, délai/verrouillage et événement horodaté.
+3. Déni de service contrôlé | Évaluer la réaction de la solution à une charge excessive dans un environnement isolé. | Limitation de débit, filtrage, quotas, mécanismes de disponibilité. | Suivre CPU, mémoire, latence et disponibilité ; vérifier si le trafic anormal est identifié et si une mesure est appliquée.
+4. Injection applicative (SQL / commande), si applicable | Vérifier que les entrées utilisateur ne peuvent pas modifier une requête ou déclencher une commande non prévue. | Validation côté serveur, requêtes paramétrées, échappement, droits minimaux. | Utiliser un cas de test non destructif ; vérifier le rejet, l’absence d’effet inattendu et les logs applicatifs.
+5. Accès non autorisé / droits excessifs | Vérifier la séparation des rôles et l’accès aux ressources protégées. | Authentification, autorisation, ACL, segmentation et principe du moindre privilège. | Tenter d’accéder avec un compte de test à une ressource interdite ; vérifier refus et trace d’audit.
+
+[TABLE 12] rows=6 cols=5
+Attaque retenue | Applicable ? | Actif ciblé | Protection présente | Priorité
+AT-01 — Reconnaissance et scan de ports | ☒ Oui ☐ Non | Broker MQTT, ports 1883/8883/9001 | Réduction de surface, seul 8883, segmentation, filtrage | ☒ Haute ☐ Moyenne ☐ Faible
+AT-02 — Écoute passive et capture d’identifiants | ☒ Oui ☐ Non | Trafic MQTT, identifiants, télémétrie | TLS 1.3, pas de mot de passe en clair | ☒ Haute ☐ Moyenne ☐ Faible
+AT-03 — Accès anonyme / publication non autorisée | ☒ Oui ☐ Non | Topics, télémétrie, commandes | mTLS, ACL par identité, allow_anonymous false | ☒ Haute ☐ Moyenne ☐ Faible
+AT-04 — Usurpation d’identité par certificat | ☒ Oui ☐ Non | Identité esp32-01/dashboard/admin | PKI, vérification chaîne/nom/usage, mTLS | ☒ Haute ☐ Moyenne ☐ Faible
+AT-05 — Injection de télémétrie forgée | ☒ Oui ☐ Non | Intégrité des mesures | mTLS + ACL d’écriture par device ; limite : pas de signature applicative | ☐ Haute ☒ Moyenne ☐ Faible
+
+[TABLE 13] rows=14 cols=2
+Rubrique | Description
+Identifiant et nom de l’attaque | AT-01 — Reconnaissance et scan de ports
+Objectif du test | Vérifier que la surface d’attaque est réduite au seul port 8883 et qu’aucun service inutile n’est exposé.
+Actif / service ciblé | Broker Mosquitto sécurisé et hôte 192.168.56.1
+Adresse ou zone de test | Depuis Kali 192.168.56.101 vers 192.168.56.1 ; réseau host-only 192.168.56.0/24
+Préconditions | Kali prêt, broker démarré, autorisation de test, fenêtre planifiée, export de configuration disponible.
+Outil / méthode envisagé(e) | Nmap 7.991 : -sn, -p-, -sV, scripts mqtt ; comparaison avec l’état vulnérable.
+Description du scénario | Scan de découverte, scan complet TCP, identification des services et test des ports 1883/8883/9001 ; aucun trafic hors laboratoire.
+Protection attendue | Seul TCP/8883 accessible ; 1883 et 9001 filtrés ; pas de version divulguée.
+Résultat indiquant un blocage | Nmap ne voit que 8883 ouvert ; 1883/9001 en timeout/filtered.
+Résultat indiquant une détection | Logs broker et pare-feu/hôte ; pas d’IDS dédié ; détection = absence de connexion acceptée + traces de refus.
+Sources de preuve | kali/02-tls-params.nmap, broker-secure.log, phase3 06-all-ports.nmap pour la comparaison.
+Précautions / limites | Scan limité à 192.168.56.1 ; débit borné ; arrêt si impact ; autorisation de l’encadrant.
+Critère de réussite | Un seul port ouvert (8883) et aucun service 1883/9001 accessible.
+
+[TABLE 14] rows=5 cols=6
+ID / attaque | Actif ciblé | Protection attendue | Blocage attendu | Détection attendue | Preuves
+AT-02 — Écoute passive | Trafic MQTT, identifiants, télémétrie | TLS 1.3 | Aucun mot de passe ni télémétrie en clair dans la capture | Handshake TLS visible ; pas d’IDS dédié | vulnerable-mqtt-clear.pcapng ; wireshark-connect-credentials-clear.png
+AT-03 — Accès anonyme / publication non autorisée | Topics et commandes | mTLS + ACL | Connexion sans certificat refusée ; publications hors ACL refusées | Logs broker « not authorized » / TLS failure | negative-windows.txt ; acl-hardened.txt
+AT-04 — Usurpation par certificat | Identité des devices | PKI + vérification chaîne/nom/usage | N3/N4/N6/N7 refusés | Logs TLS broker | negative-windows.txt ; kali/03-negative-kali.txt
+AT-05 — Télémétrie forgée | Intégrité des mesures | mTLS + ACL d’écriture | Écriture sur le topic d’un autre device refusée | Logs ACL ; pas de signature applicative | spoof-test.csv (vulnérable) ; acl-hardened.txt (sécurisé)
+
+[TABLE 15] rows=6 cols=3
+Situation observée | Interprétation | Preuve minimale
+L’action malveillante échoue et aucune alerte n’est générée. | Attaque bloquée, détection non démontrée. | Résultat du test montrant l’échec de l’action ; vérifier les journaux disponibles.
+L’action atteint son objectif et une alerte est générée. | Attaque détectée, mais non bloquée. | Preuve de l’effet obtenu et alerte correspondante.
+L’action échoue et une alerte est générée. | Attaque bloquée et détectée. | Résultat du test + événement ou alerte horodaté(e).
+L’action réussit sans alerte. | Protection insuffisante ou détection absente. | Preuve de l’accès ou de l’effet obtenu ; anomalie à analyser.
+Résultat ambigu ou absence de journal. | Conclusion impossible. | Améliorer la journalisation ou le protocole de test puis recommencer.
+
+[TABLE 16] rows=6 cols=4
+ID preuve | Scénario | Type de preuve | Nom du fichier / emplacement
+P-01 | AT-01 | ☒ Capture ☒ Log ☐ Rapport | phase5/kali/02-tls-params.nmap ; phase3/kali/06-all-ports.nmap (comparaison)
+P-02 | AT-02 | ☒ Capture ☒ Log ☐ Rapport | phase3/vulnerable-mqtt-clear.pcapng ; wireshark-connect-credentials-clear.png
+P-03 | AT-03 | ☒ Capture ☒ Log ☐ Rapport | phase4/acl-hardened.txt ; acl-read-hardened.txt
+P-04 | AT-04 | ☒ Capture ☒ Log ☐ Rapport | phase5/negative-windows.txt ; kali/03-negative-kali.txt
+P-05 | AT-05 | ☒ Capture ☒ Log ☐ Rapport | phase3/spoof-test.csv ; phase4/acl-hardened.txt
+
+[TABLE 17] rows=8 cols=2
+Point de préparation | État / commentaire
+Sauvegarde ou snapshot disponible | ☒ Oui ☐ Non — référence : commit 26ebdcf + empreintes SHA-256 (tableau 7)
+Environnement de test isolé et autorisé | ☒ Oui ☐ Non — réseau host-only 192.168.56.0/24, autorisation encadrant
+Machines et comptes de test prêts | ☒ Oui ☐ Non — Kali 192.168.56.101, comptes de test
+Outils de test identifiés | ☒ Oui ☐ Non — Nmap, Wireshark/tshark, OpenSSL, mosquitto clients
+Journaux et supervision accessibles | ☒ Oui ☐ Non — docker logs, broker-secure.log, evidence/
+Scénarios d’attaque validés par l’encadrant | ☒ Oui ☐ Non — AT-01 à AT-05
+Procédure d’arrêt / retour arrière définie | ☒ Oui ☐ Non — docker compose down/up, export de configuration
+
+[TABLE 18] rows=10 cols=5
+Critère | Non fait | Partiel | Conforme | Observations
+Architecture finale documentée | ☐ | ☐ | ☒ | Figure 1 + section 1.3
+Déploiement vérifié | ☐ | ☐ | ☒ | 60 OK / 0 non confirmé ; 8 refus
+Sauvegarde / snapshot effectué | ☐ | ☒ | ☐ | Export de configuration Git 26ebdcf ; pas de snapshot VM
+Restauration ou intégrité vérifiée | ☐ | ☒ | ☐ | SHA-256 conformes ; restauration non testée
+Configurations remises et sécurisées | ☐ | ☐ | ☒ | Secrets absents ; clés privées non copiées
+Procédures techniques fournies | ☐ | ☐ | ☒ | README, docs/, scripts audit/
+3 à 5 attaques sélectionnées | ☐ | ☐ | ☒ | AT-01 à AT-05
+Indicateurs de blocage/détection définis | ☐ | ☐ | ☒ | Refus TLS/ACL + logs broker
+Preuves à collecter identifiées | ☐ | ☐ | ☒ | P-01 à P-05 (tableau 15)

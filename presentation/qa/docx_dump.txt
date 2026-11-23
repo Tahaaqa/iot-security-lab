@@ -1,0 +1,319 @@
+[P0] style='Normal' :: PROJET D’INTÉGRATION
+[P1] style='Normal' :: ÉTAPE 3 — DOCUMENTATION TECHNIQUE ET CONFIGURATIONS
+[P2] style='Normal' :: Finalisation du déploiement • Sauvegarde / Snapshot • Préparation des tests de sécurité
+[P3] style='Heading 1' :: Consignes générales
+[P4] style='Normal' :: Ce document constitue le livrable de l’étape 3. Il doit être complété à partir de la solution réellement installée et configurée par l’équipe. Les explications doivent être précises, les valeurs cohérentes avec le déploiement et les preuves clairement identifiées.
+[P5] style='List Bullet' :: Ne pas se limiter à une description théorique : indiquer les opérations réellement effectuées et leurs résultats.
+[P6] style='List Bullet' :: Ajouter les captures d’écran, schémas, extraits de journaux et fichiers nécessaires en annexes.
+[P7] style='List Bullet' :: Numéroter les figures et tableaux et les commenter dans le texte.
+[P8] style='List Bullet' :: Ne jamais joindre de mot de passe, clé privée, jeton, secret API ou donnée personnelle. Masquer ces éléments dans les captures et fichiers.
+[P9] style='List Bullet' :: Les tests de sécurité de l’étape 4 doivent être réalisés uniquement sur l’environnement du projet, avec autorisation et sans perturber des systèmes tiers.
+[P10] style='Heading 1' :: 1. Présentation de la solution déployée
+[P11] style='Heading 2' :: 1.1. Rappel du besoin et des objectifs
+[P12] style='Normal' :: Présenter brièvement le problème traité par le projet, les objectifs fonctionnels et les objectifs de sécurité. Préciser les services que la solution doit fournir et les utilisateurs ou équipements concernés.
+[P13] style='Normal' :: 
+[P14] style='Heading 2' :: 1.2. Architecture finale
+[P15] style='Normal' :: Insérer un schéma lisible de l’architecture finale. Le schéma doit représenter les composants, leurs rôles, les interfaces, les zones réseau et les flux de communication. Il doit être conforme à la configuration réellement déployée.
+[P16] style='Normal' :: ☐  Les machines physiques et/ou virtuelles sont représentées.
+[P17] style='Normal' :: ☐  Les rôles des serveurs, clients, équipements réseau et outils de sécurité sont indiqués.
+[P18] style='Normal' :: ☐  Les adresses IP, sous-réseaux et VLAN utiles sont indiqués.
+[P19] style='Normal' :: ☐  Les flux entre composants sont matérialisés par des flèches et annotés (protocole/port si pertinent).
+[P20] style='Normal' :: ☐  Les zones de confiance ou de sécurité sont clairement distinguées.
+[P21] style='Normal' :: ☐  Une légende explique les symboles et abréviations.
+[P22] style='Normal' :: Figure 1 — Architecture finale de la solution :
+[P23] style='Normal' :: [Insérer ici le schéma d’architecture — format conseillé : image nette, avec légende.]
+[P24] style='Heading 2' :: 1.3. Inventaire détaillé des composants
+[P25] style='Normal' :: 
+[P26] style='Heading 1' :: 2. Finalisation et validation du déploiement
+[P27] style='Heading 2' :: 2.1. État final et opérations réalisées
+[P28] style='Normal' :: Décrire les dernières opérations réalisées pour obtenir une solution stable : installation des composants manquants, mise à jour, configuration des interfaces, activation des services, application des règles de sécurité, synchronisation éventuelle et correction des anomalies.
+[P29] style='Normal' :: 
+[P30] style='Heading 2' :: 2.2. Vérifications techniques
+[P31] style='Normal' :: Exécuter les contrôles adaptés à votre architecture. Pour chaque contrôle, indiquer la commande ou la méthode utilisée, le résultat attendu et le résultat observé.
+[P32] style='Normal' :: 
+[P33] style='Heading 2' :: 2.3. Tableau de suivi des anomalies
+[P34] style='Normal' :: 
+[P35] style='Heading 2' :: 2.4. Critères de validation du déploiement
+[P36] style='Normal' :: ☐  Tous les composants prévus sont présents et opérationnels.
+[P37] style='Normal' :: ☐  Les versions des systèmes et logiciels sont relevées.
+[P38] style='Normal' :: ☐  Les communications nécessaires sont fonctionnelles.
+[P39] style='Normal' :: ☐  Les accès sont limités aux utilisateurs et services autorisés.
+[P40] style='Normal' :: ☐  Les règles de filtrage sont actives et vérifiées.
+[P41] style='Normal' :: ☐  Les journaux utiles sont activés et consultables.
+[P42] style='Normal' :: ☐  Les tests fonctionnels essentiels sont réussis.
+[P43] style='Normal' :: ☐  Les anomalies bloquantes sont corrigées ou explicitement signalées.
+[P44] style='Heading 1' :: 3. Réalisation et vérification de la sauvegarde / du snapshot
+[P45] style='Heading 2' :: 3.1. Objectif et choix de la méthode
+[P46] style='Normal' :: La sauvegarde ou le snapshot permet de conserver un état stable de la solution avant les expérimentations de sécurité de l’étape 4. Le choix dépend de la plateforme utilisée.
+[P47] style='Normal' :: 
+[P48] style='Heading 2' :: 3.2. Procédure effectuée
+[P49] style='Normal' :: Décrire les étapes suivies, dans l’ordre, afin qu’un autre membre de l’équipe puisse reproduire l’opération.
+[P50] style='Normal' :: 1. Identifier les machines, services, fichiers et données à sauvegarder.
+[P51] style='Normal' :: 2. Vérifier que le système est dans un état stable et que les opérations d’écriture sont maîtrisées.
+[P52] style='Normal' :: 3. Choisir le type de sauvegarde ou de snapshot et l’emplacement de stockage.
+[P53] style='Normal' :: 4. Effectuer la sauvegarde / créer le snapshot et lui attribuer un nom explicite.
+[P54] style='Normal' :: 5. Vérifier la présence du fichier ou du point de restauration et relever sa taille.
+[P55] style='Normal' :: 6. Vérifier l’intégrité de la sauvegarde et, si possible, effectuer un test de restauration.
+[P56] style='Normal' :: 7. Protéger l’accès à la sauvegarde et conserver les informations nécessaires à sa récupération.
+[P57] style='Normal' :: 
+[P58] style='Heading 2' :: 3.3. Preuves à fournir
+[P59] style='Normal' :: ☐  Capture d’écran montrant le snapshot ou la sauvegarde créée.
+[P60] style='Normal' :: ☐  Nom exact, date, heure et taille de la sauvegarde.
+[P61] style='Normal' :: ☐  Emplacement de stockage, sans exposer d’identifiants sensibles.
+[P62] style='Normal' :: ☐  Résultat du contrôle d’intégrité.
+[P63] style='Normal' :: ☐  Résultat du test de restauration ou justification de son absence.
+[P64] style='Normal' :: Insérer les captures et les commenter :
+[P65] style='Normal' :: Figure 2 — Création du snapshot / de la sauvegarde : [Insérer la capture]
+[P66] style='Normal' :: Figure 3 — Vérification ou restauration : [Insérer la capture ou le résultat]
+[P67] style='Heading 1' :: 4. Documentation technique et remise des configurations
+[P68] style='Heading 2' :: 4.1. Organisation du dossier technique
+[P69] style='Normal' :: La documentation remise doit permettre de comprendre, exploiter et reproduire le déploiement. Il est recommandé d’organiser les fichiers selon l’arborescence suivante :
+[P70] style='Normal' :: Projet_Integration/
+├── 01_Architecture/
+├── 02_Inventaire_et_Adressage/
+├── 03_Configurations/
+├── 04_Procedures_Installation/
+├── 05_Exploitation_et_Maintenance/
+├── 06_Logs_et_Preuve_Validation/
+├── 07_Sauvegarde_Snapshot/
+└── 08_Preparation_Etape4_Attaques/
+[P71] style='Heading 2' :: 4.2. Documents techniques obligatoires
+[P72] style='Normal' :: 
+[P73] style='Heading 2' :: 4.3. Fiche détaillée de configuration — à reproduire pour chaque composant
+[P74] style='Normal' :: 
+[P75] style='Heading 2' :: 4.4. Exemple de présentation d’une configuration
+[P76] style='Normal' :: Pour chaque fichier de configuration, indiquer son nom, son emplacement, sa fonction, les paramètres importants et les vérifications associées. Un extrait illustratif peut être ajouté, à condition qu’il corresponde à la technologie utilisée.
+[P77] style='Normal' :: 
+[P78] style='Heading 2' :: 4.5. Qualité et sécurité des fichiers remis
+[P79] style='Normal' :: ☐  Les fichiers remis correspondent à la configuration active au moment de la validation.
+[P80] style='Normal' :: ☐  Chaque fichier possède un nom explicite et, si nécessaire, un numéro de version.
+[P81] style='Normal' :: ☐  Les paramètres spécifiques au projet sont commentés.
+[P82] style='Normal' :: ☐  Les commandes sont présentées avec leur contexte d’exécution (machine, compte ou terminal).
+[P83] style='Normal' :: ☐  Les chemins, adresses et noms d’hôtes sont cohérents avec le schéma d’architecture.
+[P84] style='Normal' :: ☐  Les mots de passe, clés privées, tokens et secrets sont supprimés ou remplacés par des valeurs fictives.
+[P85] style='Normal' :: ☐  Les fichiers sont lisibles et ne sont pas uniquement fournis sous forme de captures d’écran.
+[P86] style='Normal' :: ☐  Les éventuelles limites ou configurations temporaires sont signalées.
+[P87] style='Heading 1' :: 5. Préparation de l’étape 4 — Plan de tests de sécurité
+[P88] style='Heading 2' :: 5.1. Objectif
+[P89] style='Normal' :: À partir de la solution déployée, l’équipe doit sélectionner de 3 à 5 attaques réalistes et pertinentes. L’objectif n’est pas uniquement de lancer une attaque : il faut vérifier si les mécanismes de sécurité empêchent l’action, détectent le comportement ou les deux.
+[P90] style='Normal' :: Pour chaque attaque, les étudiants doivent répondre à quatre questions :
+[P91] style='List Bullet' :: Quel actif ou service est visé ?
+[P92] style='List Bullet' :: Quel comportement malveillant sera simulé et dans quelles conditions ?
+[P93] style='List Bullet' :: Quel mécanisme de protection est censé bloquer ou limiter l’attaque ?
+[P94] style='List Bullet' :: Quelle preuve permettra de confirmer le blocage et/ou la détection ?
+[P95] style='Heading 2' :: 5.2. Catalogue de scénarios possibles
+[P96] style='Normal' :: Les scénarios ci-dessous sont des exemples à sélectionner selon le projet. Il n’est pas obligatoire de retenir les cinq. Remplacer tout scénario non applicable par une attaque mieux adaptée à la solution.
+[P97] style='Normal' :: 
+[P98] style='Heading 2' :: 5.3. Matrice de sélection des attaques
+[P99] style='Normal' :: 
+[P100] style='Heading 2' :: 5.4. Fiche de préparation détaillée — à remplir pour chaque attaque
+[P101] style='Normal' :: 
+[P102] style='Heading 2' :: 5.5. Distinguer blocage et détection
+[P103] style='Normal' :: 
+[P104] style='Heading 2' :: 5.6. Préparation de la collecte des preuves
+[P105] style='Normal' :: ☐  Synchroniser l’heure des machines afin de corréler les événements.
+[P106] style='Normal' :: ☐  Identifier à l’avance les journaux à consulter et leur emplacement.
+[P107] style='Normal' :: ☐  Noter l’heure de début et de fin de chaque test.
+[P108] style='Normal' :: ☐  Conserver les paramètres du test et l’adresse de la machine de test.
+[P109] style='Normal' :: ☐  Capturer le résultat côté attaquant et côté système cible lorsque c’est pertinent.
+[P110] style='Normal' :: ☐  Masquer les données sensibles avant d’insérer les preuves dans le rapport.
+[P111] style='Normal' :: ☐  Associer chaque preuve à un identifiant de scénario (AT-01, AT-02, etc.).
+[P112] style='Normal' :: 
+[P113] style='Heading 1' :: 6. Organisation de l’étape 4
+[P114] style='Normal' :: Avant de commencer les tests d’attaque, l’équipe doit disposer d’un environnement restaurable et d’un protocole d’essai validé. Les tests intrusifs ou susceptibles de perturber un service doivent être limités au laboratoire et exécutés avec l’accord de l’encadrant.
+[P115] style='Normal' :: 
+[P116] style='Heading 1' :: 7. Livrables attendus à la fin de l’étape 3
+[P117] style='Normal' :: ☐  Solution intégrée, déployée et fonctionnelle.
+[P118] style='Normal' :: ☐  Schéma de l’architecture finale, lisible et à jour.
+[P119] style='Normal' :: ☐  Inventaire des composants et plan d’adressage.
+[P120] style='Normal' :: ☐  Compte rendu des vérifications et des tests fonctionnels.
+[P121] style='Normal' :: ☐  Tableau des anomalies et corrections.
+[P122] style='Normal' :: ☐  Snapshot ou sauvegarde réalisé(e), identifié(e) et accompagné(e) de preuves.
+[P123] style='Normal' :: ☐  Documentation technique structurée et suffisamment détaillée.
+[P124] style='Normal' :: ☐  Fichiers de configuration réellement utilisés, expurgés des secrets.
+[P125] style='Normal' :: ☐  Procédures d’installation, d’exploitation et de vérification.
+[P126] style='Normal' :: ☐  Liste de 3 à 5 attaques pertinentes pour l’étape 4.
+[P127] style='Normal' :: ☐  Pour chaque attaque : actif ciblé, protection attendue, méthode de vérification et preuves à collecter.
+[P128] style='Heading 1' :: 8. Grille d’auto-évaluation avant remise
+[P129] style='Normal' :: 
+[P130] style='Heading 1' :: Annexe — Conseils de présentation
+[P131] style='List Bullet' :: Utiliser des captures lisibles, recadrées et accompagnées d’une légende.
+[P132] style='List Bullet' :: Privilégier les tableaux pour les inventaires, adresses, ports et résultats de tests.
+[P133] style='List Bullet' :: Présenter les commandes dans un bloc monospace et expliquer leur objectif.
+[P134] style='List Bullet' :: Indiquer la date et la version de la configuration documentée.
+[P135] style='List Bullet' :: Ne pas confondre preuve de blocage et preuve de détection : ce sont deux résultats distincts.
+[P136] style='List Bullet' :: En cas de résultat négatif, le signaler honnêtement et proposer une amélioration.
+[P137] style='Normal' :: FIN DU DOCUMENT — ÉTAPE 3
+
+[TABLE 0] rows=4 cols=2
+Identification | Informations à compléter
+Intitulé du projet | ........................................................................................................
+Membres de l’équipe | ........................................................................................................
+Date de remise | ..............................................
+
+[TABLE 1] rows=6 cols=2
+Élément | Description
+Problématique initiale | ........................................................................................................
+Objectif principal | ........................................................................................................
+Fonctionnalités attendues | 1. ...................................................................................................... / 2. ...................................................................................................... / 3. ......................................................................................................
+Objectifs de sécurité | Confidentialité : ........................  Intégrité : ........................  Disponibilité : ........................
+Périmètre du déploiement | ........................................................................................................
+
+[TABLE 2] rows=6 cols=6
+ID | Composant / équipement | Rôle | OS / logiciel et version | Adresse / réseau | État
+C1 | ........................ | ........................ | ........................ | ........................ | ☐ OK ☐ À corriger
+C2 | ........................ | ........................ | ........................ | ........................ | ☐ OK ☐ À corriger
+C3 | ........................ | ........................ | ........................ | ........................ | ☐ OK ☐ À corriger
+C4 | ........................ | ........................ | ........................ | ........................ | ☐ OK ☐ À corriger
+C5 | ........................ | ........................ | ........................ | ........................ | ☐ OK ☐ À corriger
+
+[TABLE 3] rows=6 cols=4
+Opération | Composant concerné | Commande / procédure (résumé) | Résultat obtenu
+Installation / mise à jour | ........................ | ........................ | ........................
+Configuration réseau | ........................ | ........................ | ........................
+Activation du service | ........................ | ........................ | ........................
+Application des règles de sécurité | ........................ | ........................ | ........................
+Correction d’anomalie | ........................ | ........................ | ........................
+
+[TABLE 4] rows=9 cols=4
+Contrôle | Méthode / commande | Résultat attendu | Résultat observé et preuve
+Démarrage des machines et services | ........................ | Composants opérationnels | ........................
+Connectivité entre composants | ping / test TCP / autre : ........ | Uniquement les flux nécessaires fonctionnent | ........................
+Résolution DNS (si utilisée) | ........................ | Nom résolu vers l’adresse attendue | ........................
+Accès aux services | Navigateur / client / commande : .... | Service accessible aux utilisateurs autorisés | ........................
+Filtrage réseau | Test de ports / règles pare-feu | Ports autorisés accessibles, autres bloqués | ........................
+Authentification | Connexion avec comptes de test | Accès conforme aux rôles attribués | ........................
+Journalisation | Consultation des logs | Événements pertinents enregistrés | ........................
+Fonction métier principale | Scénario fonctionnel : ............ | Fonctionnement conforme au besoin | ........................
+
+[TABLE 5] rows=4 cols=5
+N° | Anomalie constatée | Cause identifiée | Correction appliquée | État
+1 | ........................ | ........................ | ........................ | ☐ Corrigée ☐ Ouverte
+2 | ........................ | ........................ | ........................ | ☐ Corrigée ☐ Ouverte
+3 | ........................ | ........................ | ........................ | ☐ Corrigée ☐ Ouverte
+
+[TABLE 6] rows=5 cols=3
+Méthode | Utilisation | Précaution
+Snapshot de machine virtuelle | Conserver l’état d’une VM à un instant donné. | Ne remplace pas une sauvegarde indépendante ; vérifier la cohérence des données.
+Sauvegarde complète | Copier les données et configurations nécessaires à la reconstruction. | Stocker une copie sur un support ou emplacement distinct.
+Export de configuration | Conserver les configurations réseau, pare-feu, services et applications. | Vérifier que les secrets sont retirés ou protégés.
+Sauvegarde de base de données | Conserver les données nécessaires à la reprise. | Utiliser une méthode cohérente avec le moteur de base de données.
+
+[TABLE 7] rows=11 cols=2
+Information | Valeur à renseigner
+Type de sauvegarde | ☐ Snapshot VM  ☐ Sauvegarde complète  ☐ Export de configuration  ☐ Autre : ........
+Éléments sauvegardés | ........................................................................................................
+Plateforme / outil utilisé | ........................................................................................................
+Nom de la sauvegarde / snapshot | ........................................................................................................
+Date et heure | ........................................................................................................
+Emplacement de stockage | ........................................................................................................
+Taille | ........................................................................................................
+Personne responsable | ........................................................................................................
+Contrôle d’intégrité | Méthode : ........................................ Résultat : ................................
+Test de restauration | ☐ Réussi  ☐ Échoué  ☐ Non réalisé — justification : ........................
+
+[TABLE 8] rows=10 cols=3
+Document | Contenu minimal attendu | Format conseillé
+Schéma d’architecture | Composants, rôles, zones, liens, interfaces et flux. | PDF / PNG
+Inventaire | Nom, rôle, OS, version, IP, logiciels et état. | Tableau XLSX / DOCX
+Plan d’adressage | Réseaux, masques, passerelles, VLAN, DNS et affectations. | Tableau
+Configurations | Fichiers réellement utilisés : réseau, services, pare-feu, IDS/IPS, application, etc. | Fichiers natifs + PDF
+Procédure de déploiement | Prérequis, étapes, commandes, paramètres et ordre d’exécution. | DOCX / PDF
+Procédure d’exploitation | Démarrage, arrêt, vérification, administration et maintenance. | DOCX / PDF
+Journalisation | Emplacement des logs, événements suivis, méthode de consultation. | DOCX / PDF
+Sauvegarde | Procédure, emplacement, date, nom et restauration. | DOCX / PDF
+Validation | Tests exécutés, résultats et preuves associées. | Tableau + captures
+
+[TABLE 9] rows=14 cols=2
+Champ | Informations à renseigner
+Nom du composant | ........................................................................................................
+Fonction dans l’architecture | ........................................................................................................
+Système / version | ........................................................................................................
+Interface(s) / adresse(s) | ........................................................................................................
+Service(s) activé(s) | ........................................................................................................
+Fichier(s) de configuration | Nom, chemin et version : ........................................................................
+Paramètres importants | ........................................................................................................
+Ports / protocoles utilisés | ........................................................................................................
+Règles d’accès / sécurité | ........................................................................................................
+Commande de démarrage / arrêt | ........................................................................................................
+Commande de vérification | ........................................................................................................
+Résultat attendu | ........................................................................................................
+Dépendances / remarques | ........................................................................................................
+
+[TABLE 10] rows=6 cols=2
+Élément | Exemple de description (à adapter)
+Fichier | firewall_rules.conf
+Fonction | Définir les flux réseau autorisés et refusés.
+Règle attendue | Autoriser uniquement les ports nécessaires au service ; refuser les autres flux entrants.
+Vérification | Consulter les règles actives puis tester un port autorisé et un port non autorisé.
+Preuve | Capture de la configuration active et résultat du test de connectivité.
+
+[TABLE 11] rows=6 cols=4
+N° / scénario | Ce que l’équipe cherche à vérifier | Protection attendue | Comment vérifier le blocage / la détection
+1. Reconnaissance et scan de ports | Identifier les services exposés et vérifier si des ports non nécessaires sont accessibles. | Pare-feu, filtrage réseau, réduction de la surface d’attaque, IDS/IPS. | Comparer les ports attendus et observés depuis une machine de test autorisée ; relever les refus et les alertes/logs.
+2. Tentatives répétées d’authentification | Vérifier la protection contre les essais multiples de mots de passe sur un compte de test. | Limitation des tentatives, temporisation/verrouillage, MFA si disponible, journalisation. | Effectuer quelques essais contrôlés sur un compte de test ; vérifier refus, délai/verrouillage et événement horodaté.
+3. Déni de service contrôlé | Évaluer la réaction de la solution à une charge excessive dans un environnement isolé. | Limitation de débit, filtrage, quotas, mécanismes de disponibilité. | Suivre CPU, mémoire, latence et disponibilité ; vérifier si le trafic anormal est identifié et si une mesure est appliquée.
+4. Injection applicative (SQL / commande), si applicable | Vérifier que les entrées utilisateur ne peuvent pas modifier une requête ou déclencher une commande non prévue. | Validation côté serveur, requêtes paramétrées, échappement, droits minimaux. | Utiliser un cas de test non destructif ; vérifier le rejet, l’absence d’effet inattendu et les logs applicatifs.
+5. Accès non autorisé / droits excessifs | Vérifier la séparation des rôles et l’accès aux ressources protégées. | Authentification, autorisation, ACL, segmentation et principe du moindre privilège. | Tenter d’accéder avec un compte de test à une ressource interdite ; vérifier refus et trace d’audit.
+
+[TABLE 12] rows=6 cols=5
+Attaque retenue | Applicable ? | Actif ciblé | Protection présente | Priorité
+Attaque 1 : ........................ | ☐ Oui ☐ Non | ........................ | ........................ | ☐ Haute ☐ Moyenne ☐ Faible
+Attaque 2 : ........................ | ☐ Oui ☐ Non | ........................ | ........................ | ☐ Haute ☐ Moyenne ☐ Faible
+Attaque 3 : ........................ | ☐ Oui ☐ Non | ........................ | ........................ | ☐ Haute ☐ Moyenne ☐ Faible
+Attaque 4 : ........................ | ☐ Oui ☐ Non | ........................ | ........................ | ☐ Haute ☐ Moyenne ☐ Faible
+Attaque 5 : ........................ | ☐ Oui ☐ Non | ........................ | ........................ | ☐ Haute ☐ Moyenne ☐ Faible
+
+[TABLE 13] rows=14 cols=2
+Rubrique | Description à compléter
+Identifiant et nom de l’attaque | AT-01 — ........................................................................................
+Objectif du test | ........................................................................................................
+Actif / service ciblé | ........................................................................................................
+Adresse ou zone de test | ........................................................................................................
+Préconditions | Machine de test, compte de test, service actif, sauvegarde disponible, autorisation.
+Outil / méthode envisagé(e) | ........................................................................................................
+Description du scénario | Décrire brièvement les actions prévues, sans viser de système extérieur au laboratoire.
+Protection attendue | ........................................................................................................
+Résultat indiquant un blocage | ........................................................................................................
+Résultat indiquant une détection | ........................................................................................................
+Sources de preuve | Logs système, logs pare-feu, alertes IDS/IPS, journaux applicatifs, métriques.
+Précautions / limites | Périmètre autorisé, intensité limitée, données de test, conditions d’arrêt.
+Critère de réussite | ........................................................................................................
+
+[TABLE 14] rows=6 cols=3
+Situation observée | Interprétation | Preuve minimale
+L’action malveillante échoue et aucune alerte n’est générée. | Attaque bloquée, détection non démontrée. | Résultat du test montrant l’échec de l’action ; vérifier les journaux disponibles.
+L’action atteint son objectif et une alerte est générée. | Attaque détectée, mais non bloquée. | Preuve de l’effet obtenu et alerte correspondante.
+L’action échoue et une alerte est générée. | Attaque bloquée et détectée. | Résultat du test + événement ou alerte horodaté(e).
+L’action réussit sans alerte. | Protection insuffisante ou détection absente. | Preuve de l’accès ou de l’effet obtenu ; anomalie à analyser.
+Résultat ambigu ou absence de journal. | Conclusion impossible. | Améliorer la journalisation ou le protocole de test puis recommencer.
+
+[TABLE 15] rows=6 cols=4
+ID preuve | Scénario | Type de preuve | Nom du fichier / emplacement
+P-01 | AT-01 | ☐ Capture ☐ Log ☐ Rapport | ................................................
+P-02 | AT-02 | ☐ Capture ☐ Log ☐ Rapport | ................................................
+P-03 | AT-03 | ☐ Capture ☐ Log ☐ Rapport | ................................................
+P-04 | AT-04 | ☐ Capture ☐ Log ☐ Rapport | ................................................
+P-05 | AT-05 | ☐ Capture ☐ Log ☐ Rapport | ................................................
+
+[TABLE 16] rows=8 cols=2
+Point de préparation | État / commentaire
+Sauvegarde ou snapshot disponible | ☐ Oui ☐ Non — référence : ................................................
+Environnement de test isolé et autorisé | ☐ Oui ☐ Non
+Machines et comptes de test prêts | ☐ Oui ☐ Non
+Outils de test identifiés | ☐ Oui ☐ Non — lesquels : ................................................
+Journaux et supervision accessibles | ☐ Oui ☐ Non
+Scénarios d’attaque validés par l’encadrant | ☐ Oui ☐ Non
+Procédure d’arrêt / retour arrière définie | ☐ Oui ☐ Non
+
+[TABLE 17] rows=10 cols=5
+Critère | Non fait | Partiel | Conforme | Observations
+Architecture finale documentée | ☐ | ☐ | ☐ | ........................
+Déploiement vérifié | ☐ | ☐ | ☐ | ........................
+Sauvegarde / snapshot effectué | ☐ | ☐ | ☐ | ........................
+Restauration ou intégrité vérifiée | ☐ | ☐ | ☐ | ........................
+Configurations remises et sécurisées | ☐ | ☐ | ☐ | ........................
+Procédures techniques fournies | ☐ | ☐ | ☐ | ........................
+3 à 5 attaques sélectionnées | ☐ | ☐ | ☐ | ........................
+Indicateurs de blocage/détection définis | ☐ | ☐ | ☐ | ........................
+Preuves à collecter identifiées | ☐ | ☐ | ☐ | ........................
