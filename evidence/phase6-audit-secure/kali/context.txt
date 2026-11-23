@@ -1,0 +1,4 @@
+Mon Nov 23 08:38:55 AM EST 2026
+Target: 192.168.56.1 (secure architecture, Mosquitto 2.0.22 TLS)
+Source: kali 192.168.56.101
+Nmap version 7.991 ( https://nmap.org )

@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Mon Nov 23 08:39:25 2026 as: /usr/lib/nmap/nmap -sS -n -p 1883,8883,9001 --max-retries 1 -oA 02a-port-states 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.0011s latency).
+
+PORT     STATE    SERVICE
+1883/tcp filtered mqtt
+8883/tcp open     secure-mqtt
+9001/tcp filtered tor-orport
+MAC Address: 0A:00:27:00:00:0E (Unknown)
+
+# Nmap done at Mon Nov 23 08:39:26 2026 -- 1 IP address (1 host up) scanned in 1.74 seconds

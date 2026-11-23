@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Nov 23 08:39:25 2026 as: /usr/lib/nmap/nmap -sS -n -p 1883,8883,9001 -&#45;max-retries 1 -oA 02a-port-states 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -n -p 1883,8883,9001 -&#45;max-retries 1 -oA 02a-port-states 192.168.56.1" start="1795441165" startstr="Mon Nov 23 08:39:25 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="3" services="1883,8883,9001"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795441165" endtime="1795441166"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="1883"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="mqtt" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="secure-mqtt" method="table" conf="3"/></port>
+<port protocol="tcp" portid="9001"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="tor-orport" method="table" conf="3"/></port>
+</ports>
+<times srtt="1113" rttvar="5279" to="100000"/>
+</host>
+<runstats><finished time="1795441166" timestr="Mon Nov 23 08:39:26 2026" summary="Nmap done at Mon Nov 23 08:39:26 2026; 1 IP address (1 host up) scanned in 1.74 seconds" elapsed="1.74" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

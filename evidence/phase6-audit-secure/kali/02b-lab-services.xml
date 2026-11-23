@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Nov 23 08:39:45 2026 as: /usr/lib/nmap/nmap -sV -n -p 8883 -&#45;script ssl-cert -&#45;version-intensity 2 -&#45;script-timeout 60s -&#45;host-timeout 3m -v -&#45;stats-every 10s -oA 02b-lab-services 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -n -p 8883 -&#45;script ssl-cert -&#45;version-intensity 2 -&#45;script-timeout 60s -&#45;host-timeout 3m -v -&#45;stats-every 10s -oA 02b-lab-services 192.168.56.1" start="1795441185" startstr="Mon Nov 23 08:39:45 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="8883"/>
+<verbose level="1"/>
+<debugging level="0"/>
+<taskbegin task="NSE" time="1795441186"/>
+<taskend task="NSE" time="1795441186"/>
+<taskbegin task="NSE" time="1795441186"/>
+<taskend task="NSE" time="1795441186"/>
+<taskbegin task="ARP Ping Scan" time="1795441186"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="ARP Ping Scan" time="1795441186" extrainfo="1 total hosts"/>
+<taskbegin task="SYN Stealth Scan" time="1795441186"/>
+<taskend task="SYN Stealth Scan" time="1795441186" extrainfo="1 total ports"/>
+<taskbegin task="Service scan" time="1795441186"/>
+<taskend task="Service scan" time="1795441192" extrainfo="1 service on 1 host"/>
+<taskbegin task="NSE" time="1795441192"/>
+<taskend task="NSE" time="1795441192"/>
+<taskbegin task="NSE" time="1795441192"/>
+<taskend task="NSE" time="1795441192"/>
+<host starttime="1795441186" endtime="1795441192"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="8883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="secure-mqtt" tunnel="ssl" method="table" conf="3"/><script id="ssl-cert" output="Subject: commonName=mosquitto-lab/organizationName=IoT Security Lab/countryName=TN&#xa;Subject Alternative Name: DNS:localhost, DNS:mosquitto-lab, IP Address:127.0.0.1, IP Address:192.168.56.1&#xa;Issuer: commonName=IoT Lab Root CA/organizationName=IoT Security Lab/countryName=TN&#xa;Public Key type: ec&#xa;Public Key bits: 256&#xa;Signature Algorithm: ecdsa-with-SHA256&#xa;Not valid before: 2026-11-08T19:12:22&#xa;Not valid after:  2027-11-08T19:12:22&#xa;MD5:     4270 79b5 0028 950e 842c ef23 e6b9 bfb8&#xa;SHA-1:   4cf9 7955 b172 28ba ea9b 3b67 fdf3 09cf f2b5 8a93&#xa;SHA-256: 9013 b2bc 0afb 54b3 c5f4 ff6a d8ad 00ce 3f12 4bc0 acda 9115 c972 6b7a fc21 6f4c&#xa;-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICLDCCAdKgAwIBAgIUQ6+7mwWwlNGBxg5mM7MVaCZVvAEwCgYIKoZIzj0EAwIw&#xa;QjELMAkGA1UEBhMCVE4xGTAXBgNVBAoMEElvVCBTZWN1cml0eSBMYWIxGDAWBgNV&#xa;BAMMD0lvVCBMYWIgUm9vdCBDQTAeFw0yNjExMDgxOTEyMjJaFw0yNzExMDgxOTEy&#xa;MjJaMEAxCzAJBgNVBAYTAlROMRkwFwYDVQQKDBBJb1QgU2VjdXJpdHkgTGFiMRYw&#xa;FAYDVQQDDA1tb3NxdWl0dG8tbGFiMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE&#xa;ANKUgospxu0XM4HyRF/UuuJOX/X+1FXyB2KHkrVMfCIloVY3DhvPIjPxip2Irh97&#xa;z1VAeHOqqKsjmBimCbj0+KOBpzCBpDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQE&#xa;AwIFoDATBgNVHSUEDDAKBggrBgEFBQcDATAvBgNVHREEKDAmgglsb2NhbGhvc3SC&#xa;DW1vc3F1aXR0by1sYWKHBH8AAAGHBMCoOAEwHQYDVR0OBBYEFOv86mzKb5Ulf+lT&#xa;9++ShJJCr97AMB8GA1UdIwQYMBaAFNdvApcixWUhfxReaJXxa7mO+zYgMAoGCCqG&#xa;SM49BAMCA0gAMEUCIQCuaSyziCl8Vdkqif7huuJzeg7o3tYbB5xLGGzMEBO3qwIg&#xa;J4tRYT1kH2WN0q7Xigu0Cf6TJYsBufqCFcd9ladR2bo=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;"><table key="subject">
+<elem key="commonName">mosquitto-lab</elem>
+<elem key="countryName">TN</elem>
+<elem key="organizationName">IoT Security Lab</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">IoT Lab Root CA</elem>
+<elem key="countryName">TN</elem>
+<elem key="organizationName">IoT Security Lab</elem>
+</table>
+<table key="pubkey">
+<elem key="type">ec</elem>
+<elem key="bits">256</elem>
+<table key="ecdhparams">
+<table key="curve_params">
+<elem key="ec_curve_type">namedcurve</elem>
+<elem key="curve">prime256v1</elem>
+</table>
+</table>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:localhost, DNS:mosquitto-lab, IP Address:127.0.0.1, IP Address:192.168.56.1</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">EB:FC:EA:6C:CA:6F:95:25:7F:E9:53:F7:EF:92:84:92:42:AF:DE:C0</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">D7:6F:02:97:22:C5:65:21:7F:14:5E:68:95:F1:6B:B9:8E:FB:36:20</elem>
+</table>
+</table>
+<elem key="sig_algo">ecdsa-with-SHA256</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-08T19:12:22</elem>
+<elem key="notAfter">2027-11-08T19:12:22</elem>
+</table>
+<elem key="md5">427079b50028950e842cef23e6b9bfb8</elem>
+<elem key="sha1">4cf97955b17228baea9b3b67fdf309cff2b58a93</elem>
+<elem key="sha256">9013b2bc0afb54b3c5f4ff6ad8ad00ce3f124bc0acda9115c9726b7afc216f4c</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICLDCCAdKgAwIBAgIUQ6+7mwWwlNGBxg5mM7MVaCZVvAEwCgYIKoZIzj0EAwIw&#xa;QjELMAkGA1UEBhMCVE4xGTAXBgNVBAoMEElvVCBTZWN1cml0eSBMYWIxGDAWBgNV&#xa;BAMMD0lvVCBMYWIgUm9vdCBDQTAeFw0yNjExMDgxOTEyMjJaFw0yNzExMDgxOTEy&#xa;MjJaMEAxCzAJBgNVBAYTAlROMRkwFwYDVQQKDBBJb1QgU2VjdXJpdHkgTGFiMRYw&#xa;FAYDVQQDDA1tb3NxdWl0dG8tbGFiMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE&#xa;ANKUgospxu0XM4HyRF/UuuJOX/X+1FXyB2KHkrVMfCIloVY3DhvPIjPxip2Irh97&#xa;z1VAeHOqqKsjmBimCbj0+KOBpzCBpDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQE&#xa;AwIFoDATBgNVHSUEDDAKBggrBgEFBQcDATAvBgNVHREEKDAmgglsb2NhbGhvc3SC&#xa;DW1vc3F1aXR0by1sYWKHBH8AAAGHBMCoOAEwHQYDVR0OBBYEFOv86mzKb5Ulf+lT&#xa;9++ShJJCr97AMB8GA1UdIwQYMBaAFNdvApcixWUhfxReaJXxa7mO+zYgMAoGCCqG&#xa;SM49BAMCA0gAMEUCIQCuaSyziCl8Vdkqif7huuJzeg7o3tYbB5xLGGzMEBO3qwIg&#xa;J4tRYT1kH2WN0q7Xigu0Cf6TJYsBufqCFcd9ladR2bo=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="307" rttvar="3885" to="100000"/>
+</host>
+<taskbegin task="NSE" time="1795441192"/>
+<taskend task="NSE" time="1795441192"/>
+<taskbegin task="NSE" time="1795441192"/>
+<taskend task="NSE" time="1795441192"/>
+<runstats><finished time="1795441192" timestr="Mon Nov 23 08:39:52 2026" summary="Nmap done at Mon Nov 23 08:39:52 2026; 1 IP address (1 host up) scanned in 6.61 seconds" elapsed="6.61" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

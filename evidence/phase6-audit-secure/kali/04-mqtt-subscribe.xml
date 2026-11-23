@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Nov 23 08:41:32 2026 as: /usr/lib/nmap/nmap -n -p 8883 -&#45;script mqtt-subscribe -&#45;script-timeout 40s -oA 04-mqtt-subscribe 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -n -p 8883 -&#45;script mqtt-subscribe -&#45;script-timeout 40s -oA 04-mqtt-subscribe 192.168.56.1" start="1795441292" startstr="Mon Nov 23 08:41:32 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="8883"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795441292" endtime="1795441292"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="8883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="secure-mqtt" method="table" conf="3"/><script id="mqtt-subscribe" output="The script encountered an error: tcp failed"><table key="ERROR">
+<elem>tcp failed</elem>
+<elem>receive failed</elem>
+<elem>EOF</elem>
+</table>
+</script></port>
+</ports>
+<times srtt="420" rttvar="3944" to="100000"/>
+</host>
+<runstats><finished time="1795441292" timestr="Mon Nov 23 08:41:32 2026" summary="Nmap done at Mon Nov 23 08:41:32 2026; 1 IP address (1 host up) scanned in 0.20 seconds" elapsed="0.20" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

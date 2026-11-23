@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Mon Nov 23 08:41:32 2026 as: /usr/lib/nmap/nmap -n -p 8883 --script mqtt-subscribe --script-timeout 40s -oA 04-mqtt-subscribe 192.168.56.1
+Host: 192.168.56.1 ()	Status: Up
+Host: 192.168.56.1 ()	Ports: 8883/open/tcp//secure-mqtt///
+# Nmap done at Mon Nov 23 08:41:32 2026 -- 1 IP address (1 host up) scanned in 0.20 seconds

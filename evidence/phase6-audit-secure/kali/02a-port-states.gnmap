@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Mon Nov 23 08:39:25 2026 as: /usr/lib/nmap/nmap -sS -n -p 1883,8883,9001 --max-retries 1 -oA 02a-port-states 192.168.56.1
+Host: 192.168.56.1 ()	Status: Up
+Host: 192.168.56.1 ()	Ports: 1883/filtered/tcp//mqtt///, 8883/open/tcp//secure-mqtt///, 9001/filtered/tcp//tor-orport///
+# Nmap done at Mon Nov 23 08:39:26 2026 -- 1 IP address (1 host up) scanned in 1.74 seconds

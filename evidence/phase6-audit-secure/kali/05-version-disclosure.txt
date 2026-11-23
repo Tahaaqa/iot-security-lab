@@ -1,0 +1,8 @@
+--- plain MQTT on 1883 ---
+exit: 124
+--- TLS on 8883, lab CA, no client certificate ---
+Error: The connection was lost
+exit: 7
+--- TLS on 8883, no CA ---
+Error: Protocol error
+exit: 14

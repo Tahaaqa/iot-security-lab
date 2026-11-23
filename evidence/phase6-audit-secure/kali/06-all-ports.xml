@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Nov 23 08:40:05 2026 as: /usr/lib/nmap/nmap -sS -n -p- -&#45;min-rate 2000 -&#45;max-retries 1 -&#45;host-timeout 5m -v -&#45;stats-every 10s -oA 06-all-ports 192.168.56.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -n -p- -&#45;min-rate 2000 -&#45;max-retries 1 -&#45;host-timeout 5m -v -&#45;stats-every 10s -oA 06-all-ports 192.168.56.1" start="1795441205" startstr="Mon Nov 23 08:40:05 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="1"/>
+<debugging level="0"/>
+<taskbegin task="ARP Ping Scan" time="1795441205"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="ARP Ping Scan" time="1795441206" extrainfo="1 total hosts"/>
+<taskbegin task="SYN Stealth Scan" time="1795441206"/>
+<taskprogress task="SYN Stealth Scan" time="1795441215" percent="23.02" remaining="32" etc="1795441247"/>
+<taskprogress task="SYN Stealth Scan" time="1795441228" percent="40.92" remaining="32" etc="1795441260"/>
+<taskprogress task="SYN Stealth Scan" time="1795441235" percent="47.63" remaining="32" etc="1795441267"/>
+<taskprogress task="SYN Stealth Scan" time="1795441245" percent="54.84" remaining="32" etc="1795441277"/>
+<taskprogress task="SYN Stealth Scan" time="1795441255" percent="60.32" remaining="32" etc="1795441287"/>
+<taskprogress task="SYN Stealth Scan" time="1795441265" percent="64.60" remaining="32" etc="1795441297"/>
+<taskend task="SYN Stealth Scan" time="1795441271" extrainfo="65535 total ports"/>
+<host starttime="1795441206" endtime="1795441271"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0E" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="65534">
+<extrareasons reason="no-response" count="65534" proto="tcp" ports="1-8882,8884-65535"/>
+</extraports>
+<port protocol="tcp" portid="8883"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="secure-mqtt" method="table" conf="3"/></port>
+</ports>
+<times srtt="1310" rttvar="1934" to="100000"/>
+</host>
+<runstats><finished time="1795441271" timestr="Mon Nov 23 08:41:11 2026" summary="Nmap done at Mon Nov 23 08:41:11 2026; 1 IP address (1 host up) scanned in 65.95 seconds" elapsed="65.95" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
