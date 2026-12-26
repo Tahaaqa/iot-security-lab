@@ -1,52 +1,49 @@
-# PLAN — IoT_Security_Lab.pptx
+# Plan des slides — IoT Security Lab
 
-Format 16:9 (13,333 × 7,5 po). 26 diapositives principales + 3 annexes = 29.
-Durée cible : 15 min. Police Segoe UI ; code Consolas. Couleurs : navy #0B1F3A, clair #F5F7FA,
-teal #12B5B0, rouge #E5484D (vulnérable), vert #2FB67C (sécurisé), ambre #F5A524 (prudence).
-Chaque diapositive de phase porte une frise P0→P7, phase courante en teal, P6/P7 en ambre « à venir ».
+Format : 16:9, 22–26 slides principales + annexes, durée 15 min.
+Palette : navy #0B1F3A, light #F5F7FA, teal #12B5B0, red #E5484D (vulnérable), green #2FB67C (sécurisé), amber #F5A524 (attention).
 
-| # | Titre-sentence (takeaway) | Visuel | Sources | Analogie |
-|---|---|---|---|---|
-| 1 | IoT Security Lab : construire, attaquer, puis sécuriser un broker MQTT | Fond navy, titre, auteur | `README.md` | — |
-| 2 | Le fil rouge : valider, attaquer, corriger, prouver | Chevrons 5 étapes | `docs/*.md` | — |
-| 3 | Un objet connecté qui parle en clair est une conversation publique | Bureau de poste + cartes | `docs/phase3-audit-results.md` | broker = bureau de poste à boîtes aux lettres par thème |
-| 4 | Trois architectures, une même méthode : valider avant d'attaquer | Workflow 3 architectures | `README.md`, `docs/phase1-validation.md`, `docs/phase5-validation.md` | — |
-| 5 | Le laboratoire tient dans un PC : Docker, une VM Kali, zéro matériel réel | Topologie | `docs/phase1-validation.md`, `docs/phase3-audit-results.md` | — |
-| 6 | 26 commits, six phases : une histoire traçable | Frise de commits | `git log --oneline` | — |
-| 7 | La référence prouve que le scénario fonctionne : 30/30, 100 % | Diagramme publish/subscribe + stat | `reference/*`, `docs/phase1-validation.md`, `evidence/phase1-reference/*` | boîtes aux lettres par thème |
-| 8 | La version vulnérable ajoute le WebSocket, l'anonymat et admin/admin | Comparatif référence / vulnérable | `vulnerable/*`, `docs/phase2-weakness-inventory.md` | porte d'entrée sans serrure |
-| 9 | Dix faiblesses nommées W1 à W10, pas une intuition | Tableau groupé coloré | `docs/phase2-weakness-inventory.md`, `docs/phase3-audit-results.md` | — |
-| 10 | En 30 secondes, l'attaquant voit deux ports, un mot de passe et une télémétrie | Panneau de chiffres rouges | `evidence/phase3-audit-vulnerable/kali/06-all-ports.nmap`, `mqtt-summary.txt`, `spoof-test.csv` | — |
-| 11 | Wireshark affiche admin/admin en clair, sans effort | Capture + annotations | `evidence/phase3-audit-vulnerable/wireshark-connect-credentials-clear.png`, `mqtt-summary.txt` | TLS = enveloppe scellée |
-| 12 | Une télémétrie forgée est acceptée comme vraie | Capture flux TCP + CSV | `evidence/phase3-audit-vulnerable/wireshark-follow-tcp-stream-clear.png`, `spoof-test.csv` | — |
-| 13 | La matrice d'accès confirme : tout le monde peut tout lire et écrire | Tableau T1–T6 | `evidence/phase3-audit-vulnerable/kali/08-access-tests.txt` | ACL = liste d'invités par étage |
-| 14 | TLS scelle le canal, le TLS mutuel vérifie le badge des deux côtés | Diagramme handshake + chaîne | `docs/phase4-countermeasures.md`, `secure/mosquitto/config/mosquitto.conf`, `secure/pki/*` | enveloppe scellée + badge vérifié |
-| 15 | Les ACL transforment un hall ouvert en étages réservés | Matrice ACL colorée | `secure/mosquitto/config/acl.conf`, `evidence/phase4-secure-build/acl-hardened.txt` | liste d'invités par étage |
-| 16 | Trois réseaux séparés empêchent un objet compromis de tout atteindre | Diagramme 3 segments | `secure/docker-compose.yml`, `docs/phase4-network-isolation.md`, `isolation-tests.txt` | bâtiments séparés |
-| 17 | Le conteneur durci retire tout ce qui n'est pas nécessaire | Bouclier + jetons de restrictions | `secure/docker-compose.yml`, `secure/provision.ps1`, `docs/phase4-countermeasures.md` | — |
-| 18 | La version sécurisée réussit le test légitime : 60/60, 100 % | Graphique 30/30 ×2 | `docs/phase5-validation.md`, `evidence/phase5-validation-secure/run*.csv`, `subscriber-run*.log` | — |
-| 19 | Huit tentatives non autorisées, huit refus | Graphique acceptés / refusés | `evidence/phase5-validation-secure/negative-windows.txt`, `kali/03-negative-kali.txt` | badge vérifié |
-| 20 | Nuance : un abonnement interdit est acquitté, mais rien n'est livré | Séquence SUBSCRIBE / SUBACK / filtre | `docs/phase5-validation.md`, `evidence/phase4-secure-build/acl-read-hardened.txt` | liste d'invités appliquée à la porte |
-| 21 | Avant/après : de 2 ports ouverts à 1, et huit refus côté sécurisé | Graphique ports + comparatif | `kali/06-all-ports.nmap`, `kali/02-tls-params.nmap`, `negative-windows.txt` | — |
-| 22 | Quatre difficultés réelles ont rendu les preuves plus solides | Cartes d'incidents | `docs/phase3-audit-results.md`, `docs/phase5-validation.md`, `INTERRUPTED-*`, `broker.log` | — |
-| 23 | Les limites sont explicites : simulation, pas infrastructure industrielle | Cartes de limites | `docs/phase1-validation.md`, `docs/phase4-network-isolation.md`, `docs/phase4-countermeasures.md` | — |
-| 24 | Les phases 6 et 7 restent à faire : audit final et comparaison | Frise P6/P7 « à venir » | `evidence/phase6-audit-secure/.gitkeep`, `results/` | — |
-| 25 | Récapitulatif : une méthode reproductible, des preuves, des limites | Grille récap 6 cases | ensemble des docs | — |
-| 26 | Merci — place aux questions | Fond navy | — | — |
-| A1 | Annexe : arborescence du dépôt | Arbre de dossiers | `README.md`, `git ls-files` | — |
-| A2 | Annexe : commandes clés, toutes hors ligne | Bloc code Consolas | `audit/*.sh`, `audit/*.ps1` | — |
-| A3 | Annexe : glossaire MQTT et sécurité | Tableau 8 termes | `docs/*.md` | — |
+## Slides principales
 
-## Notes orateur
+| # | Titre (phrase-clé) | Type de visuel | Fichiers sources | Analogie |
+|---|---------------------|---------------|-----------------|----------|
+| 1 | Page de titre : Audit et sécurisation d'une infrastructure IoT MQTT | Logo shapes (lock+chip) | — | — |
+| 2 | Un objet connecté qui parle en clair est une carte postale que tout le monde peut lire | Shapes : carte postale ouverte vs enveloppe scellée | — | Carte postale = MQTT sans TLS |
+| 3 | Agenda : du problème à la preuve, en 7 actes | Flowchart shapes (arc narratif) | — | — |
+| 4 | MQTT en 60 secondes : un bureau de poste pour objets connectés | Shapes : broker = bureau de poste, topics = boîtes aux lettres | — | Broker = bureau de poste |
+| 5 | Notre laboratoire simule un réseau IoT complet sur un seul PC | Shapes : topologie lab (Windows, Docker, Kali, VirtualBox) | docs/diagrams/architecture-*.md | — |
+| 6 | Phase 1 — La référence fonctionne : 100% de réception, 0 erreur | Chart : barres réception 100% × 2 runs | evidence/phase1-reference/subscriber-run1.log, docs/phase1-validation.md | — |
+| 7 | Phase 2 — Nous cassons tout exprès : 10 faiblesses introduites | Shapes : config vulnérable annotée | vulnerable/mosquitto/config/mosquitto.conf, docs/phase2-weakness-inventory.md | Porte ouverte sans serrure |
+| 8 | Ce qu'un attaquant voit en 30 secondes : 2 ports, 10 faiblesses | Shapes : écran Nmap stylisé + liste W1-W10 | evidence/phase3-audit-vulnerable/kali/06-all-ports.nmap, docs/phase3-audit-results.md | — |
+| 9 | Phase 3 — Wireshark capture les identifiants admin/admin en clair | Screenshot : wireshark-connect-credentials-clear.png avec annotations | evidence/phase3-audit-vulnerable/wireshark-connect-credentials-clear.png | Lire une carte postale |
+| 10 | Les données IoT circulent en texte clair sur le réseau | Screenshot : wireshark-follow-tcp-stream-clear.png avec annotations | evidence/phase3-audit-vulnerable/wireshark-follow-tcp-stream-clear.png | — |
+| 11 | Un faux capteur injecte des données : le broker accepte sans vérifier | Shapes : workflow spoof + extrait spoof-test.csv | evidence/phase3-audit-vulnerable/spoof-test.csv | Envoyer une lettre avec un faux nom d'expéditeur |
+| 12 | Phase 4 — Contre-mesure 1 : TLS chiffre tout le trafic | Shapes : TLS handshake simplifié | secure/mosquitto/config/mosquitto.conf, docs/phase4-countermeasures.md | Enveloppe scellée |
+| 13 | Contre-mesure 2 : le TLS mutuel vérifie l'identité dans les deux sens | Shapes : mutual TLS + chaîne de certificats CA → serveur → client | secure/pki/gen-ca-server.ps1, secure/pki/gen-clients.ps1 | Badge vérifié dans les deux sens |
+| 14 | Contre-mesure 3 : les ACL limitent chaque identité à ses propres topics | Table colorée : matrice ACL (esp32-01, dashboard, admin) | secure/mosquitto/config/acl.conf, evidence/phase4-secure-build/acl-hardened.txt | Liste d'invités par étage |
+| 15 | Contre-mesure 4 : trois réseaux isolés empêchent le mouvement latéral | Shapes : 3 segments réseau (devices, apps, edge) | docs/phase4-network-isolation.md, evidence/phase4-secure-build/isolation-tests.txt | Bâtiments séparés avec un seul couloir |
+| 16 | Contre-mesure 5 : le conteneur est durci jusqu'à l'os | Shapes : layers de durcissement empilés | secure/docker-compose.yml | Coffre-fort avec 6 serrures |
+| 17 | Phase 5 — La validation prouve que la sécurité ne casse pas le service | Chart : réception 100% sur 2 runs (référence vs sécurisé, côte à côte) | evidence/phase5-validation-secure/subscriber-run1.log, docs/phase5-validation.md | — |
+| 18 | Tous les tests négatifs sont refusés : chaque porte est verrouillée | Table colorée : N1-N8 tous REFUSED/DENIED | evidence/phase5-validation-secure/negative-windows.txt, evidence/phase5-validation-secure/kali/03-negative-kali.txt | — |
+| 19 | Avant / Après : de 10 faiblesses à 0 faiblesse non traitée | Shapes : tableau comparatif W1-W10, rouge → vert | docs/phase4-countermeasures.md | — |
+| 20 | Ports exposés : de 2 ouverts à 1 seul, chiffré | Chart : barres avant (2 ports) vs après (1 port TLS) | evidence/phase3-audit-vulnerable/kali/06-all-ports.nmap, evidence/phase5-validation-secure/kali/02-tls-params.nmap | — |
+| 21 | Difficultés et leçons : chaque erreur nous a appris quelque chose | Shapes : timeline incidents (scans interrompus, horloge, fix certificat, nuance ACL) | evidence/phase3-audit-vulnerable/kali/INTERRUPTED-*, docs/phase5-validation.md | — |
+| 22 | Limites de la simulation : ce que Docker ne peut pas remplacer | Shapes : icônes avec croix (pas de vrai ESP32, pas de VLAN, pas de révocation, root) | docs/phase4-countermeasures.md, docs/phase4-network-isolation.md | — |
+| 23 | Prochaines étapes : Phase 6 et Phase 7 restent à faire | Shapes : progress strip avec Phases 6-7 en gris | — | — |
+| 24 | Récapitulatif : une page pour tout retenir | Shapes : synthèse visuelle (architecture, chiffres clés, résultat) | — | — |
+| 25 | Conclusion : un laboratoire qui prouve que la sécurité IoT se construit couche par couche | Shapes : stack de couches de sécurité | — | Oignon de sécurité |
 
-Chaque diapositive de contenu (2 à 25, A1–A3) reçoit une note parlée de 80 à 150 mots,
-en français, finissant par `Source : <chemin(s)>`. Les diapositives 1 et 26 (titre et clôture)
-n'ont pas de note obligatoire.
+## Slides annexes (après la conclusion)
 
-## Règles de mise en page
+| A# | Titre | Contenu |
+|----|-------|---------|
+| A1 | Arborescence du dépôt | Arbre textuel des fichiers clés |
+| A2 | Commandes clés du lab | Code Consolas : docker compose, publisher, subscriber, Nmap |
+| A3 | Glossaire | MQTT, broker, TLS, mTLS, ACL, CA, PKI, Nmap, Wireshark |
+| A4 | Chronologie des commits | Timeline git log |
 
-- Marges 0,55 po ; titre en haut ; zone visuelle à partir de 1,55 po.
-- Titres 30–36 pt ; corps ≥ 18 pt ; code Consolas ≥ 14 pt ; 40 mots de corps maximum.
-- Rouge = vulnérable, vert = sécurisé, ambre = prudence, teal = neutre.
-- Aucune donnée Phase 6/7 présentée comme obtenue.
-- Aucun secret, aucune adresse e-mail, aucun identifiant personnel hors auteur de la page de titre.
+## Notes de conception
+- Phase strip (barre de progression P0-P7) sur chaque slide de phase, phase courante en teal, phases 6-7 en gris
+- Chaque slide de contenu a des notes de présentateur (80-150 mots en français) avec Source : chemin
+- Les screenshots sont copiées dans presentation/assets/ et redimensionnées
+- Couleur rouge = vulnérable, vert = sécurisé, amber = attention, sur CHAQUE slide de façon cohérente

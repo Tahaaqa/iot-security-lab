@@ -1,4 +1,6 @@
-﻿.venv/
+# Python
+.venv/
+.venv-build/
 __pycache__/
 *.pyc
 
@@ -7,6 +9,7 @@ __pycache__/
 *.pem
 *.srl
 *.p12
+*.csr
 secure/certs/*
 !secure/certs/.gitkeep
 
@@ -14,5 +17,22 @@ secure/certs/*
 passwd
 *.passwd
 
-# VS Code
+# Editors / OS
 .vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Office lock files
+~$*
+
+# Large or generated artifacts kept out of the repo
+iot-recordings/
+presentation_out/
+presentation Template.pptx
+rapport/qa/pages/
+*.mp4
+
+# Course administration documents (not part of the lab)
+Etape4_Fiche_evaluation_croisee.docx
+Rapport_Synthese_IoT_Security_Lab.docx
